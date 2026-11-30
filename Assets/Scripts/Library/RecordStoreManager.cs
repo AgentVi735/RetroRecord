@@ -1,5 +1,7 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
+using RetroRecord.Engine.Chart;
 using RetroRecord.General.UI;
 using RetroRecord.Library.Crates;
 using RetroRecord.Library.UI.MainMenu;
@@ -60,8 +62,20 @@ namespace RetroRecord.Library
 
         private void SetRandomAlbums()
         {
-            foreach (AlbumObject album in m_randomAlbums)
-                album.Load(m_albumLibrary.Albums[Random.Range(0, m_albumLibrary.Albums.Length)]);
+            if (m_albumLibrary.Albums == null || m_albumLibrary.Albums.Length == 0)
+                return;
+            
+            List<Album> availableAlbums = m_albumLibrary.Albums.ToList();
+            foreach (AlbumObject albumObj in m_randomAlbums)
+            {
+                if (availableAlbums.Count == 0)
+                    availableAlbums = m_albumLibrary.Albums.ToList();
+                
+                int idx = Random.Range(0, availableAlbums.Count);
+                Album album = availableAlbums[idx];
+                albumObj.Load(album);
+                availableAlbums.RemoveAt(idx);
+            }
         }
 
         public void OnStart()
