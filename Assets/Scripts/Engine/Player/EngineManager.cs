@@ -12,6 +12,7 @@ using RetroRecord.Library;
 using UnityEditor;
 #endif
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 namespace RetroRecord.Engine.Player
 {
@@ -21,6 +22,9 @@ namespace RetroRecord.Engine.Player
 
         [SerializeField]
         private RecordStoreManager m_recordStoreManager;
+
+        [SerializeField]
+        private InputActionReference m_gameActionReference;
         
         [SerializeField]
         private RenderTexture m_renderTexture;
@@ -73,8 +77,6 @@ namespace RetroRecord.Engine.Player
         {
             s_Instance = this;
             m_recordStoreManager = FindAnyObjectByType<RecordStoreManager>();
-            // m_renderTexture.width = Screen.width;
-            // m_renderTexture.height = Screen.height;
             m_engineSettings.Initialize();
             m_bassManager.Initialize();
             m_songPlayer.Initialize();
@@ -84,6 +86,7 @@ namespace RetroRecord.Engine.Player
             m_lightManager.Initialize();
             m_notesManager.Initialize();
             StartCoroutine(m_songInfoDisplay.Initialize(EngineSettings.Song.SongInfo));
+            m_gameActionReference.action.actionMap.Enable();
         }
 
         private void Start()
@@ -113,6 +116,7 @@ namespace RetroRecord.Engine.Player
 
         public void Finished()
         {
+            m_gameActionReference.action.actionMap.Disable();
             StartCoroutine(FinishWait());
         }
 

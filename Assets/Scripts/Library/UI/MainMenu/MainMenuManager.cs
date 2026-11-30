@@ -4,7 +4,7 @@ using UnityEngine;
 
 namespace RetroRecord.Library.UI.MainMenu
 {
-    public class MainMenuManager : MonoBehaviour
+    public class MainMenuManager : Menu
     {
         [SerializeField]
         private RecordStoreManager m_recordStoreManager;
@@ -17,11 +17,6 @@ namespace RetroRecord.Library.UI.MainMenu
         
         [SerializeField]
         private UIButton m_quitButton;
-
-        public void Toggle(bool toggle)
-        {
-            gameObject.SetActive(toggle);
-        }
         
         public void OnStart()
         {

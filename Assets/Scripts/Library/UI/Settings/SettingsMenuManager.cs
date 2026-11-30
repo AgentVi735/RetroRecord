@@ -2,18 +2,22 @@
 using RetroRecord.Engine.Settings;
 using RetroRecord.General.UI;
 using RetroRecord.Library.UI.MainMenu;
+using RetroRecord.Library.UI.Settings.Controls;
 using TMPro;
 using UnityEngine;
 
 namespace RetroRecord.Library.UI.Settings
 {
-    public class SettingsMenuManager : MonoBehaviour
+    public class SettingsMenuManager : Menu
     {
         [SerializeField]
         private EngineSettingsObj m_engineSettings;
         
         [SerializeField]
         private MainMenuManager m_mainMenuManager;
+
+        [SerializeField]
+        private ControlsMenu m_controlsMenu;
 
         [SerializeField]
         private UIButton m_returnButton;
@@ -35,11 +39,6 @@ namespace RetroRecord.Library.UI.Settings
             m_musicSlider.value = m_engineSettings.Volume;
             m_audioDelayField.text = m_engineSettings.AudioOffset.ToString(CultureInfo.InvariantCulture);
         }
-
-        public void Toggle(bool toggle)
-        {
-            gameObject.SetActive(toggle);
-        }
         
         public void OnReturnButton()
         {
@@ -58,6 +57,12 @@ namespace RetroRecord.Library.UI.Settings
             if (!couldParse)
                 return;
             m_engineSettings.AudioOffset = newValue;
+        }
+
+        public void OnControlsButton()
+        {
+            Toggle(false);
+            m_controlsMenu.Toggle(true);
         }
     }
 }
