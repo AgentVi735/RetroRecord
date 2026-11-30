@@ -33,6 +33,14 @@ namespace RetroRecord.Library.UI.Settings.Controls
             m_settingsMenuManager.Toggle(true);
         }
 
+        public void OnResetButton()
+        {
+            foreach (ControlField field in m_controlFields)
+            {
+                field.ResetAction();
+            }
+        }
+
         private void LoadFields()
         {
             foreach (ControlField field in m_controlFields)

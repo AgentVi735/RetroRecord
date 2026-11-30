@@ -40,6 +40,12 @@ namespace RetroRecord.Library.UI.Settings.Controls
             m_controlsMenu.RebindAction(m_inputAction.action, this);
         }
 
+        public void ResetAction()
+        {
+            m_inputAction.action.RemoveBindingOverride(0);
+            UpdateKeyText();
+        }
+        
 #if UNITY_EDITOR
         private void OnDestroy()
         {

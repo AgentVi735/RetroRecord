@@ -22,9 +22,6 @@ namespace RetroRecord.Engine.Player
 
         [SerializeField]
         private RecordStoreManager m_recordStoreManager;
-
-        [SerializeField]
-        private InputActionReference m_gameActionReference;
         
         [SerializeField]
         private RenderTexture m_renderTexture;
@@ -86,7 +83,6 @@ namespace RetroRecord.Engine.Player
             m_lightManager.Initialize();
             m_notesManager.Initialize();
             StartCoroutine(m_songInfoDisplay.Initialize(EngineSettings.Song.SongInfo));
-            m_gameActionReference.action.actionMap.Enable();
         }
 
         private void Start()
@@ -116,7 +112,6 @@ namespace RetroRecord.Engine.Player
 
         public void Finished()
         {
-            m_gameActionReference.action.actionMap.Disable();
             StartCoroutine(FinishWait());
         }
 

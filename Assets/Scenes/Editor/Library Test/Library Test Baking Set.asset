@@ -16,7 +16,7 @@ MonoBehaviour:
     m_Keys:
     - 3b790365ef13c714a9d6d95650a327d0
     m_Values:
-    - hasProbeVolume: 1
+    - hasProbeVolume: 0
       bakeScene: 1
       bounds:
         m_Center: {x: 40.5, y: 0, z: 0}
