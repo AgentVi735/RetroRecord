@@ -21,5 +21,7 @@ namespace RetroRecord.Engine.Chart
 
         [SerializeField]
         public LightColor[] Lights;
+        
+        
     }
 }
