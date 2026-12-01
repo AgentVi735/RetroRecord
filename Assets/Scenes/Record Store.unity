@@ -1235,10 +1235,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 753168522703447736, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 1354778651606949395, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
       propertyPath: m_LocalPosition.x
       value: 7
@@ -1282,62 +1278,6 @@ PrefabInstance:
     - target: {fileID: 1839426525668099241, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
       propertyPath: m_Name
       value: Record Store
-      objectReference: {fileID: 0}
-    - target: {fileID: 2049472601060961522, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2239608911391145663, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2433534489219143728, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2494699482626553333, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2524582062446991385, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6275260448039262850, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6415432255720632145, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6682877000599917925, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7221689974308821248, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7542634111595382750, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7747493001402426277, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8531391422668759836, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 9159429194802402097, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 9220357323634226132, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

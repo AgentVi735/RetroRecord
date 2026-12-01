@@ -45,12 +45,12 @@ namespace RetroRecord.Engine.Player
             switch (m_colorIdx)
             {
                 default:
-                    color = m_settings.StrikelineSprite.DefaultColor;
-                    colorHit = m_settings.StrikelineHitSprite.DefaultColor;
+                    color = m_settings.Strikeline.DefaultColor;
+                    colorHit = m_settings.StrikelineHit.DefaultColor;
                     break;
                 case 1:
-                    color = m_settings.StrikelineSprite.SecondaryColor;
-                    colorHit = m_settings.StrikelineHitSprite.SecondaryColor;
+                    color = m_settings.Strikeline.SecondaryColor;
+                    colorHit = m_settings.StrikelineHit.SecondaryColor;
                     break;
             }
 

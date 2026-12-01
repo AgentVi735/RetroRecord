@@ -46,10 +46,11 @@ MonoBehaviour:
     m_ColorSpace: 0
     m_NumColorKeys: 3
     m_NumAlphaKeys: 2
-  line:
+  MissedLineColor: {r: 0.23529412, g: 0.21568628, b: 0.21568628, a: 1}
+  MissedLineGradient:
     serializedVersion: 2
-    key0: {r: 0.3882353, g: 0.07058824, b: 0.08235294, a: 1}
-    key1: {r: 0.26518488, g: 0.055980776, b: 0.3207547, a: 1}
+    key0: {r: 0.3018868, g: 0.3004628, b: 0.3004628, a: 1}
+    key1: {r: 0.16037738, g: 0.14902993, b: 0.14902993, a: 1}
     key2: {r: 0, g: 0, b: 0, a: 0}
     key3: {r: 0, g: 0, b: 0, a: 0}
     key4: {r: 0, g: 0, b: 0, a: 0}
@@ -76,4 +77,3 @@ MonoBehaviour:
     m_ColorSpace: 0
     m_NumColorKeys: 2
     m_NumAlphaKeys: 2
-  MissedLineColor: {r: 0.23529412, g: 0.21568628, b: 0.21568628, a: 1}

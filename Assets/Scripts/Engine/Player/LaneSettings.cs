@@ -1,16 +1,17 @@
-﻿using UnityEngine;
+﻿using System;
+using UnityEngine;
 
 namespace RetroRecord.Engine.Player
 {
     [CreateAssetMenu(menuName = "Settings/Lane")]
     public class LaneSettings : ScriptableObject
     {
-        [System.Serializable]
+        [Serializable]
         public class LaneData
         {
             [field: SerializeField]
             public Material PrimaryMaterial { get; private set; }
-            
+
             [field: SerializeField]
             public Material SecondaryMaterial { get; private set; }
 
@@ -19,15 +20,32 @@ namespace RetroRecord.Engine.Player
 
             [field: SerializeField]
             public Color SecondaryColor { get; private set; }
+
+#if UNITY_EDITOR
+            public void Reset()
+            {
+                DefaultColor = Color.white;
+                SecondaryColor = Color.white;
+            }
+#endif
         }
 
         [field: SerializeField]
-        public LaneData LaneSprite { get; private set; }
+        public LaneData Lanes { get; private set; }
 
         [field: SerializeField]
-        public LaneData StrikelineSprite { get; private set; }
-        
+        public LaneData Strikeline { get; private set; }
+
         [field: SerializeField]
-        public LaneData StrikelineHitSprite { get; private set; }
+        public LaneData StrikelineHit { get; private set; }
+
+#if UNITY_EDITOR
+        private void Reset()
+        {
+            Lanes.Reset();
+            Strikeline.Reset();
+            StrikelineHit.Reset();
+        }
+#endif
     }
 }

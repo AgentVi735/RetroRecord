@@ -13,14 +13,32 @@ MonoBehaviour:
   m_Name: Lane Type 3
   m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Engine.Player.LaneSettings
   <LaneSprite>k__BackingField:
-    <Sprite>k__BackingField: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+    <PrimaryMaterial>k__BackingField: {fileID: 0}
+    <SecondaryMaterial>k__BackingField: {fileID: 0}
+    <DefaultColor>k__BackingField: {r: 0, g: 0, b: 0, a: 0}
+    <SecondaryColor>k__BackingField: {r: 0, g: 0, b: 0, a: 0}
+  <Lanes>k__BackingField:
+    <PrimaryMaterial>k__BackingField: {fileID: 0}
+    <SecondaryMaterial>k__BackingField: {fileID: 0}
     <DefaultColor>k__BackingField: {r: 1, g: 1, b: 1, a: 1}
     <SecondaryColor>k__BackingField: {r: 1, g: 1, b: 1, a: 1}
   <StrikelineSprite>k__BackingField:
-    <Sprite>k__BackingField: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+    <PrimaryMaterial>k__BackingField: {fileID: 0}
+    <SecondaryMaterial>k__BackingField: {fileID: 0}
+    <DefaultColor>k__BackingField: {r: 0, g: 0, b: 0, a: 0}
+    <SecondaryColor>k__BackingField: {r: 0, g: 0, b: 0, a: 0}
+  <Strikeline>k__BackingField:
+    <PrimaryMaterial>k__BackingField: {fileID: 0}
+    <SecondaryMaterial>k__BackingField: {fileID: 0}
     <DefaultColor>k__BackingField: {r: 1, g: 1, b: 1, a: 1}
     <SecondaryColor>k__BackingField: {r: 1, g: 1, b: 1, a: 1}
   <StrikelineHitSprite>k__BackingField:
-    <Sprite>k__BackingField: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+    <PrimaryMaterial>k__BackingField: {fileID: 0}
+    <SecondaryMaterial>k__BackingField: {fileID: 0}
+    <DefaultColor>k__BackingField: {r: 0, g: 0, b: 0, a: 0}
+    <SecondaryColor>k__BackingField: {r: 0, g: 0, b: 0, a: 0}
+  <StrikelineHit>k__BackingField:
+    <PrimaryMaterial>k__BackingField: {fileID: 0}
+    <SecondaryMaterial>k__BackingField: {fileID: 0}
     <DefaultColor>k__BackingField: {r: 1, g: 1, b: 1, a: 1}
     <SecondaryColor>k__BackingField: {r: 1, g: 1, b: 1, a: 1}

@@ -125,8 +125,7 @@ namespace RetroRecord.Engine.Player.Renderer
             m_meshRenderer.material.color = m_colors.MissedColor;
             m_meshRenderer.material.SetColor(EmissionColor, m_colors.MissedEmissionColor);
             m_meshRenderer.enabled = true;
-            m_lineRenderer.startColor = m_colors.MissedLineColor;
-            m_lineRenderer.endColor = m_colors.MissedLineColor;
+            m_lineRenderer.colorGradient = m_colors.MissedLineGradient;
         }
 
         private void OnDestroy()

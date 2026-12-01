@@ -52,14 +52,14 @@ namespace RetroRecord.Engine.Player.Renderer
 
             if (Idx % 2 == 0)
             {
-                m_meshRenderer.material = m_settings.LaneSprite.PrimaryMaterial;
-                m_meshRenderer.material.color = m_settings.LaneSprite.DefaultColor;
+                m_meshRenderer.material = m_settings.Lanes.PrimaryMaterial;
+                m_meshRenderer.material.color = m_settings.Lanes.DefaultColor;
                 m_strikeline.ChangeColor(false);
             }
             else
             {
-                m_meshRenderer.material = m_settings.LaneSprite.SecondaryMaterial;
-                m_meshRenderer.material.color = m_settings.LaneSprite.SecondaryColor;
+                m_meshRenderer.material = m_settings.Lanes.SecondaryMaterial;
+                m_meshRenderer.material.color = m_settings.Lanes.SecondaryColor;
                 m_strikeline.ChangeColor(true);
             }
 
@@ -91,12 +91,12 @@ namespace RetroRecord.Engine.Player.Renderer
             bool isAlt;
             if (Idx % 2 == 0)
             {
-                tempNewColor = m_settings.LaneSprite.DefaultColor;
+                tempNewColor = m_settings.Lanes.DefaultColor;
                 isAlt = false;
             }
             else
             {
-                tempNewColor = m_settings.LaneSprite.SecondaryColor;
+                tempNewColor = m_settings.Lanes.SecondaryColor;
                 isAlt = true;
             }
 
