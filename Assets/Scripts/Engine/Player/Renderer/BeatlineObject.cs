@@ -31,14 +31,7 @@ namespace RetroRecord.Engine.Player.Renderer
         [SerializeField]
         private float m_weakYScale = 0.05f;
 
-        [SerializeField]
-        private float m_eightLaneXScale = 6;
-
-        [SerializeField]
-        private float m_normalXScale = 4.5f;
-        
-        [SerializeField]
-        private float m_easyXScale = 6;
+        private BeatlineColor m_colors;
 
         [SerializeField]
         private float m_hardLanesXPos = -3.5f;
@@ -49,9 +42,10 @@ namespace RetroRecord.Engine.Player.Renderer
         [SerializeField]
         private float m_easyLanesXPos;
 
-        public void Initialize()
+        public void Initialize(BeatlineColor beatlineColor)
         {
-            float scaleX;
+            m_colors = beatlineColor;
+            
             float posXL;
             float posXR;
 
@@ -59,30 +53,26 @@ namespace RetroRecord.Engine.Player.Renderer
             {
                 default:
                 case Difficulty.Hard:
-                    scaleX = m_eightLaneXScale;
+                    SetSprite(m_colors.FourLaneSprite);
                     posXL = m_hardLanesXPos;
                     posXR = -m_hardLanesXPos;
                     break;
                 case Difficulty.Normal:
-                    scaleX = m_normalXScale;
+                    SetSprite(m_colors.ThreeLaneSprite);
                     posXL = m_normalLanesXPos;
                     posXR = -m_normalLanesXPos;
                     break;
                 case Difficulty.Easy:
-                    scaleX = m_easyXScale;
+                    SetSprite(m_colors.FourLaneSprite);
                     posXL = m_easyLanesXPos;
                     posXR = -m_easyLanesXPos;
                     m_rightRenderer.gameObject.SetActive(false);
                     break;
             }
-
-            Vector3 scale = new(scaleX, 1, 1);
             Vector3 posL = new(posXL, 0, 0);
             Vector3 posR = new(posXR, 0, 0);
 
-            m_leftTrans.localScale = scale;
             m_leftTrans.localPosition = posL;
-            m_rightTrans.localScale = scale;
             m_rightTrans.localPosition = posR;
 
             gameObject.SetActive(false);
@@ -93,13 +83,24 @@ namespace RetroRecord.Engine.Player.Renderer
             m_beatline = givenBeatline;
             Time = m_beatline.Time;
             transform.position = new Vector3(0, SyncTrack.TimeToYPos(m_beatline.Time));
-            transform.localScale = m_beatline.Type switch
+            switch (m_beatline.Type)
             {
-                BeatlineType.Measure => new Vector3(1, m_measureYScale, 1),
-                BeatlineType.Strong => new Vector3(1, m_strongYScale, 1),
-                BeatlineType.Weak => new Vector3(1, m_weakYScale, 1),
-                _ => transform.localScale
-            };
+                case BeatlineType.Measure:
+                    transform.localScale = new Vector3(1, m_measureYScale, 1);
+                    SetColor(m_colors.MeasureColor);
+                    break;
+                case BeatlineType.Strong:
+                    transform.localScale = new Vector3(1, m_strongYScale, 1);
+                    SetColor(m_colors.StrongColor);
+                    break;
+                case BeatlineType.Weak:
+                    transform.localScale = new Vector3(1, m_weakYScale, 1);
+                    SetColor(m_colors.WeakColor);
+                    break;
+                default:
+                    transform.localScale = transform.localScale;
+                    break;
+            }
 
             gameObject.SetActive(true);
         }
@@ -107,6 +108,18 @@ namespace RetroRecord.Engine.Player.Renderer
         public void Unload()
         {
             gameObject.SetActive(false);
+        }
+
+        private void SetSprite(Sprite sprite)
+        {
+            m_leftRenderer.sprite = sprite;
+            m_rightRenderer.sprite = sprite;
+        }
+
+        private void SetColor(Color color)
+        {
+            m_leftRenderer.color = color;
+            m_rightRenderer.color = color;
         }
     }
 }

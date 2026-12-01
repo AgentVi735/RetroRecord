@@ -5,18 +5,18 @@ namespace RetroRecord.Engine.Chart
     [CreateAssetMenu(menuName = "Data/Note Color")]
     public class NoteColor : ScriptableObject
     {
-        public Color m_noteColor = Color.white;
+        public Color MainColor = Color.white;
 
         [ColorUsage(showAlpha:true, hdr:true)]
-        public Color m_noteColorEmission = Color.white;
+        public Color MainEmissionColor = Color.white;
 
-        public Color m_missedNoteColor = Color.white;
+        public Color MissedColor = Color.white;
 
         [ColorUsage(showAlpha:true, hdr:true)]
-        public Color m_missedNoteColorEmission = Color.white;
+        public Color MissedEmissionColor = Color.white;
 
-        public Color m_lineColor = Color.white;
+        public Gradient LineGradient;
 
-        public Color m_missedLineColor = Color.white;
+        public Color MissedLineColor = Color.white;
     }
 }

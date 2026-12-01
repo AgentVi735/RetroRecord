@@ -11,5 +11,8 @@ namespace RetroRecord.Engine.Chart
 
         [SerializeField]
         public NoteColor OverrideNoteColors;
+
+        [SerializeField]
+        public BeatlineColor OverrideBeatlineColors;
     }
 }

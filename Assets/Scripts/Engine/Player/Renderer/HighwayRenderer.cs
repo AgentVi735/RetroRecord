@@ -57,6 +57,9 @@ namespace RetroRecord.Engine.Player.Renderer
         private NoteColor m_defaultNoteColors;
 
         [SerializeField]
+        private BeatlineColor m_defaultBeatlineColors;
+
+        [SerializeField]
         private float m_yEndPos;
 
         [SerializeField]
@@ -81,12 +84,16 @@ namespace RetroRecord.Engine.Player.Renderer
             }
 
             m_activeNotes = new List<NoteObject>();
-
+            
+            BeatlineColor beatlineColor = m_defaultBeatlineColors;
+            if (EngineSettings.Song.Customisation.OverrideBeatlineColors != null)
+                beatlineColor = EngineSettings.Song.Customisation.OverrideBeatlineColors;
+            
             m_pooledBeatlines = new List<BeatlineObject>();
             for (int i = 0; i < m_amountOfBeatlinesToPool; i++)
             {
                 BeatlineObject tmp = Instantiate(m_beatlineObjectPrefab, m_beatlinePoolParent);
-                tmp.Initialize();
+                tmp.Initialize(beatlineColor);
                 m_pooledBeatlines.Add(tmp);
             }
 

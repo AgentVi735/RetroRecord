@@ -1263,6 +1263,7 @@ MonoBehaviour:
   - {fileID: 1392678458}
   - {fileID: 1292540238}
   m_defaultNoteColors: {fileID: 11400000, guid: 9979bd122cd245647acc813c0cfcc70c, type: 2}
+  m_defaultBeatlineColors: {fileID: 11400000, guid: 11da589353661bb4db560d36b8c8d879, type: 2}
   m_yEndPos: -2.75
   m_hitboxTransform: {fileID: 1563460893}
   m_perfectHitboxTransform: {fileID: 41079930}
