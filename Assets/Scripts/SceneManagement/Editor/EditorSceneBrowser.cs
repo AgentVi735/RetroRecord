@@ -8,11 +8,11 @@ namespace RetroRecord.SceneManagement.Editor
         [MenuItem("Scenes/Editor/Viany")]
         private static void OpenEditViany() => OpenScene("Assets/Scenes/Editor/Viany.unity");
         
-        [MenuItem("Scenes/Editor/Engine Test")]
-        private static void OpenEditorEngineTest() => OpenScene("Assets/Scenes/Editor/Engine Test.unity");
+        [MenuItem("Scenes/Rhythm Game")]
+        private static void OpenRhythmGame() => OpenScene("Assets/Scenes/Rhythm Game.unity");
         
-        [MenuItem("Scenes/Editor/Library Test")]
-        private static void OpenEditorLibraryTest() => OpenScene("Assets/Scenes/Editor/Library Test.unity");
+        [MenuItem("Scenes/Record Store")]
+        private static void OpenRecordStore() => OpenScene("Assets/Scenes/Record Store.unity");
 
         private static void OpenScene(string scenePath)
         {
