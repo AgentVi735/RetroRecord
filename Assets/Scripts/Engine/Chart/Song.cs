@@ -21,7 +21,8 @@ namespace RetroRecord.Engine.Chart
 
         [SerializeField]
         public LightColor[] Lights;
-        
-        
+
+        [SerializeField]
+        public SongCustomisation Customisation;
     }
 }

@@ -54,6 +54,9 @@ namespace RetroRecord.Engine.Player.Renderer
         public HighwayLane[] Lanes;
 
         [SerializeField]
+        private NoteColor m_defaultNoteColors;
+
+        [SerializeField]
         private float m_yEndPos;
 
         [SerializeField]
@@ -64,11 +67,16 @@ namespace RetroRecord.Engine.Player.Renderer
 
         public void Initialize()
         {
+            NoteColor noteColor = m_defaultNoteColors;
+            if (EngineSettings.Song.Customisation.OverrideNoteColors != null)
+                noteColor = EngineSettings.Song.Customisation.OverrideNoteColors;
+            
             m_pooledNotes = new List<NoteObject>();
             for (int i = 0; i < m_amountOfNotesToPool; i++)
             {
                 NoteObject tmp = Instantiate(m_noteObjectPrefab, m_notePoolParent);
                 tmp.gameObject.SetActive(false);
+                tmp.Initialize(noteColor);
                 m_pooledNotes.Add(tmp);
             }
 
@@ -84,6 +92,27 @@ namespace RetroRecord.Engine.Player.Renderer
 
             m_activeBeatlines = new List<BeatlineObject>();
 
+            LaneSettings[] overrideSettings = null;
+            if (EngineSettings.Song.Customisation.OverrideLanes != null)
+                overrideSettings = EngineSettings.Song.Customisation.OverrideLanes;
+            
+            if (overrideSettings is { Length: > 0 })
+            {
+                if (m_laneSettings.Length < overrideSettings.Length)
+                {
+                    LaneSettings[] tempSettings = m_laneSettings;
+                    m_laneSettings = new LaneSettings[overrideSettings.Length];
+                    for (int i = 0; i < tempSettings.Length; i++)
+                        m_laneSettings[i] = tempSettings[i];
+                }
+                
+                for (int i = 0; i < overrideSettings.Length; i++)
+                {
+                    if (overrideSettings[i] == null) continue;
+                    m_laneSettings[i] = overrideSettings[i];
+                }
+            }
+            
             for (int i = 0; i < Lanes.Length; i++)
             {
                 HighwayLane lane = Lanes[i];

@@ -22,24 +22,7 @@ namespace RetroRecord.Engine.Player.Renderer
         private Vector3 m_defaultRotation = new(-90, 0, 0);
 
         [SerializeField]
-        private Color m_noteColor = Color.white;
-
-        [SerializeField]
-        [ColorUsage(showAlpha:true, hdr:true)]
-        private Color m_noteColorEmission = Color.white;
-
-        [SerializeField]
-        private Color m_missedNoteColor = Color.white;
-
-        [SerializeField]
-        [ColorUsage(showAlpha:true, hdr:true)]
-        private Color m_missedNoteColorEmission = Color.white;
-
-        [SerializeField]
-        private Color m_lineColor = Color.white;
-
-        [SerializeField]
-        private Color m_missedLineColor = Color.white;
+        private NoteColor m_colors;
 
         private InputAction m_sustainAction;
         private bool m_isHoldingSustain;
@@ -48,6 +31,11 @@ namespace RetroRecord.Engine.Player.Renderer
 
         public double DespawnTime { get; private set; }
 
+        public void Initialize(NoteColor noteColor)
+        {
+            m_colors = noteColor;
+        }
+        
         public void Load(Note givenNote, Transform lane)
         {
             m_isHoldingSustain = false;
@@ -57,8 +45,8 @@ namespace RetroRecord.Engine.Player.Renderer
             transform.position = pos;
             m_sustainEndTime = Note.Time + Note.TimeSustainLength;
             DespawnTime = m_sustainEndTime + EngineSettings.MinSecUntilNoteDespawn;
-            m_meshRenderer.material.color = m_noteColor;
-            m_meshRenderer.material.SetColor(EmissionColor, m_noteColorEmission);
+            m_meshRenderer.material.color = m_colors.m_noteColor;
+            m_meshRenderer.material.SetColor(EmissionColor, m_colors.m_noteColorEmission);
             transform.rotation = Quaternion.Euler(m_defaultRotation);
             m_meshRenderer.enabled = true;
 
@@ -69,8 +57,8 @@ namespace RetroRecord.Engine.Player.Renderer
                 positions[0] = new Vector3(pos.x, pos.y, 0);
                 positions[1] = new Vector3(pos.x, sustainHeight, 0);
                 m_lineRenderer.SetPositions(positions);
-                m_lineRenderer.startColor = m_lineColor;
-                m_lineRenderer.endColor = m_lineColor;
+                m_lineRenderer.startColor = m_colors.m_lineColor;
+                m_lineRenderer.endColor = m_colors.m_lineColor;
 
                 m_lineRenderer.enabled = true;
             }
@@ -136,11 +124,11 @@ namespace RetroRecord.Engine.Player.Renderer
 
         public void Miss()
         {
-            m_meshRenderer.material.color = m_missedNoteColor;
-            m_meshRenderer.material.SetColor(EmissionColor, m_missedNoteColorEmission);
+            m_meshRenderer.material.color = m_colors.m_missedNoteColor;
+            m_meshRenderer.material.SetColor(EmissionColor, m_colors.m_missedNoteColorEmission);
             m_meshRenderer.enabled = true;
-            m_lineRenderer.startColor = m_missedLineColor;
-            m_lineRenderer.endColor = m_missedLineColor;
+            m_lineRenderer.startColor = m_colors.m_missedLineColor;
+            m_lineRenderer.endColor = m_colors.m_missedLineColor;
         }
 
         private void OnDestroy()

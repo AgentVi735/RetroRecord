@@ -1262,6 +1262,7 @@ MonoBehaviour:
   - {fileID: 554688994}
   - {fileID: 1392678458}
   - {fileID: 1292540238}
+  m_defaultNoteColors: {fileID: 11400000, guid: 9979bd122cd245647acc813c0cfcc70c, type: 2}
   m_yEndPos: -2.75
   m_hitboxTransform: {fileID: 1563460893}
   m_perfectHitboxTransform: {fileID: 41079930}
@@ -6316,7 +6317,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EngineManager
   m_recordStoreManager: {fileID: 0}
-  m_gameActionReference: {fileID: 2114055875417538941, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_renderTexture: {fileID: 8400000, guid: 8aee48af5584a2f44861b329101a2ecf, type: 2}
   m_gameParent: {fileID: 1487071656}
   m_statisticsDisplay: {fileID: 1031692460}
