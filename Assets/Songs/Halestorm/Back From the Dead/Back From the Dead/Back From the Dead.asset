@@ -15399,6 +15399,14 @@ MonoBehaviour:
     ShowSongInfoEvents:
     - Tick: 2304
       Time: 8.571428571428571
+      Info:
+        SongId: 
+        SongName: Back From the Dead
+        Album: {fileID: 11400000, guid: 1ff4375ebd4146a40a5e72c487cab915, type: 2}
+        OverrideArtist: 
+        Charter: Vicky
+        Difficulty: 0
+        Audio: {fileID: 0}
     Effects:
     - Tick: 768
       Time: 2.857142857142857

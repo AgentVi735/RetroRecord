@@ -6414,10 +6414,10 @@ MonoBehaviour:
   m_statisticsDisplay: {fileID: 1031692460}
   m_engineSettingsObj: {fileID: 11400000, guid: f500ad84e08d5ec4e8df06dd30d4a4ee, type: 2}
   m_inputSettings: {fileID: 11400000, guid: 2283e48c20b38e445b8d652034457756, type: 2}
-  m_highwayRenderer: {fileID: 539115988}
-  m_lightManager: {fileID: 1336867527}
-  m_effectsManager: {fileID: 80239994}
-  m_songInfoDisplay: {fileID: 1803524845}
+  HighwayRenderer: {fileID: 539115988}
+  LightManager: {fileID: 1336867527}
+  EffectsManager: {fileID: 80239994}
+  SongInfoDisplay: {fileID: 1803524845}
   m_songDurationDisplay: {fileID: 1613336127}
   m_autoStart: 1
   m_delayUntilStart: 1

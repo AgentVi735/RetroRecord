@@ -1,9 +1,15 @@
-﻿namespace RetroRecord.Engine.Chart.Events
+﻿using System;
+using UnityEngine;
+
+namespace RetroRecord.Engine.Chart.Events
 {
-    [System.Serializable]
+    [Serializable]
     public class ShowSongInfoEvent : SongItem
     {
         public override SongItemType GetItemType() => SongItemType.ShowSongInfo;
+
+        [SerializeField]
+        public SongInfo Info;
         
         public new static ShowSongInfoEvent Clone(SongItem item)
         {

@@ -1,5 +1,6 @@
 ﻿using System.Collections;
 using RetroRecord.Audio;
+using RetroRecord.Engine.Chart;
 using RetroRecord.Engine.Effects;
 using RetroRecord.Engine.Lights;
 using RetroRecord.Engine.Player.Renderer;
@@ -28,13 +29,13 @@ namespace RetroRecord.Engine.Player
 
         [SerializeField]
         private StatisticsDisplay m_statisticsDisplay;
-        
-        public EngineSettings EngineSettings { get; private set; }
+
+        private EngineSettings EngineSettings;
         
         [SerializeField]
         private EngineSettingsObj m_engineSettingsObj;
 
-        private BassManager BassManager { get; set; }
+        private BassManager BassManager;
 
         public BassAudioPlayer BassAudioPlayer { get; private set; }
         
@@ -45,21 +46,18 @@ namespace RetroRecord.Engine.Player
         [SerializeField]
         private InputSettings m_inputSettings;
 
-        [SerializeField]
-        public HighwayRenderer m_highwayRenderer;
+        public HighwayRenderer HighwayRenderer;
 
-        private SongPlayer SongPlayer { get; set; }
+        private SongPlayer SongPlayer;
 
-        [SerializeField]
-        public LightManager m_lightManager;
+        public LightManager LightManager;
 
-        [SerializeField]
-        public EffectsManager m_effectsManager;
+        public EffectsManager EffectsManager;
 
-        private StatisticsManager StatisticsManager { get; set; }
+        private StatisticsManager StatisticsManager;
 
         [SerializeField]
-        public SongInfoDisplay m_songInfoDisplay;
+        public SongInfoDisplay SongInfoDisplay;
 
         [SerializeField]
         private SongDurationDisplay m_songDurationDisplay;
@@ -80,13 +78,12 @@ namespace RetroRecord.Engine.Player
             BassManager = new BassManager();
             BassAudioPlayer = new BassAudioPlayer();
             SongPlayer = new SongPlayer(this);
-            m_highwayRenderer.InitializeLanes();
-            m_lightManager.Initialize();
+            HighwayRenderer.InitializeLanes();
+            LightManager.Initialize();
             StatisticsManager = new StatisticsManager();
             InputManager = new InputManager(this, m_inputSettings);
             NotesManager = new NotesManager(this);
-            m_highwayRenderer.InitializeNotes(this);
-            StartCoroutine(m_songInfoDisplay.Initialize(EngineSettings.Song.SongInfo));
+            HighwayRenderer.InitializeNotes(this);
         }
 
         private void OnDestroy()
@@ -112,8 +109,8 @@ namespace RetroRecord.Engine.Player
             
             SongPlayer.ManualUpdate();
             NotesManager.ManualUpdate();
-            m_highwayRenderer.ManualUpdate();
-            m_lightManager.ManualUpdate();
+            HighwayRenderer.ManualUpdate();
+            LightManager.ManualUpdate();
             InputManager.ManualUpdate();
         }
 

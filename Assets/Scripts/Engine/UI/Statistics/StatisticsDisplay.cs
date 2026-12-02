@@ -72,7 +72,6 @@ namespace RetroRecord.Engine.UI.Statistics
             m_notesHitText.text = $"{statistics.NotesHit} / {statistics.TotalNotes} ({hitPercentage}%)";
             m_perfectNotesHitText.text = $"{statistics.PerfectNotes} ({perfectPercentage}%)";
             m_notesMissedText.text = $"{statistics.NotesMissed}";
-            
             statistics.Difficulty = EngineSettings.Difficulty;
             StatisticsManager.Instance.OverrideStatistics(statistics);
         }

@@ -19,7 +19,7 @@ namespace RetroRecord.Engine.Player
         private GlobalEventsTrack m_globalEvents;
 
         private readonly List<Beatline> m_beatlines = new();
-        private List<Beatline> m_strongBeatlines = new();
+        private readonly List<Beatline> m_strongBeatlines = new();
 
         private bool m_isPlaying;
 
@@ -123,6 +123,30 @@ namespace RetroRecord.Engine.Player
             
             m_globalEvents.SetItems();
             m_currentGlobalEventIndex = m_globalEvents.GetCurrentTimeIndex(spawnTime);
+            
+            SongInfo songInfo = EngineSettings.Song.SongInfo;
+            if (m_globalEvents.ShowSongInfoEvents.Length > 0)
+            {
+                if (m_currentGlobalEventIndex == 0)
+                    songInfo = m_globalEvents.ShowSongInfoEvents[0].Info;
+                else
+                {
+                    EventItem highestItem = null;
+                
+                    for (int i = 0; i < m_currentGlobalEventIndex; i++)
+                    {
+                        EventItem currentItem = m_globalEvents.Items[i];
+                        if (currentItem.ItemType == SongItemType.ShowSongInfo)
+                            highestItem = currentItem;
+                    }
+
+                    songInfo = highestItem != null
+                        ? m_globalEvents.ShowSongInfoEvents[highestItem.Index].Info
+                        : m_globalEvents.ShowSongInfoEvents[0].Info;
+                }
+            }
+            
+            m_engineManager.StartCoroutine(m_engineManager.SongInfoDisplay.Initialize(songInfo));
 
             LightsEvent currentSidesLights = null;
             LightsEvent currentLanesLights = null;
@@ -135,7 +159,7 @@ namespace RetroRecord.Engine.Player
                 }
                 
                 if (item.Time > spawnTime) continue;
-                switch (m_engineManager.m_lightManager.GetLightSide(item))
+                switch (m_engineManager.LightManager.GetLightSide(item))
                 {
                     default:
                     case LightSide.All:
@@ -152,9 +176,9 @@ namespace RetroRecord.Engine.Player
             }
 
             if (currentSidesLights != null)
-                m_engineManager.m_lightManager.OnLightEvent(currentSidesLights);
+                m_engineManager.LightManager.OnLightEvent(currentSidesLights);
             if (currentLanesLights != null)
-                m_engineManager.m_lightManager.OnLightEvent(currentLanesLights);
+                m_engineManager.LightManager.OnLightEvent(currentLanesLights);
 
             GenerateBeatlines(noteChart.LastTick);
             RefreshStrongBeats();
@@ -179,7 +203,7 @@ namespace RetroRecord.Engine.Player
             if (!SongPlayer.Instance.HasStarted)
                 return;
 
-            m_engineManager.m_highwayRenderer.UpdatePos(SyncTrack.TimeToYPos(SongPlayer.ConvertedCurrentInputTime));
+            m_engineManager.HighwayRenderer.UpdatePos(SyncTrack.TimeToYPos(SongPlayer.ConvertedCurrentInputTime));
 
             // Check for next note
             if (m_currentGroupIndex < m_noteGroups.Length)
@@ -264,7 +288,7 @@ namespace RetroRecord.Engine.Player
                    currentBeatline.Time <= SongPlayer.ConvertedCurrentInputTime +
                    EngineSettings.NoteSpawnDistance)
             {
-                m_engineManager.m_highwayRenderer.SpawnBeatline(currentBeatline);
+                m_engineManager.HighwayRenderer.SpawnBeatline(currentBeatline);
 
                 m_currentBeatlineIndex++;
                 if (m_currentBeatlineIndex < m_beatlines.Count)
@@ -295,16 +319,19 @@ namespace RetroRecord.Engine.Player
             switch (item.ItemType)
             {
                 case SongItemType.LaneSwitch:
-                    m_engineManager.m_highwayRenderer.ChangeLaneLayout(m_localEvents.LaneSwitchEvents[item.Index].Lanes);
+                    m_engineManager.HighwayRenderer.ChangeLaneLayout(m_localEvents.LaneSwitchEvents[item.Index].Lanes);
                     break;
                 case SongItemType.ShowSongInfo:
-                    m_engineManager.m_songInfoDisplay.ShowSongNameEvent(item.Time);
+                    ShowSongInfoEvent nextEvent = null;
+                    if (m_globalEvents.ShowSongInfoEvents.Length - 1 > item.Index)
+                        nextEvent = m_globalEvents.ShowSongInfoEvents[item.Index + 1];
+                    m_engineManager.SongInfoDisplay.ShowSongInfoEvent(m_globalEvents.ShowSongInfoEvents[item.Index], nextEvent);
                     break;
                 case SongItemType.Effect:
-                    m_engineManager.m_effectsManager.ShowEffect(m_globalEvents.Effects[item.Index]);
+                    m_engineManager.EffectsManager.ShowEffect(m_globalEvents.Effects[item.Index]);
                     break;
                 case SongItemType.Light:
-                    m_engineManager.m_lightManager.OnLightEvent(m_globalEvents.Lights[item.Index]);
+                    m_engineManager.LightManager.OnLightEvent(m_globalEvents.Lights[item.Index]);
                     break;
             }
         }

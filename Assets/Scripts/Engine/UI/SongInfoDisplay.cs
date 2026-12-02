@@ -1,5 +1,6 @@
 ﻿using System.Collections;
 using RetroRecord.Engine.Chart;
+using RetroRecord.Engine.Chart.Events;
 using RetroRecord.Engine.Player;
 using RetroRecord.Engine.Settings;
 using TMPro;
@@ -53,16 +54,16 @@ namespace RetroRecord.Engine.UI
             gameObject.SetActive(false);
         }
         
-        public void ShowSongNameEvent(double eventTime)
+        public void ShowSongInfoEvent(ShowSongInfoEvent infoEvent, ShowSongInfoEvent nextEvent)
         {
             m_canvasGroup.alpha = 0;
             m_canvasGroup.gameObject.SetActive(true);
-            StartCoroutine(ShowSongNameLoop(eventTime));
+            StartCoroutine(ShowSongInfoLoop(infoEvent, nextEvent));
         }
 
-        private IEnumerator ShowSongNameLoop(double eventTime)
+        private IEnumerator ShowSongInfoLoop(ShowSongInfoEvent infoEvent, ShowSongInfoEvent nextEvent)
         {
-
+            double eventTime = infoEvent.Time;
             float startTime = (float)eventTime;
             float totalTime = 60 * EngineSettings.ShowSongNameBeatCount / NotesManager.s_CurrentTempo;
             float time = startTime + totalTime;
@@ -91,7 +92,14 @@ namespace RetroRecord.Engine.UI
             }
 
             m_canvasGroup.alpha = 0;
-            m_canvasGroup.gameObject.SetActive(false);
+
+            if (nextEvent == null)
+            {
+                m_canvasGroup.gameObject.SetActive(false);
+                yield break;
+            }
+
+            StartCoroutine(Initialize(nextEvent.Info));
         }
     }
 }

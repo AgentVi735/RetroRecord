@@ -235,7 +235,38 @@ namespace RetroRecord.Engine.Chart.Editor
                 path = path.Remove(path.Length - amtToRemove - 1, amtToRemove);
             }
 
-            ConvertSong(path);
+            ShowSongInfoEvent[] prevInfoEvents = song.GlobalEvents.ShowSongInfoEvents;
+            
+            Song convertedSong = ConvertSong(path);
+
+            if (convertedSong.GlobalEvents.ShowSongInfoEvents.Length > 0)
+            {
+                for (int i = 0; i < convertedSong.GlobalEvents.ShowSongInfoEvents.Length; i++)
+                {
+                    if (prevInfoEvents.Length <= i)
+                        break;
+                    
+                    ShowSongInfoEvent newInfoEvent = convertedSong.GlobalEvents.ShowSongInfoEvents[i];
+                    ShowSongInfoEvent oldInfoEvent = prevInfoEvents[i];
+
+                    if (newInfoEvent.Tick != oldInfoEvent.Tick) continue;
+                    
+                    SongInfo newInfo = SongInfo.CloneLite(oldInfoEvent.Info);
+                    
+                    if (string.IsNullOrEmpty(newInfo.SongName))
+                        newInfo.SongName = song.SongInfo.SongName;
+                    if (newInfo.Album == null)
+                        newInfo.Album = song.SongInfo.Album;
+                    if (string.IsNullOrEmpty(newInfo.OverrideArtist))
+                        newInfo.OverrideArtist = song.SongInfo.OverrideArtist;
+                    if (string.IsNullOrEmpty(newInfo.Charter))
+                        newInfo.Charter = song.SongInfo.Charter;
+
+                    convertedSong.GlobalEvents.ShowSongInfoEvents[i].Info = newInfo;
+                }
+                
+                EditorUtility.SetDirty(convertedSong);
+            }
 
             AssetDatabase.Refresh();
         }
@@ -349,12 +380,37 @@ namespace RetroRecord.Engine.Chart.Editor
                     album.Cover = AssetDatabase.LoadAssetAtPath<Sprite>(assetsAlbumPath + s_albumLibrary.CoverFileName);
             }
 
-            song.SongInfo.SongId = $"{album.ArtistName}.{album.AlbumName}.{song.SongInfo.SongName}";
-
             EditorUtility.SetDirty(album);
             Debug.Log("Saved Album at: " + assetsAlbumPath);
 
             song.SongInfo.Album = album;
+            
+            song.SongInfo.SongId = $"{album.ArtistName}.{album.AlbumName}.{song.SongInfo.SongName}";
+
+            if (song.GlobalEvents.ShowSongInfoEvents.Length > 0)
+            {
+                foreach (ShowSongInfoEvent infoEvent in song.GlobalEvents.ShowSongInfoEvents)
+                {
+                    SongInfo newInfo = null;
+                    
+                    if (infoEvent.Info != null)
+                    {
+                        SongInfo.CloneLite(infoEvent.Info);
+                        if (string.IsNullOrEmpty(newInfo.SongName))
+                            newInfo.SongName = song.SongInfo.SongName;
+                        if (newInfo.Album == null)
+                            newInfo.Album = song.SongInfo.Album;
+                        if (string.IsNullOrEmpty(newInfo.OverrideArtist))
+                            newInfo.OverrideArtist = song.SongInfo.OverrideArtist;
+                        if (string.IsNullOrEmpty(newInfo.Charter))
+                            newInfo.Charter = song.SongInfo.Charter;
+                    }
+                    else
+                        newInfo = SongInfo.CloneLite(song.SongInfo);
+                    
+                    infoEvent.Info = newInfo;
+                }
+            }
 
             EditorUtility.SetDirty(song);
             Debug.Log("Saved Song at: " + fullPath + rawSongInfo.songName + ".asset");

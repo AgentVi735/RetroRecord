@@ -4137,6 +4137,3295 @@ MonoBehaviour:
         Lane: 5
         TickSustainLength: 288
         TimeSustainLength: 1
+    - Tick: 34368
+      Time: 117.67013849571241
+      Notes:
+      - Tick: 34368
+        Time: 117.67013849571241
+        Lane: 0
+        TickSustainLength: 960
+        TimeSustainLength: 1.5045685279187921
+    - Tick: 41664
+      Time: 129.08558785264674
+      Notes:
+      - Tick: 41664
+        Time: 129.08558785264674
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 41856
+      Time: 129.3964686816623
+      Notes:
+      - Tick: 41856
+        Time: 129.3964686816623
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 42048
+      Time: 129.70734951067783
+      Notes:
+      - Tick: 42048
+        Time: 129.70734951067783
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 42240
+      Time: 130.0182303396934
+      Notes:
+      - Tick: 42240
+        Time: 130.0182303396934
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 42432
+      Time: 130.32435278867297
+      Notes:
+      - Tick: 42432
+        Time: 130.32435278867297
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 42624
+      Time: 130.63047523765258
+      Notes:
+      - Tick: 42624
+        Time: 130.63047523765258
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.3061224489795791
+    - Tick: 42816
+      Time: 130.93659768663215
+      Notes:
+      - Tick: 42816
+        Time: 130.93659768663215
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.3061224489796075
+    - Tick: 43200
+      Time: 131.53974983858205
+      Notes:
+      - Tick: 43200
+        Time: 131.53974983858205
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 43344
+      Time: 131.7625221158098
+      Notes:
+      - Tick: 43344
+        Time: 131.7625221158098
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 43440
+      Time: 131.91103696729493
+      Notes:
+      - Tick: 43440
+        Time: 131.91103696729493
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 43584
+      Time: 132.13380924452267
+      Notes:
+      - Tick: 43584
+        Time: 132.13380924452267
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.29702970297029196
+    - Tick: 43776
+      Time: 132.43083894749296
+      Notes:
+      - Tick: 43776
+        Time: 132.43083894749296
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.30150753768845107
+    - Tick: 43968
+      Time: 132.7323464851814
+      Notes:
+      - Tick: 43968
+        Time: 132.7323464851814
+        Lane: 2
+        TickSustainLength: 144
+        TimeSustainLength: 0.2261306532663241
+    - Tick: 44160
+      Time: 133.03385402286983
+      Notes:
+      - Tick: 44160
+        Time: 133.03385402286983
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 44256
+      Time: 133.18460779171406
+      Notes:
+      - Tick: 44256
+        Time: 133.18460779171406
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.15075376884422553
+    - Tick: 44448
+      Time: 133.4861153294025
+      Notes:
+      - Tick: 44448
+        Time: 133.4861153294025
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 44928
+      Time: 134.2398841736236
+      Notes:
+      - Tick: 44928
+        Time: 134.2398841736236
+        Lane: 2
+        TickSustainLength: 288
+        TimeSustainLength: 0.4522613065326766
+    - Tick: 45312
+      Time: 134.84289924900048
+      Notes:
+      - Tick: 45312
+        Time: 134.84289924900048
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.31088082901553094
+    - Tick: 45696
+      Time: 135.46466090703157
+      Notes:
+      - Tick: 45696
+        Time: 135.46466090703157
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.31088082901553094
+    - Tick: 45888
+      Time: 135.7755417360471
+      Notes:
+      - Tick: 45888
+        Time: 135.7755417360471
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.31088082901555936
+    - Tick: 46656
+      Time: 136.97751167397357
+      Notes:
+      - Tick: 46656
+        Time: 136.97751167397357
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 46848
+      Time: 137.27454137694386
+      Notes:
+      - Tick: 46848
+        Time: 137.27454137694386
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.29702970297029196
+    - Tick: 47040
+      Time: 137.57157107991415
+      Notes:
+      - Tick: 47040
+        Time: 137.57157107991415
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 47136
+      Time: 137.7200859313993
+      Notes:
+      - Tick: 47136
+        Time: 137.7200859313993
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 47328
+      Time: 138.0171156343696
+      Notes:
+      - Tick: 47328
+        Time: 138.0171156343696
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.29702970297029196
+    - Tick: 47616
+      Time: 138.46266018882503
+      Notes:
+      - Tick: 47616
+        Time: 138.46266018882503
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 47808
+      Time: 138.7672287167438
+      Notes:
+      - Tick: 47808
+        Time: 138.7672287167438
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+      - Tick: 47808
+        Time: 138.7672287167438
+        Lane: 3
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 48000
+      Time: 139.07179724466258
+      Notes:
+      - Tick: 48000
+        Time: 139.07179724466258
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+      - Tick: 48000
+        Time: 139.07179724466258
+        Lane: 3
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 48192
+      Time: 139.37636577258138
+      Notes:
+      - Tick: 48192
+        Time: 139.37636577258138
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+      - Tick: 48192
+        Time: 139.37636577258138
+        Lane: 3
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 48384
+      Time: 139.68093430050016
+      Notes:
+      - Tick: 48384
+        Time: 139.68093430050016
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+      - Tick: 48384
+        Time: 139.68093430050016
+        Lane: 3
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 48576
+      Time: 139.9918151295157
+      Notes:
+      - Tick: 48576
+        Time: 139.9918151295157
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+      - Tick: 48576
+        Time: 139.9918151295157
+        Lane: 3
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 48768
+      Time: 140.30269595853125
+      Notes:
+      - Tick: 48768
+        Time: 140.30269595853125
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+      - Tick: 48768
+        Time: 140.30269595853125
+        Lane: 3
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 48960
+      Time: 140.61357678754678
+      Notes:
+      - Tick: 48960
+        Time: 140.61357678754678
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+      - Tick: 48960
+        Time: 140.61357678754678
+        Lane: 3
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 49344
+      Time: 141.23058006554191
+      Notes:
+      - Tick: 49344
+        Time: 141.23058006554191
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 49536
+      Time: 141.53670251452152
+      Notes:
+      - Tick: 49536
+        Time: 141.53670251452152
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 49728
+      Time: 141.8428249635011
+      Notes:
+      - Tick: 49728
+        Time: 141.8428249635011
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 49920
+      Time: 142.1489474124807
+      Notes:
+      - Tick: 49920
+        Time: 142.1489474124807
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 49968
+      Time: 142.2232048382233
+      Notes:
+      - Tick: 49968
+        Time: 142.2232048382233
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 50112
+      Time: 142.445977115451
+      Notes:
+      - Tick: 50112
+        Time: 142.445977115451
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 50304
+      Time: 142.7430068184213
+      Notes:
+      - Tick: 50304
+        Time: 142.7430068184213
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 50496
+      Time: 143.0400365213916
+      Notes:
+      - Tick: 50496
+        Time: 143.0400365213916
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 50544
+      Time: 143.11429394713417
+      Notes:
+      - Tick: 50544
+        Time: 143.11429394713417
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 50688
+      Time: 143.3370662243619
+      Notes:
+      - Tick: 50688
+        Time: 143.3370662243619
+        Lane: 2
+        TickSustainLength: 336
+        TimeSustainLength: 0.5357142857142776
+    - Tick: 51072
+      Time: 143.9493111223211
+      Notes:
+      - Tick: 51072
+        Time: 143.9493111223211
+        Lane: 2
+        TickSustainLength: 336
+        TimeSustainLength: 0.5357142857142776
+    - Tick: 51456
+      Time: 144.56155602028028
+      Notes:
+      - Tick: 51456
+        Time: 144.56155602028028
+        Lane: 2
+        TickSustainLength: 336
+        TimeSustainLength: 0.5357142857142776
+    - Tick: 51840
+      Time: 145.17380091823946
+      Notes:
+      - Tick: 51840
+        Time: 145.17380091823946
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.3061224489795791
+    - Tick: 52032
+      Time: 145.47992336721904
+      Notes:
+      - Tick: 52032
+        Time: 145.47992336721904
+        Lane: 1
+        TickSustainLength: 192
+        TimeSustainLength: 0.3061224489796075
+    - Tick: 52224
+      Time: 145.78604581619865
+      Notes:
+      - Tick: 52224
+        Time: 145.78604581619865
+        Lane: 0
+        TickSustainLength: 192
+        TimeSustainLength: 0.29850746268655826
+    - Tick: 52416
+      Time: 146.0845532788852
+      Notes:
+      - Tick: 52416
+        Time: 146.0845532788852
+        Lane: 1
+        TickSustainLength: 144
+        TimeSustainLength: 0.2238805970149258
+    - Tick: 52800
+      Time: 146.68156820425835
+      Notes:
+      - Tick: 52800
+        Time: 146.68156820425835
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 52992
+      Time: 146.9800756669449
+      Notes:
+      - Tick: 52992
+        Time: 146.9800756669449
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 53184
+      Time: 147.2785831296315
+      Notes:
+      - Tick: 53184
+        Time: 147.2785831296315
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 53280
+      Time: 147.42783686097476
+      Notes:
+      - Tick: 53280
+        Time: 147.42783686097476
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 53376
+      Time: 147.57709059231806
+      Notes:
+      - Tick: 53376
+        Time: 147.57709059231806
+        Lane: 2
+        TickSustainLength: 288
+        TimeSustainLength: 0.4477611940298516
+    - Tick: 53760
+      Time: 148.1741055176912
+      Notes:
+      - Tick: 53760
+        Time: 148.1741055176912
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 54144
+      Time: 148.78324257352875
+      Notes:
+      - Tick: 54144
+        Time: 148.78324257352875
+        Lane: 2
+        TickSustainLength: 288
+        TimeSustainLength: 0.45685279187819106
+    - Tick: 54528
+      Time: 149.39237962936633
+      Notes:
+      - Tick: 54528
+        Time: 149.39237962936633
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 54912
+      Time: 150.00151668520388
+      Notes:
+      - Tick: 54912
+        Time: 150.00151668520388
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.15228426395941597
+    - Tick: 55104
+      Time: 150.30608521312269
+      Notes:
+      - Tick: 55104
+        Time: 150.30608521312269
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.15228426395938754
+    - Tick: 55296
+      Time: 150.61065374104146
+      Notes:
+      - Tick: 55296
+        Time: 150.61065374104146
+        Lane: 2
+        TickSustainLength: 288
+        TimeSustainLength: 0.45685279187816263
+    - Tick: 55680
+      Time: 151.219790796879
+      Notes:
+      - Tick: 55680
+        Time: 151.219790796879
+        Lane: 2
+        TickSustainLength: 288
+        TimeSustainLength: 0.45685279187819106
+    - Tick: 56064
+      Time: 151.8289278527166
+      Notes:
+      - Tick: 56064
+        Time: 151.8289278527166
+        Lane: 2
+        TickSustainLength: 288
+        TimeSustainLength: 0.45685279187816263
+    - Tick: 56448
+      Time: 152.43806490855414
+      Notes:
+      - Tick: 56448
+        Time: 152.43806490855414
+        Lane: 2
+        TickSustainLength: 288
+        TimeSustainLength: 0.45685279187819106
+    - Tick: 56832
+      Time: 153.04720196439172
+      Notes:
+      - Tick: 56832
+        Time: 153.04720196439172
+        Lane: 2
+        TickSustainLength: 768
+        TimeSustainLength: 1.2060301507537758
+    - Tick: 57792
+      Time: 154.55473965283392
+      Notes:
+      - Tick: 57792
+        Time: 154.55473965283392
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 57984
+      Time: 154.85624719052237
+      Notes:
+      - Tick: 57984
+        Time: 154.85624719052237
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 58176
+      Time: 155.15775472821082
+      Notes:
+      - Tick: 58176
+        Time: 155.15775472821082
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 58368
+      Time: 155.45926226589927
+      Notes:
+      - Tick: 58368
+        Time: 155.45926226589927
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 58560
+      Time: 155.76229256892958
+      Notes:
+      - Tick: 58560
+        Time: 155.76229256892958
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 58752
+      Time: 156.06532287195986
+      Notes:
+      - Tick: 58752
+        Time: 156.06532287195986
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 58944
+      Time: 156.36835317499018
+      Notes:
+      - Tick: 58944
+        Time: 156.36835317499018
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.30303030303031164
+    - Tick: 59136
+      Time: 156.6713834780205
+      Notes:
+      - Tick: 59136
+        Time: 156.6713834780205
+        Lane: 1
+        TickSustainLength: 192
+        TimeSustainLength: 0.29850746268655826
+    - Tick: 59328
+      Time: 156.96989094070705
+      Notes:
+      - Tick: 59328
+        Time: 156.96989094070705
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.2985074626865867
+    - Tick: 59808
+      Time: 157.71615959742348
+      Notes:
+      - Tick: 59808
+        Time: 157.71615959742348
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.14925373134326492
+    - Tick: 59904
+      Time: 157.86541332876675
+      Notes:
+      - Tick: 59904
+        Time: 157.86541332876675
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 60000
+      Time: 158.01541332876675
+      Notes:
+      - Tick: 60000
+        Time: 158.01541332876675
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.15000000000000568
+    - Tick: 60096
+      Time: 158.16541332876676
+      Notes:
+      - Tick: 60096
+        Time: 158.16541332876676
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 60192
+      Time: 158.31541332876674
+      Notes:
+      - Tick: 60192
+        Time: 158.31541332876674
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 60384
+      Time: 158.61541332876675
+      Notes:
+      - Tick: 60384
+        Time: 158.61541332876675
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 60576
+      Time: 158.91541332876676
+      Notes:
+      - Tick: 60576
+        Time: 158.91541332876676
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 60768
+      Time: 159.21541332876674
+      Notes:
+      - Tick: 60768
+        Time: 159.21541332876674
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 60864
+      Time: 159.36541332876675
+      Notes:
+      - Tick: 60864
+        Time: 159.36541332876675
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.15000000000000568
+    - Tick: 61056
+      Time: 159.66541332876676
+      Notes:
+      - Tick: 61056
+        Time: 159.66541332876676
+        Lane: 2
+        TickSustainLength: 144
+        TimeSustainLength: 0.22499999999999432
+    - Tick: 61248
+      Time: 159.96541332876674
+      Notes:
+      - Tick: 61248
+        Time: 159.96541332876674
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 61440
+      Time: 160.26541332876675
+      Notes:
+      - Tick: 61440
+        Time: 160.26541332876675
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 61536
+      Time: 160.41769759272614
+      Notes:
+      - Tick: 61536
+        Time: 160.41769759272614
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 61632
+      Time: 160.56998185668553
+      Notes:
+      - Tick: 61632
+        Time: 160.56998185668553
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 61728
+      Time: 160.72226612064492
+      Notes:
+      - Tick: 61728
+        Time: 160.72226612064492
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 61920
+      Time: 161.02683464856372
+      Notes:
+      - Tick: 61920
+        Time: 161.02683464856372
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 62112
+      Time: 161.3314031764825
+      Notes:
+      - Tick: 62112
+        Time: 161.3314031764825
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 62208
+      Time: 161.48368744044188
+      Notes:
+      - Tick: 62208
+        Time: 161.48368744044188
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 62304
+      Time: 161.63294117178518
+      Notes:
+      - Tick: 62304
+        Time: 161.63294117178518
+        Lane: 2
+        TickSustainLength: 144
+        TimeSustainLength: 0.2238805970149258
+    - Tick: 62592
+      Time: 162.08070236581503
+      Notes:
+      - Tick: 62592
+        Time: 162.08070236581503
+        Lane: 2
+        TickSustainLength: 144
+        TimeSustainLength: 0.2238805970149258
+    - Tick: 62784
+      Time: 162.3792098285016
+      Notes:
+      - Tick: 62784
+        Time: 162.3792098285016
+        Lane: 2
+        TickSustainLength: 768
+        TimeSustainLength: 1.212213046442912
+    - Tick: 63936
+      Time: 164.19902170589359
+      Notes:
+      - Tick: 63936
+        Time: 164.19902170589359
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 64128
+      Time: 164.50205200892387
+      Notes:
+      - Tick: 64128
+        Time: 164.50205200892387
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 64320
+      Time: 164.80508231195418
+      Notes:
+      - Tick: 64320
+        Time: 164.80508231195418
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 64512
+      Time: 165.1081126149845
+      Notes:
+      - Tick: 64512
+        Time: 165.1081126149845
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 64704
+      Time: 165.41114291801478
+      Notes:
+      - Tick: 64704
+        Time: 165.41114291801478
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 64896
+      Time: 165.7141732210451
+      Notes:
+      - Tick: 64896
+        Time: 165.7141732210451
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 65088
+      Time: 166.0172035240754
+      Notes:
+      - Tick: 65088
+        Time: 166.0172035240754
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.30303030303031164
+    - Tick: 65280
+      Time: 166.3202338271057
+      Notes:
+      - Tick: 65280
+        Time: 166.3202338271057
+        Lane: 1
+        TickSustainLength: 192
+        TimeSustainLength: 0.2955665024630605
+    - Tick: 65472
+      Time: 166.61580032956877
+      Notes:
+      - Tick: 65472
+        Time: 166.61580032956877
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.2955665024630605
+    - Tick: 66048
+      Time: 167.50249983695792
+      Notes:
+      - Tick: 66048
+        Time: 167.50249983695792
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.15306122448978954
+    - Tick: 66144
+      Time: 167.6555610614477
+      Notes:
+      - Tick: 66144
+        Time: 167.6555610614477
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 66240
+      Time: 167.8086222859375
+      Notes:
+      - Tick: 66240
+        Time: 167.8086222859375
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 66336
+      Time: 167.96168351042732
+      Notes:
+      - Tick: 66336
+        Time: 167.96168351042732
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 66432
+      Time: 168.1147447349171
+      Notes:
+      - Tick: 66432
+        Time: 168.1147447349171
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 66528
+      Time: 168.2678059594069
+      Notes:
+      - Tick: 66528
+        Time: 168.2678059594069
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 66624
+      Time: 168.4208671838967
+      Notes:
+      - Tick: 66624
+        Time: 168.4208671838967
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 66720
+      Time: 168.5739284083865
+      Notes:
+      - Tick: 66720
+        Time: 168.5739284083865
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.15306122448978954
+    - Tick: 66816
+      Time: 168.7269896328763
+      Notes:
+      - Tick: 66816
+        Time: 168.7269896328763
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.15306122448978954
+    - Tick: 66912
+      Time: 168.8800508573661
+      Notes:
+      - Tick: 66912
+        Time: 168.8800508573661
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 67008
+      Time: 169.03311208185588
+      Notes:
+      - Tick: 67008
+        Time: 169.03311208185588
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 67104
+      Time: 169.18617330634567
+      Notes:
+      - Tick: 67104
+        Time: 169.18617330634567
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 67200
+      Time: 169.33923453083548
+      Notes:
+      - Tick: 67200
+        Time: 169.33923453083548
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 67296
+      Time: 169.49229575532527
+      Notes:
+      - Tick: 67296
+        Time: 169.49229575532527
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.15306122448978954
+    - Tick: 67488
+      Time: 169.79841820430485
+      Notes:
+      - Tick: 67488
+        Time: 169.79841820430485
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.15306122448981796
+    - Tick: 67584
+      Time: 169.95147942879467
+      Notes:
+      - Tick: 67584
+        Time: 169.95147942879467
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 67680
+      Time: 170.10073316013796
+      Notes:
+      - Tick: 67680
+        Time: 170.10073316013796
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 67776
+      Time: 170.24998689148123
+      Notes:
+      - Tick: 67776
+        Time: 170.24998689148123
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 67872
+      Time: 170.39924062282452
+      Notes:
+      - Tick: 67872
+        Time: 170.39924062282452
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.14925373134329334
+    - Tick: 68064
+      Time: 170.69774808551108
+      Notes:
+      - Tick: 68064
+        Time: 170.69774808551108
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 68304
+      Time: 171.0708824138693
+      Notes:
+      - Tick: 68304
+        Time: 171.0708824138693
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 68640
+      Time: 171.5977705860736
+      Notes:
+      - Tick: 68640
+        Time: 171.5977705860736
+        Lane: 2
+        TickSustainLength: 384
+        TimeSustainLength: 0.6030150753768737
+    - Tick: 69024
+      Time: 172.20078566145048
+      Notes:
+      - Tick: 69024
+        Time: 172.20078566145048
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 70176
+      Time: 173.98954848006846
+      Notes:
+      - Tick: 70176
+        Time: 173.98954848006846
+        Lane: 2
+        TickSustainLength: 288
+        TimeSustainLength: 0.4615384615384812
+    - Tick: 70656
+      Time: 174.75877924929924
+      Notes:
+      - Tick: 70656
+        Time: 174.75877924929924
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 72288
+      Time: 177.3284457636894
+      Notes:
+      - Tick: 72288
+        Time: 177.3284457636894
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.15151515151515582
+    - Tick: 72480
+      Time: 177.6314760667197
+      Notes:
+      - Tick: 72480
+        Time: 177.6314760667197
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.1515151515151274
+    - Tick: 72672
+      Time: 177.93450636974998
+      Notes:
+      - Tick: 72672
+        Time: 177.93450636974998
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 72864
+      Time: 178.2375366727803
+      Notes:
+      - Tick: 72864
+        Time: 178.2375366727803
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 73056
+      Time: 178.5405669758106
+      Notes:
+      - Tick: 73056
+        Time: 178.5405669758106
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 73248
+      Time: 178.8435972788409
+      Notes:
+      - Tick: 73248
+        Time: 178.8435972788409
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.30303030303031164
+    - Tick: 73440
+      Time: 179.1466275818712
+      Notes:
+      - Tick: 73440
+        Time: 179.1466275818712
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 73824
+      Time: 179.74895628764818
+      Notes:
+      - Tick: 73824
+        Time: 179.74895628764818
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 74016
+      Time: 180.04452279011124
+      Notes:
+      - Tick: 74016
+        Time: 180.04452279011124
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.14778325123154445
+    - Tick: 74112
+      Time: 180.1923060413428
+      Notes:
+      - Tick: 74112
+        Time: 180.1923060413428
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 74304
+      Time: 180.48787254380582
+      Notes:
+      - Tick: 74304
+        Time: 180.48787254380582
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 74496
+      Time: 180.78343904626888
+      Notes:
+      - Tick: 74496
+        Time: 180.78343904626888
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 74688
+      Time: 181.07900554873194
+      Notes:
+      - Tick: 74688
+        Time: 181.07900554873194
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 74880
+      Time: 181.374572051195
+      Notes:
+      - Tick: 74880
+        Time: 181.374572051195
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 74976
+      Time: 181.52235530242652
+      Notes:
+      - Tick: 74976
+        Time: 181.52235530242652
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.14778325123151603
+    - Tick: 75168
+      Time: 181.81792180488958
+      Notes:
+      - Tick: 75168
+        Time: 181.81792180488958
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 75648
+      Time: 182.57794995408028
+      Notes:
+      - Tick: 75648
+        Time: 182.57794995408028
+        Lane: 2
+        TickSustainLength: 288
+        TimeSustainLength: 0.45918367346939704
+    - Tick: 76032
+      Time: 183.19019485203947
+      Notes:
+      - Tick: 76032
+        Time: 183.19019485203947
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.30303030303031164
+    - Tick: 76416
+      Time: 183.79625545810006
+      Notes:
+      - Tick: 76416
+        Time: 183.79625545810006
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.30303030303031164
+    - Tick: 76608
+      Time: 184.09928576113037
+      Notes:
+      - Tick: 76608
+        Time: 184.09928576113037
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.30303030303031164
+    - Tick: 77376
+      Time: 185.3114069732516
+      Notes:
+      - Tick: 77376
+        Time: 185.3114069732516
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 77568
+      Time: 185.6144372762819
+      Notes:
+      - Tick: 77568
+        Time: 185.6144372762819
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.29850746268655826
+    - Tick: 77760
+      Time: 185.91294473896846
+      Notes:
+      - Tick: 77760
+        Time: 185.91294473896846
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 77856
+      Time: 186.06219847031176
+      Notes:
+      - Tick: 77856
+        Time: 186.06219847031176
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 78048
+      Time: 186.36070593299831
+      Notes:
+      - Tick: 78048
+        Time: 186.36070593299831
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.2985074626865867
+    - Tick: 78336
+      Time: 186.80846712702817
+      Notes:
+      - Tick: 78336
+        Time: 186.80846712702817
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 78528
+      Time: 187.10697458971475
+      Notes:
+      - Tick: 78528
+        Time: 187.10697458971475
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+      - Tick: 78528
+        Time: 187.10697458971475
+        Lane: 3
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 78720
+      Time: 187.4054820524013
+      Notes:
+      - Tick: 78720
+        Time: 187.4054820524013
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+      - Tick: 78720
+        Time: 187.4054820524013
+        Lane: 3
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 78912
+      Time: 187.70398951508787
+      Notes:
+      - Tick: 78912
+        Time: 187.70398951508787
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+      - Tick: 78912
+        Time: 187.70398951508787
+        Lane: 3
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 79104
+      Time: 188.00249697777446
+      Notes:
+      - Tick: 79104
+        Time: 188.00249697777446
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+      - Tick: 79104
+        Time: 188.00249697777446
+        Lane: 3
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 79296
+      Time: 188.3117753282899
+      Notes:
+      - Tick: 79296
+        Time: 188.3117753282899
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+      - Tick: 79296
+        Time: 188.3117753282899
+        Lane: 3
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 79488
+      Time: 188.6210536788054
+      Notes:
+      - Tick: 79488
+        Time: 188.6210536788054
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+      - Tick: 79488
+        Time: 188.6210536788054
+        Lane: 3
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 79680
+      Time: 188.93033202932085
+      Notes:
+      - Tick: 79680
+        Time: 188.93033202932085
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+      - Tick: 79680
+        Time: 188.93033202932085
+        Lane: 3
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 80064
+      Time: 189.53811784252287
+      Notes:
+      - Tick: 80064
+        Time: 189.53811784252287
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 80256
+      Time: 189.83662530520945
+      Notes:
+      - Tick: 80256
+        Time: 189.83662530520945
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 80448
+      Time: 190.135132767896
+      Notes:
+      - Tick: 80448
+        Time: 190.135132767896
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 80640
+      Time: 190.43364023058257
+      Notes:
+      - Tick: 80640
+        Time: 190.43364023058257
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 80688
+      Time: 190.50826709625423
+      Notes:
+      - Tick: 80688
+        Time: 190.50826709625423
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 80832
+      Time: 190.73214769326916
+      Notes:
+      - Tick: 80832
+        Time: 190.73214769326916
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 81024
+      Time: 191.0306551559557
+      Notes:
+      - Tick: 81024
+        Time: 191.0306551559557
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 81216
+      Time: 191.32916261864227
+      Notes:
+      - Tick: 81216
+        Time: 191.32916261864227
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 81264
+      Time: 191.40378948431393
+      Notes:
+      - Tick: 81264
+        Time: 191.40378948431393
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 81408
+      Time: 191.62767008132886
+      Notes:
+      - Tick: 81408
+        Time: 191.62767008132886
+        Lane: 2
+        TickSustainLength: 336
+        TimeSustainLength: 0.5276381909547752
+    - Tick: 81792
+      Time: 192.23068515670573
+      Notes:
+      - Tick: 81792
+        Time: 192.23068515670573
+        Lane: 2
+        TickSustainLength: 336
+        TimeSustainLength: 0.5276381909547752
+    - Tick: 82176
+      Time: 192.83370023208263
+      Notes:
+      - Tick: 82176
+        Time: 192.83370023208263
+        Lane: 2
+        TickSustainLength: 336
+        TimeSustainLength: 0.5276381909547752
+    - Tick: 82560
+      Time: 193.4367153074595
+      Notes:
+      - Tick: 82560
+        Time: 193.4367153074595
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.30150753768845107
+    - Tick: 82752
+      Time: 193.73822284514796
+      Notes:
+      - Tick: 82752
+        Time: 193.73822284514796
+        Lane: 1
+        TickSustainLength: 192
+        TimeSustainLength: 0.30150753768845107
+    - Tick: 82944
+      Time: 194.0397303828364
+      Notes:
+      - Tick: 82944
+        Time: 194.0397303828364
+        Lane: 0
+        TickSustainLength: 192
+        TimeSustainLength: 0.29702970297029196
+    - Tick: 83136
+      Time: 194.3367600858067
+      Notes:
+      - Tick: 83136
+        Time: 194.3367600858067
+        Lane: 1
+        TickSustainLength: 144
+        TimeSustainLength: 0.22277227722773318
+    - Tick: 83520
+      Time: 194.93081949174731
+      Notes:
+      - Tick: 83520
+        Time: 194.93081949174731
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 83712
+      Time: 195.2278491947176
+      Notes:
+      - Tick: 83712
+        Time: 195.2278491947176
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 83904
+      Time: 195.53397164369719
+      Notes:
+      - Tick: 83904
+        Time: 195.53397164369719
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 84000
+      Time: 195.687032868187
+      Notes:
+      - Tick: 84000
+        Time: 195.687032868187
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 84096
+      Time: 195.8400940926768
+      Notes:
+      - Tick: 84096
+        Time: 195.8400940926768
+        Lane: 2
+        TickSustainLength: 288
+        TimeSustainLength: 0.45918367346939704
+    - Tick: 84480
+      Time: 196.45233899063598
+      Notes:
+      - Tick: 84480
+        Time: 196.45233899063598
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 84864
+      Time: 197.05535406601285
+      Notes:
+      - Tick: 84864
+        Time: 197.05535406601285
+        Lane: 2
+        TickSustainLength: 288
+        TimeSustainLength: 0.4522613065326766
+    - Tick: 85248
+      Time: 197.65836914138976
+      Notes:
+      - Tick: 85248
+        Time: 197.65836914138976
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 85632
+      Time: 198.26138421676663
+      Notes:
+      - Tick: 85632
+        Time: 198.26138421676663
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.15075376884422553
+    - Tick: 85824
+      Time: 198.56289175445508
+      Notes:
+      - Tick: 85824
+        Time: 198.56289175445508
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.15075376884422553
+    - Tick: 86016
+      Time: 198.8643992921435
+      Notes:
+      - Tick: 86016
+        Time: 198.8643992921435
+        Lane: 2
+        TickSustainLength: 288
+        TimeSustainLength: 0.4522613065326766
+    - Tick: 86400
+      Time: 199.4674143675204
+      Notes:
+      - Tick: 86400
+        Time: 199.4674143675204
+        Lane: 2
+        TickSustainLength: 288
+        TimeSustainLength: 0.4522613065326482
+    - Tick: 86784
+      Time: 200.07042944289728
+      Notes:
+      - Tick: 86784
+        Time: 200.07042944289728
+        Lane: 2
+        TickSustainLength: 288
+        TimeSustainLength: 0.4522613065326766
+    - Tick: 87168
+      Time: 200.67344451827418
+      Notes:
+      - Tick: 87168
+        Time: 200.67344451827418
+        Lane: 2
+        TickSustainLength: 288
+        TimeSustainLength: 0.4522613065326482
+    - Tick: 87552
+      Time: 201.27645959365105
+      Notes:
+      - Tick: 87552
+        Time: 201.27645959365105
+        Lane: 2
+        TickSustainLength: 768
+        TimeSustainLength: 1.2060301507537758
+    - Tick: 88512
+      Time: 202.78399728209325
+      Notes:
+      - Tick: 88512
+        Time: 202.78399728209325
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 88704
+      Time: 203.0855048197817
+      Notes:
+      - Tick: 88704
+        Time: 203.0855048197817
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 88896
+      Time: 203.38701235747016
+      Notes:
+      - Tick: 88896
+        Time: 203.38701235747016
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 89088
+      Time: 203.6885198951586
+      Notes:
+      - Tick: 89088
+        Time: 203.6885198951586
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 89280
+      Time: 203.99779824567406
+      Notes:
+      - Tick: 89280
+        Time: 203.99779824567406
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 89472
+      Time: 204.30707659618955
+      Notes:
+      - Tick: 89472
+        Time: 204.30707659618955
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 89664
+      Time: 204.616354946705
+      Notes:
+      - Tick: 89664
+        Time: 204.616354946705
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.3092783505154557
+    - Tick: 89856
+      Time: 204.92563329722046
+      Notes:
+      - Tick: 89856
+        Time: 204.92563329722046
+        Lane: 1
+        TickSustainLength: 192
+        TimeSustainLength: 0.2926829268292579
+    - Tick: 90048
+      Time: 205.21831622404972
+      Notes:
+      - Tick: 90048
+        Time: 205.21831622404972
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.2926829268292863
+    - Tick: 90528
+      Time: 205.9500235411229
+      Notes:
+      - Tick: 90528
+        Time: 205.9500235411229
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.14634146341461474
+    - Tick: 90624
+      Time: 206.09636500453752
+      Notes:
+      - Tick: 90624
+        Time: 206.09636500453752
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 90720
+      Time: 206.2486492684969
+      Notes:
+      - Tick: 90720
+        Time: 206.2486492684969
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.15228426395938754
+    - Tick: 90816
+      Time: 206.4009335324563
+      Notes:
+      - Tick: 90816
+        Time: 206.4009335324563
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 90912
+      Time: 206.55321779641568
+      Notes:
+      - Tick: 90912
+        Time: 206.55321779641568
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 91104
+      Time: 206.85778632433448
+      Notes:
+      - Tick: 91104
+        Time: 206.85778632433448
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 91296
+      Time: 207.16235485225326
+      Notes:
+      - Tick: 91296
+        Time: 207.16235485225326
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 91488
+      Time: 207.46692338017203
+      Notes:
+      - Tick: 91488
+        Time: 207.46692338017203
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 91584
+      Time: 207.61920764413142
+      Notes:
+      - Tick: 91584
+        Time: 207.61920764413142
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.15228426395938754
+    - Tick: 91776
+      Time: 207.9237761720502
+      Notes:
+      - Tick: 91776
+        Time: 207.9237761720502
+        Lane: 2
+        TickSustainLength: 144
+        TimeSustainLength: 0.22842639593909553
+    - Tick: 91968
+      Time: 208.228344699969
+      Notes:
+      - Tick: 91968
+        Time: 208.228344699969
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 92160
+      Time: 208.53291322788778
+      Notes:
+      - Tick: 92160
+        Time: 208.53291322788778
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 92256
+      Time: 208.68291322788778
+      Notes:
+      - Tick: 92256
+        Time: 208.68291322788778
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 92352
+      Time: 208.8329132278878
+      Notes:
+      - Tick: 92352
+        Time: 208.8329132278878
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 92448
+      Time: 208.98291322788776
+      Notes:
+      - Tick: 92448
+        Time: 208.98291322788776
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 92640
+      Time: 209.28291322788778
+      Notes:
+      - Tick: 92640
+        Time: 209.28291322788778
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 92832
+      Time: 209.5829132278878
+      Notes:
+      - Tick: 92832
+        Time: 209.5829132278878
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 92928
+      Time: 209.73291322788776
+      Notes:
+      - Tick: 92928
+        Time: 209.73291322788776
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 93024
+      Time: 209.88291322788777
+      Notes:
+      - Tick: 93024
+        Time: 209.88291322788777
+        Lane: 2
+        TickSustainLength: 144
+        TimeSustainLength: 0.22499999999999432
+    - Tick: 93312
+      Time: 210.3329132278878
+      Notes:
+      - Tick: 93312
+        Time: 210.3329132278878
+        Lane: 2
+        TickSustainLength: 144
+        TimeSustainLength: 0.22499999999999432
+    - Tick: 93504
+      Time: 210.63291322788777
+      Notes:
+      - Tick: 93504
+        Time: 210.63291322788777
+        Lane: 2
+        TickSustainLength: 768
+        TimeSustainLength: 1.200000000000017
+    - Tick: 94656
+      Time: 212.43291322788778
+      Notes:
+      - Tick: 94656
+        Time: 212.43291322788778
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 94848
+      Time: 212.73291322788776
+      Notes:
+      - Tick: 94848
+        Time: 212.73291322788776
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 95040
+      Time: 213.03291322788778
+      Notes:
+      - Tick: 95040
+        Time: 213.03291322788778
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 95232
+      Time: 213.3329132278878
+      Notes:
+      - Tick: 95232
+        Time: 213.3329132278878
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 95424
+      Time: 213.63748175580656
+      Notes:
+      - Tick: 95424
+        Time: 213.63748175580656
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 95616
+      Time: 213.94205028372534
+      Notes:
+      - Tick: 95616
+        Time: 213.94205028372534
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 95808
+      Time: 214.24661881164414
+      Notes:
+      - Tick: 95808
+        Time: 214.24661881164414
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.3045685279187751
+    - Tick: 96000
+      Time: 214.55118733956292
+      Notes:
+      - Tick: 96000
+        Time: 214.55118733956292
+        Lane: 1
+        TickSustainLength: 192
+        TimeSustainLength: 0.29702970297029196
+    - Tick: 96192
+      Time: 214.8482170425332
+      Notes:
+      - Tick: 96192
+        Time: 214.8482170425332
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.29702970297029196
+    - Tick: 96768
+      Time: 215.7393061514441
+      Notes:
+      - Tick: 96768
+        Time: 215.7393061514441
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.15075376884422553
+    - Tick: 96864
+      Time: 215.89005992028834
+      Notes:
+      - Tick: 96864
+        Time: 215.89005992028834
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 96960
+      Time: 216.04081368913256
+      Notes:
+      - Tick: 96960
+        Time: 216.04081368913256
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 97056
+      Time: 216.1915674579768
+      Notes:
+      - Tick: 97056
+        Time: 216.1915674579768
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 97152
+      Time: 216.34232122682099
+      Notes:
+      - Tick: 97152
+        Time: 216.34232122682099
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 97248
+      Time: 216.4930749956652
+      Notes:
+      - Tick: 97248
+        Time: 216.4930749956652
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 97344
+      Time: 216.64382876450944
+      Notes:
+      - Tick: 97344
+        Time: 216.64382876450944
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 97440
+      Time: 216.79458253335366
+      Notes:
+      - Tick: 97440
+        Time: 216.79458253335366
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 97536
+      Time: 216.9453363021979
+      Notes:
+      - Tick: 97536
+        Time: 216.9453363021979
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.15075376884422553
+    - Tick: 97632
+      Time: 217.0960900710421
+      Notes:
+      - Tick: 97632
+        Time: 217.0960900710421
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 97728
+      Time: 217.2468438398863
+      Notes:
+      - Tick: 97728
+        Time: 217.2468438398863
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 97824
+      Time: 217.39759760873054
+      Notes:
+      - Tick: 97824
+        Time: 217.39759760873054
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 97920
+      Time: 217.54835137757476
+      Notes:
+      - Tick: 97920
+        Time: 217.54835137757476
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 98112
+      Time: 217.8498589152632
+      Notes:
+      - Tick: 98112
+        Time: 217.8498589152632
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 98208
+      Time: 218.00061268410744
+      Notes:
+      - Tick: 98208
+        Time: 218.00061268410744
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.15075376884422553
+    - Tick: 98304
+      Time: 218.15136645295166
+      Notes:
+      - Tick: 98304
+        Time: 218.15136645295166
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 98400
+      Time: 218.30761645295166
+      Notes:
+      - Tick: 98400
+        Time: 218.30761645295166
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 98496
+      Time: 218.46386645295166
+      Notes:
+      - Tick: 98496
+        Time: 218.46386645295166
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 98592
+      Time: 218.62011645295166
+      Notes:
+      - Tick: 98592
+        Time: 218.62011645295166
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.15625
+    - Tick: 98784
+      Time: 218.93261645295166
+      Notes:
+      - Tick: 98784
+        Time: 218.93261645295166
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 99024
+      Time: 219.32324145295166
+      Notes:
+      - Tick: 99024
+        Time: 219.32324145295166
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 99360
+      Time: 219.84912764698151
+      Notes:
+      - Tick: 99360
+        Time: 219.84912764698151
+        Lane: 2
+        TickSustainLength: 384
+        TimeSustainLength: 0.5970149253731449
+    - Tick: 99744
+      Time: 220.44614257235466
+      Notes:
+      - Tick: 99744
+        Time: 220.44614257235466
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 99840
+      Time: 220.59539630369792
+      Notes:
+      - Tick: 99840
+        Time: 220.59539630369792
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 100032
+      Time: 220.8939037663845
+      Notes:
+      - Tick: 100032
+        Time: 220.8939037663845
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 100224
+      Time: 221.19241122907107
+      Notes:
+      - Tick: 100224
+        Time: 221.19241122907107
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 100416
+      Time: 221.49091869175763
+      Notes:
+      - Tick: 100416
+        Time: 221.49091869175763
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 100608
+      Time: 221.7894261544442
+      Notes:
+      - Tick: 100608
+        Time: 221.7894261544442
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.2985074626865867
+    - Tick: 100800
+      Time: 222.08793361713077
+      Notes:
+      - Tick: 100800
+        Time: 222.08793361713077
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 100992
+      Time: 222.38644107981733
+      Notes:
+      - Tick: 100992
+        Time: 222.38644107981733
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.14925373134329334
+    - Tick: 101088
+      Time: 222.53569481116062
+      Notes:
+      - Tick: 101088
+        Time: 222.53569481116062
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.14925373134326492
+    - Tick: 101184
+      Time: 222.6849485425039
+      Notes:
+      - Tick: 101184
+        Time: 222.6849485425039
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.2985074626865867
+    - Tick: 101376
+      Time: 222.98345600519048
+      Notes:
+      - Tick: 101376
+        Time: 222.98345600519048
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 101952
+      Time: 223.89254691428138
+      Notes:
+      - Tick: 101952
+        Time: 223.89254691428138
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.30303030303031164
+    - Tick: 102144
+      Time: 224.1955772173117
+      Notes:
+      - Tick: 102144
+        Time: 224.1955772173117
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 102336
+      Time: 224.49860752034198
+      Notes:
+      - Tick: 102336
+        Time: 224.49860752034198
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 102528
+      Time: 224.8016378233723
+      Notes:
+      - Tick: 102528
+        Time: 224.8016378233723
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.15151515151515582
+    - Tick: 102624
+      Time: 224.95315297488744
+      Notes:
+      - Tick: 102624
+        Time: 224.95315297488744
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.15151515151515582
+    - Tick: 102720
+      Time: 225.1046681264026
+      Notes:
+      - Tick: 102720
+        Time: 225.1046681264026
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.30303030303031164
+    - Tick: 102912
+      Time: 225.4076984294329
+      Notes:
+      - Tick: 102912
+        Time: 225.4076984294329
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 103296
+      Time: 225.99593372355056
+      Notes:
+      - Tick: 103296
+        Time: 225.99593372355056
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 103488
+      Time: 226.29005137060938
+      Notes:
+      - Tick: 103488
+        Time: 226.29005137060938
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 103680
+      Time: 226.58416901766822
+      Notes:
+      - Tick: 103680
+        Time: 226.58416901766822
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.3061224489795791
+    - Tick: 103872
+      Time: 226.8902914666478
+      Notes:
+      - Tick: 103872
+        Time: 226.8902914666478
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.3061224489796075
+    - Tick: 104064
+      Time: 227.1964139156274
+      Notes:
+      - Tick: 104064
+        Time: 227.1964139156274
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.3061224489795791
+    - Tick: 104256
+      Time: 227.50253636460698
+      Notes:
+      - Tick: 104256
+        Time: 227.50253636460698
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 104448
+      Time: 227.8086588135866
+      Notes:
+      - Tick: 104448
+        Time: 227.8086588135866
+        Lane: 2
+        TickSustainLength: 336
+        TimeSustainLength: 0.5276381909547752
+    - Tick: 104832
+      Time: 228.41167388896346
+      Notes:
+      - Tick: 104832
+        Time: 228.41167388896346
+        Lane: 2
+        TickSustainLength: 144
+        TimeSustainLength: 0.2261306532663525
+    - Tick: 105024
+      Time: 228.71318142665191
+      Notes:
+      - Tick: 105024
+        Time: 228.71318142665191
+        Lane: 2
+        TickSustainLength: 144
+        TimeSustainLength: 0.2261306532663241
+    - Tick: 105312
+      Time: 229.1654427331846
+      Notes:
+      - Tick: 105312
+        Time: 229.1654427331846
+        Lane: 2
+        TickSustainLength: 288
+        TimeSustainLength: 0.4522613065326482
+    - Tick: 105792
+      Time: 229.9192115774057
+      Notes:
+      - Tick: 105792
+        Time: 229.9192115774057
+        Lane: 2
+        TickSustainLength: 144
+        TimeSustainLength: 0.2261306532663241
+    - Tick: 106560
+      Time: 231.12524172815947
+      Notes:
+      - Tick: 106560
+        Time: 231.12524172815947
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 106752
+      Time: 231.4267492658479
+      Notes:
+      - Tick: 106752
+        Time: 231.4267492658479
+        Lane: 2
+        TickSustainLength: 288
+        TimeSustainLength: 0.4522613065326766
+    - Tick: 107136
+      Time: 232.0297643412248
+      Notes:
+      - Tick: 107136
+        Time: 232.0297643412248
+        Lane: 2
+        TickSustainLength: 288
+        TimeSustainLength: 0.4522613065326482
+    - Tick: 107520
+      Time: 232.63277941660166
+      Notes:
+      - Tick: 107520
+        Time: 232.63277941660166
+        Lane: 0
+        TickSustainLength: 288
+        TimeSustainLength: 0.4522613065326766
+      - Tick: 107520
+        Time: 232.63277941660166
+        Lane: 2
+        TickSustainLength: 336
+        TimeSustainLength: 0.5276381909547752
+    - Tick: 107904
+      Time: 233.23579449197854
+      Notes:
+      - Tick: 107904
+        Time: 233.23579449197854
+        Lane: 0
+        TickSustainLength: 288
+        TimeSustainLength: 0.4522613065326766
+    - Tick: 108288
+      Time: 233.83880956735544
+      Notes:
+      - Tick: 108288
+        Time: 233.83880956735544
+        Lane: 0
+        TickSustainLength: 288
+        TimeSustainLength: 0.4522613065326482
+    - Tick: 108672
+      Time: 234.4418246427323
+      Notes:
+      - Tick: 108672
+        Time: 234.4418246427323
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 108768
+      Time: 234.59257841157654
+      Notes:
+      - Tick: 108768
+        Time: 234.59257841157654
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 108960
+      Time: 234.894085949265
+      Notes:
+      - Tick: 108960
+        Time: 234.894085949265
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 109152
+      Time: 235.1955934869534
+      Notes:
+      - Tick: 109152
+        Time: 235.1955934869534
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 109344
+      Time: 235.49710102464186
+      Notes:
+      - Tick: 109344
+        Time: 235.49710102464186
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 109536
+      Time: 235.79860856233032
+      Notes:
+      - Tick: 109536
+        Time: 235.79860856233032
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 109632
+      Time: 235.94936233117454
+      Notes:
+      - Tick: 109632
+        Time: 235.94936233117454
+        Lane: 2
+        TickSustainLength: 144
+        TimeSustainLength: 0.2261306532663241
+    - Tick: 109824
+      Time: 236.25086986886296
+      Notes:
+      - Tick: 109824
+        Time: 236.25086986886296
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 110016
+      Time: 236.55237740655141
+      Notes:
+      - Tick: 110016
+        Time: 236.55237740655141
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 110208
+      Time: 236.85388494423987
+      Notes:
+      - Tick: 110208
+        Time: 236.85388494423987
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 110400
+      Time: 237.1553924819283
+      Notes:
+      - Tick: 110400
+        Time: 237.1553924819283
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 110592
+      Time: 237.45690001961674
+      Notes:
+      - Tick: 110592
+        Time: 237.45690001961674
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 110688
+      Time: 237.60765378846096
+      Notes:
+      - Tick: 110688
+        Time: 237.60765378846096
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 110880
+      Time: 237.9091613261494
+      Notes:
+      - Tick: 110880
+        Time: 237.9091613261494
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 110976
+      Time: 238.0599150949936
+      Notes:
+      - Tick: 110976
+        Time: 238.0599150949936
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 111072
+      Time: 238.21066886383784
+      Notes:
+      - Tick: 111072
+        Time: 238.21066886383784
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 111264
+      Time: 238.5121764015263
+      Notes:
+      - Tick: 111264
+        Time: 238.5121764015263
+        Lane: 2
+        TickSustainLength: 768
+        TimeSustainLength: 1.2060301507537758
+    - Tick: 125184
+      Time: 261.5941941397591
+      Notes:
+      - Tick: 125184
+        Time: 261.5941941397591
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.30150753768845107
+    - Tick: 125568
+      Time: 262.197209215136
+      Notes:
+      - Tick: 125568
+        Time: 262.197209215136
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.30150753768845107
+    - Tick: 125952
+      Time: 262.80022429051286
+      Notes:
+      - Tick: 125952
+        Time: 262.80022429051286
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 126144
+      Time: 263.1111051195284
+      Notes:
+      - Tick: 126144
+        Time: 263.1111051195284
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 126336
+      Time: 263.4219859485439
+      Notes:
+      - Tick: 126336
+        Time: 263.4219859485439
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 126528
+      Time: 263.7328667775595
+      Notes:
+      - Tick: 126528
+        Time: 263.7328667775595
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 126720
+      Time: 264.04374760657504
+      Notes:
+      - Tick: 126720
+        Time: 264.04374760657504
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 126912
+      Time: 264.3546284355906
+      Notes:
+      - Tick: 126912
+        Time: 264.3546284355906
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 127104
+      Time: 264.6655092646061
+      Notes:
+      - Tick: 127104
+        Time: 264.6655092646061
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 127296
+      Time: 264.97639009362166
+      Notes:
+      - Tick: 127296
+        Time: 264.97639009362166
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.31088082901555936
+    - Tick: 127680
+      Time: 265.5981517516528
+      Notes:
+      - Tick: 127680
+        Time: 265.5981517516528
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 128064
+      Time: 266.21991340968384
+      Notes:
+      - Tick: 128064
+        Time: 266.21991340968384
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 128256
+      Time: 266.5307942386994
+      Notes:
+      - Tick: 128256
+        Time: 266.5307942386994
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 128448
+      Time: 266.8353627666182
+      Notes:
+      - Tick: 128448
+        Time: 266.8353627666182
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 128640
+      Time: 267.13993129453695
+      Notes:
+      - Tick: 128640
+        Time: 267.13993129453695
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 128832
+      Time: 267.4444998224557
+      Notes:
+      - Tick: 128832
+        Time: 267.4444998224557
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.3045685279187751
+    - Tick: 129216
+      Time: 268.05834670088996
+      Notes:
+      - Tick: 129216
+        Time: 268.05834670088996
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 129600
+      Time: 268.67690340192087
+      Notes:
+      - Tick: 129600
+        Time: 268.67690340192087
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 129792
+      Time: 268.9861817524364
+      Notes:
+      - Tick: 129792
+        Time: 268.9861817524364
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 129984
+      Time: 269.29546010295184
+      Notes:
+      - Tick: 129984
+        Time: 269.29546010295184
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 130176
+      Time: 269.6047384534673
+      Notes:
+      - Tick: 130176
+        Time: 269.6047384534673
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 130368
+      Time: 269.91401680398275
+      Notes:
+      - Tick: 130368
+        Time: 269.91401680398275
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.3092783505154557
+    - Tick: 130752
+      Time: 270.53257350501366
+      Notes:
+      - Tick: 130752
+        Time: 270.53257350501366
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.3092783505154557
+    - Tick: 131136
+      Time: 271.1511302060446
+      Notes:
+      - Tick: 131136
+        Time: 271.1511302060446
+        Lane: 2
+        TickSustainLength: 768
+        TimeSustainLength: 1.2371134020618229
+    - Tick: 132096
+      Time: 272.6975219586219
+      Notes:
+      - Tick: 132096
+        Time: 272.6975219586219
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.3092783505154557
+    - Tick: 132480
+      Time: 273.3160786596529
+      Notes:
+      - Tick: 132480
+        Time: 273.3160786596529
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 132576
+      Time: 273.4707178349106
+      Notes:
+      - Tick: 132576
+        Time: 273.4707178349106
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 132864
+      Time: 273.9346353606838
+      Notes:
+      - Tick: 132864
+        Time: 273.9346353606838
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 133056
+      Time: 274.24391371119924
+      Notes:
+      - Tick: 133056
+        Time: 274.24391371119924
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 133248
+      Time: 274.5531920617147
+      Notes:
+      - Tick: 133248
+        Time: 274.5531920617147
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 133440
+      Time: 274.86247041223015
+      Notes:
+      - Tick: 133440
+        Time: 274.86247041223015
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.3092783505154557
+    - Tick: 133824
+      Time: 275.4810271132611
+      Notes:
+      - Tick: 133824
+        Time: 275.4810271132611
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 134208
+      Time: 276.09958381429203
+      Notes:
+      - Tick: 134208
+        Time: 276.09958381429203
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 134400
+      Time: 276.4088621648075
+      Notes:
+      - Tick: 134400
+        Time: 276.4088621648075
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 134592
+      Time: 276.71814051532294
+      Notes:
+      - Tick: 134592
+        Time: 276.71814051532294
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 134784
+      Time: 277.0274188658384
+      Notes:
+      - Tick: 134784
+        Time: 277.0274188658384
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 134976
+      Time: 277.33669721635385
+      Notes:
+      - Tick: 134976
+        Time: 277.33669721635385
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.30927835051551256
+    - Tick: 135360
+      Time: 277.9552539173848
+      Notes:
+      - Tick: 135360
+        Time: 277.9552539173848
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 135744
+      Time: 278.57381061841573
+      Notes:
+      - Tick: 135744
+        Time: 278.57381061841573
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 135936
+      Time: 278.8830889689312
+      Notes:
+      - Tick: 135936
+        Time: 278.8830889689312
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 136128
+      Time: 279.19236731944665
+      Notes:
+      - Tick: 136128
+        Time: 279.19236731944665
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 136320
+      Time: 279.50164566996216
+      Notes:
+      - Tick: 136320
+        Time: 279.50164566996216
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 136512
+      Time: 279.8109240204776
+      Notes:
+      - Tick: 136512
+        Time: 279.8109240204776
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.3092783505154557
+    - Tick: 136896
+      Time: 280.4294807215085
+      Notes:
+      - Tick: 136896
+        Time: 280.4294807215085
+        Lane: 2
+        TickSustainLength: 192
+        TimeSustainLength: 0.3092783505154557
+    - Tick: 137280
+      Time: 281.04803742253944
+      Notes:
+      - Tick: 137280
+        Time: 281.04803742253944
+        Lane: 2
+        TickSustainLength: 768
+        TimeSustainLength: 1.2371134020618797
+    - Tick: 138240
+      Time: 282.5944291751168
+      Notes:
+      - Tick: 138240
+        Time: 282.5944291751168
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 138432
+      Time: 282.9037075256322
+      Notes:
+      - Tick: 138432
+        Time: 282.9037075256322
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.15463917525772786
+    - Tick: 138528
+      Time: 283.05834670088996
+      Notes:
+      - Tick: 138528
+        Time: 283.05834670088996
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.15463917525772786
+    - Tick: 138624
+      Time: 283.2129858761477
+      Notes:
+      - Tick: 138624
+        Time: 283.2129858761477
+        Lane: 2
+        TickSustainLength: 96
+        TimeSustainLength: 0.15463917525772786
+    - Tick: 138720
+      Time: 283.3676250514054
+      Notes:
+      - Tick: 138720
+        Time: 283.3676250514054
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 138816
+      Time: 283.52226422666314
+      Notes:
+      - Tick: 138816
+        Time: 283.52226422666314
+        Lane: 1
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 139008
+      Time: 283.83154257717865
+      Notes:
+      - Tick: 139008
+        Time: 283.83154257717865
+        Lane: 1
+        TickSustainLength: 288
+        TimeSustainLength: 0.46391752577318357
+    - Tick: 139392
+      Time: 284.45009927820956
+      Notes:
+      - Tick: 139392
+        Time: 284.45009927820956
+        Lane: 1
+        TickSustainLength: 288
+        TimeSustainLength: 0.46391752577318357
+    - Tick: 139776
+      Time: 285.0686559792405
+      Notes:
+      - Tick: 139776
+        Time: 285.0686559792405
+        Lane: 1
+        TickSustainLength: 288
+        TimeSustainLength: 0.46391752577318357
+    - Tick: 140160
+      Time: 285.6872126802714
+      Notes:
+      - Tick: 140160
+        Time: 285.6872126802714
+        Lane: 1
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 140352
+      Time: 285.99649103078684
+      Notes:
+      - Tick: 140352
+        Time: 285.99649103078684
+        Lane: 1
+        TickSustainLength: 192
+        TimeSustainLength: 0.30927835051551256
+    - Tick: 140928
+      Time: 286.92432608233327
+      Notes:
+      - Tick: 140928
+        Time: 286.92432608233327
+        Lane: 1
+        TickSustainLength: 288
+        TimeSustainLength: 0.46391752577318357
+    - Tick: 141312
+      Time: 287.5428827833642
+      Notes:
+      - Tick: 141312
+        Time: 287.5428827833642
+        Lane: 1
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 141504
+      Time: 287.85216113387963
+      Notes:
+      - Tick: 141504
+        Time: 287.85216113387963
+        Lane: 1
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 141696
+      Time: 288.16143948439515
+      Notes:
+      - Tick: 141696
+        Time: 288.16143948439515
+        Lane: 1
+        TickSustainLength: 0
+        TimeSustainLength: 0
+      - Tick: 141696
+        Time: 288.16143948439515
+        Lane: 3
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 141888
+      Time: 288.4707178349106
+      Notes:
+      - Tick: 141888
+        Time: 288.4707178349106
+        Lane: 1
+        TickSustainLength: 192
+        TimeSustainLength: 0.3092783505154557
+    - Tick: 142080
+      Time: 288.77999618542606
+      Notes:
+      - Tick: 142080
+        Time: 288.77999618542606
+        Lane: 1
+        TickSustainLength: 0
+        TimeSustainLength: 0
+      - Tick: 142080
+        Time: 288.77999618542606
+        Lane: 3
+        TickSustainLength: 288
+        TimeSustainLength: 0.46391752577318357
+    - Tick: 142464
+      Time: 289.39855288645697
+      Notes:
+      - Tick: 142464
+        Time: 289.39855288645697
+        Lane: 3
+        TickSustainLength: 288
+        TimeSustainLength: 0.46391752577318357
+    - Tick: 142848
+      Time: 290.0171095874879
+      Notes:
+      - Tick: 142848
+        Time: 290.0171095874879
+        Lane: 3
+        TickSustainLength: 288
+        TimeSustainLength: 0.4639175257732404
+    - Tick: 143232
+      Time: 290.63566628851885
+      Notes:
+      - Tick: 143232
+        Time: 290.63566628851885
+        Lane: 3
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 143424
+      Time: 290.9449446390343
+      Notes:
+      - Tick: 143424
+        Time: 290.9449446390343
+        Lane: 3
+        TickSustainLength: 192
+        TimeSustainLength: 0.3092783505154557
+    - Tick: 144000
+      Time: 291.87277969058067
+      Notes:
+      - Tick: 144000
+        Time: 291.87277969058067
+        Lane: 3
+        TickSustainLength: 288
+        TimeSustainLength: 0.46391752577318357
+    - Tick: 144384
+      Time: 292.49133639161164
+      Notes:
+      - Tick: 144384
+        Time: 292.49133639161164
+        Lane: 3
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 144576
+      Time: 292.8006147421271
+      Notes:
+      - Tick: 144576
+        Time: 292.8006147421271
+        Lane: 3
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 144768
+      Time: 293.10989309264255
+      Notes:
+      - Tick: 144768
+        Time: 293.10989309264255
+        Lane: 1
+        TickSustainLength: 0
+        TimeSustainLength: 0
+      - Tick: 144768
+        Time: 293.10989309264255
+        Lane: 3
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 144960
+      Time: 293.419171443158
+      Notes:
+      - Tick: 144960
+        Time: 293.419171443158
+        Lane: 3
+        TickSustainLength: 192
+        TimeSustainLength: 0.3092783505154557
+    - Tick: 145152
+      Time: 293.72844979367346
+      Notes:
+      - Tick: 145152
+        Time: 293.72844979367346
+        Lane: 1
+        TickSustainLength: 288
+        TimeSustainLength: 0.46391752577318357
+      - Tick: 145152
+        Time: 293.72844979367346
+        Lane: 3
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 145536
+      Time: 294.3470064947044
+      Notes:
+      - Tick: 145536
+        Time: 294.3470064947044
+        Lane: 1
+        TickSustainLength: 288
+        TimeSustainLength: 0.4639175257732404
+    - Tick: 145920
+      Time: 294.96556319573534
+      Notes:
+      - Tick: 145920
+        Time: 294.96556319573534
+        Lane: 1
+        TickSustainLength: 288
+        TimeSustainLength: 0.46391752577318357
+    - Tick: 146304
+      Time: 295.58411989676625
+      Notes:
+      - Tick: 146304
+        Time: 295.58411989676625
+        Lane: 1
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 146496
+      Time: 295.8933982472817
+      Notes:
+      - Tick: 146496
+        Time: 295.8933982472817
+        Lane: 1
+        TickSustainLength: 192
+        TimeSustainLength: 0.3092783505154557
+    - Tick: 147072
+      Time: 296.82123329882813
+      Notes:
+      - Tick: 147072
+        Time: 296.82123329882813
+        Lane: 1
+        TickSustainLength: 288
+        TimeSustainLength: 0.46391752577318357
+    - Tick: 147456
+      Time: 297.43978999985904
+      Notes:
+      - Tick: 147456
+        Time: 297.43978999985904
+        Lane: 1
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 147648
+      Time: 297.7490683503745
+      Notes:
+      - Tick: 147648
+        Time: 297.7490683503745
+        Lane: 1
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 147840
+      Time: 298.05834670088996
+      Notes:
+      - Tick: 147840
+        Time: 298.05834670088996
+        Lane: 1
+        TickSustainLength: 0
+        TimeSustainLength: 0
+      - Tick: 147840
+        Time: 298.05834670088996
+        Lane: 3
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 148032
+      Time: 298.3676250514054
+      Notes:
+      - Tick: 148032
+        Time: 298.3676250514054
+        Lane: 1
+        TickSustainLength: 192
+        TimeSustainLength: 0.3092783505154557
+    - Tick: 148224
+      Time: 298.67690340192087
+      Notes:
+      - Tick: 148224
+        Time: 298.67690340192087
+        Lane: 1
+        TickSustainLength: 0
+        TimeSustainLength: 0
+      - Tick: 148224
+        Time: 298.67690340192087
+        Lane: 3
+        TickSustainLength: 288
+        TimeSustainLength: 0.4639175257732404
+    - Tick: 148608
+      Time: 299.29546010295184
+      Notes:
+      - Tick: 148608
+        Time: 299.29546010295184
+        Lane: 3
+        TickSustainLength: 288
+        TimeSustainLength: 0.46391752577318357
+    - Tick: 148992
+      Time: 299.91401680398275
+      Notes:
+      - Tick: 148992
+        Time: 299.91401680398275
+        Lane: 3
+        TickSustainLength: 288
+        TimeSustainLength: 0.46391752577318357
+    - Tick: 149376
+      Time: 300.53257350501366
+      Notes:
+      - Tick: 149376
+        Time: 300.53257350501366
+        Lane: 3
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 149568
+      Time: 300.84185185552917
+      Notes:
+      - Tick: 149568
+        Time: 300.84185185552917
+        Lane: 3
+        TickSustainLength: 192
+        TimeSustainLength: 0.3092783505154557
+    - Tick: 150144
+      Time: 301.76968690707554
+      Notes:
+      - Tick: 150144
+        Time: 301.76968690707554
+        Lane: 3
+        TickSustainLength: 288
+        TimeSustainLength: 0.46391752577318357
+    - Tick: 150528
+      Time: 302.38824360810645
+      Notes:
+      - Tick: 150528
+        Time: 302.38824360810645
+        Lane: 3
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 150720
+      Time: 302.6975219586219
+      Notes:
+      - Tick: 150720
+        Time: 302.6975219586219
+        Lane: 3
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 150912
+      Time: 303.00680030913736
+      Notes:
+      - Tick: 150912
+        Time: 303.00680030913736
+        Lane: 3
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 151104
+      Time: 303.3160786596529
+      Notes:
+      - Tick: 151104
+        Time: 303.3160786596529
+        Lane: 3
+        TickSustainLength: 0
+        TimeSustainLength: 0
+    - Tick: 152832
+      Time: 306.0374173116759
+      Notes:
+      - Tick: 152832
+        Time: 306.0374173116759
+        Lane: 2
+        TickSustainLength: 0
+        TimeSustainLength: 0
     LocalEvents:
       LaneSwitchEvents:
       - Tick: 11520
@@ -4145,9 +7434,93 @@ MonoBehaviour:
       - Tick: 17856
         Time: 63.4971612008906
         Lanes: 00001111
-    LastTick: 32256
+    LastTick: 152832
   GlobalEvents:
-    <Items>k__BackingField: []
+    <Items>k__BackingField:
+    - Tick: 576
+      Time: 1.8181818181818183
+      ItemType: 9
+      Index: 0
+    - Tick: 2304
+      Time: 7.954545454545454
+      ItemType: 9
+      Index: 1
+    - Tick: 2304
+      Time: 7.954545454545454
+      ItemType: 6
+      Index: 0
+    - Tick: 11520
+      Time: 41.111035315927055
+      ItemType: 9
+      Index: 2
+    - Tick: 18432
+      Time: 65.54261574634515
+      ItemType: 9
+      Index: 3
+    - Tick: 23040
+      Time: 81.83420279731877
+      ItemType: 9
+      Index: 4
+    - Tick: 27648
+      Time: 98.04616927358605
+      ItemType: 9
+      Index: 5
+    - Tick: 32256
+      Time: 114.31988468860581
+      ItemType: 9
+      Index: 6
+    - Tick: 32256
+      Time: 114.31988468860581
+      ItemType: 6
+      Index: 1
+    - Tick: 35328
+      Time: 119.1747070236312
+      ItemType: 9
+      Index: 7
+    - Tick: 41472
+      Time: 128.7747070236312
+      ItemType: 9
+      Index: 8
+    - Tick: 47616
+      Time: 138.46266018882503
+      ItemType: 9
+      Index: 9
+    - Tick: 56832
+      Time: 153.04720196439172
+      ItemType: 9
+      Index: 10
+    - Tick: 69120
+      Time: 172.3515394302947
+      ItemType: 9
+      Index: 11
+    - Tick: 72192
+      Time: 177.17693061217423
+      ItemType: 9
+      Index: 12
+    - Tick: 78336
+      Time: 186.80846712702817
+      ItemType: 9
+      Index: 13
+    - Tick: 87552
+      Time: 201.27645959365105
+      ItemType: 9
+      Index: 14
+    - Tick: 99840
+      Time: 220.59539630369792
+      ItemType: 9
+      Index: 15
+    - Tick: 112128
+      Time: 239.8689603211243
+      ItemType: 9
+      Index: 16
+    - Tick: 125184
+      Time: 261.5941941397591
+      ItemType: 9
+      Index: 17
+    - Tick: 139008
+      Time: 283.83154257717865
+      ItemType: 9
+      Index: 18
     Sections:
     - Tick: 576
       Time: 1.8181818181818183
@@ -4206,7 +7579,27 @@ MonoBehaviour:
     - Tick: 139008
       Time: 283.83154257717865
       SectionName: Outro
-    ShowSongInfoEvents: []
+    ShowSongInfoEvents:
+    - Tick: 2304
+      Time: 7.954545454545454
+      Info:
+        SongId: 
+        SongName: The End
+        Album: {fileID: 11400000, guid: e110eca6adba62041b60772626db4c93, type: 2}
+        OverrideArtist: 
+        Charter: Vicky
+        Difficulty: 0
+        Audio: {fileID: 0}
+    - Tick: 32256
+      Time: 114.31988468860581
+      Info:
+        SongId: 
+        SongName: Dead!
+        Album: {fileID: 11400000, guid: e110eca6adba62041b60772626db4c93, type: 2}
+        OverrideArtist: 
+        Charter: Vicky
+        Difficulty: 0
+        Audio: {fileID: 0}
     Effects: []
     Lights: []
   Lights: []

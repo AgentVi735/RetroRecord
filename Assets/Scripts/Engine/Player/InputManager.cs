@@ -45,7 +45,7 @@ namespace RetroRecord.Engine.Player
                 int value = i;
                 m_actionCallbacks[i] = context => OnLaneInput(context, value);
                 action.performed += m_actionCallbacks[i];
-                m_engineManager.m_highwayRenderer.SetLaneAction(i, action);
+                m_engineManager.HighwayRenderer.SetLaneAction(i, action);
             }
 
             m_inputSettings.PauseAction.action.performed += OnPause;
@@ -103,12 +103,12 @@ namespace RetroRecord.Engine.Player
                     return;
 
                 item2.WasHit = true;
-                m_engineManager.m_highwayRenderer.HitNote(item2, ctx.action, diff < EngineSettings.PerfectHitboxSec);
+                m_engineManager.HighwayRenderer.HitNote(item2, ctx.action, diff < EngineSettings.PerfectHitboxSec);
                 return;
             }
 
 
-            m_engineManager.m_highwayRenderer.HitNote(item, ctx.action, diff < EngineSettings.PerfectHitboxSec);
+            m_engineManager.HighwayRenderer.HitNote(item, ctx.action, diff < EngineSettings.PerfectHitboxSec);
 
             int amt = NextGroup.Notes.Count(groupItem => groupItem.WasHit);
             if (amt == NextGroup.Notes.Length)
@@ -134,7 +134,7 @@ namespace RetroRecord.Engine.Player
                 foreach (Note note in NextGroup.Notes)
                 {
                     if (!note.WasHit)
-                        m_engineManager.m_highwayRenderer.MissNote(note);
+                        m_engineManager.HighwayRenderer.MissNote(note);
                 }
             }
 

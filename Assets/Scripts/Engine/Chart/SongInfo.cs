@@ -25,5 +25,32 @@ namespace RetroRecord.Engine.Chart
         
         [SerializeField]
         public AudioClip Audio;
+
+        public static SongInfo Clone(SongInfo item)
+        {
+            SongInfo newItem = new()
+            {
+                SongId = item.SongId,
+                SongName = item.SongName,
+                Album = item.Album,
+                OverrideArtist = item.OverrideArtist,
+                Charter = item.Charter,
+                Difficulty = item.Difficulty,
+                Audio = item.Audio
+            };
+            return newItem;
+        }
+
+        public static SongInfo CloneLite(SongInfo item)
+        {
+            SongInfo newItem = new()
+            {
+                SongName = item.SongName,
+                Album = item.Album,
+                OverrideArtist = item.OverrideArtist,
+                Charter = item.Charter
+            };
+            return newItem;
+        }
     }
 }

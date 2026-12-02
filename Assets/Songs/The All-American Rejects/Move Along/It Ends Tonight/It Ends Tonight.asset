@@ -14558,6 +14558,14 @@ MonoBehaviour:
     ShowSongInfoEvents:
     - Tick: 384
       Time: 1.3636363636363635
+      Info:
+        SongId: 
+        SongName: It Ends Tonight
+        Album: {fileID: 11400000, guid: 29c2a3468fadd23489488ccf2548954d, type: 2}
+        OverrideArtist: 
+        Charter: Vicky
+        Difficulty: 0
+        Audio: {fileID: 0}
     Effects: []
     Lights:
     - Tick: 0
