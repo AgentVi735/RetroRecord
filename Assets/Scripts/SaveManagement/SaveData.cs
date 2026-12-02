@@ -7,6 +7,8 @@ namespace RetroRecord.SaveManagement
     [Serializable]
     public class SaveData
     {
+        public string Version;
+        
         private Dictionary<string, SongScoreData> m_scores;
         
         public SongScoreData[] Scores = Array.Empty<SongScoreData>();

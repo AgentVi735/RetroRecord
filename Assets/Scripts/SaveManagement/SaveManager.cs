@@ -15,12 +15,18 @@ namespace RetroRecord.SaveManagement
 
         private static void CreateNewSaveData()
         {
-            SaveData = new SaveData();
+            SaveData = new SaveData
+            {
+                Version = Application.version
+            };
         }
 
         private static void CreateNewSettingsData()
         {
-            SettingsData = new SettingsData();
+            SettingsData = new SettingsData
+            {
+                Version = Application.version
+            };
         }
 
         public static void TryLoadSaves()
@@ -50,6 +56,8 @@ namespace RetroRecord.SaveManagement
                 CreateNewSaveData();
             }
             
+            ValidateSaveVersion();
+            
             SaveData.LoadScores();
         }
 
@@ -66,6 +74,8 @@ namespace RetroRecord.SaveManagement
                 Debug.LogError($"Settings file failed to load with exception: {e}");
                 CreateNewSettingsData();
             }
+            
+            ValidateSettingsVersion();
         }
 
         private static void SaveDataFile()
@@ -128,6 +138,16 @@ namespace RetroRecord.SaveManagement
             };
 
             SaveData.SetScore(data);
+        }
+
+        private static void ValidateSaveVersion()
+        {
+            SaveData.Version = Application.version;
+        }
+
+        private static void ValidateSettingsVersion()
+        {
+            SettingsData.Version = Application.version;
         }
     }
 }

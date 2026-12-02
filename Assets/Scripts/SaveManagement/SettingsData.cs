@@ -5,6 +5,8 @@ namespace RetroRecord.SaveManagement
     [Serializable]
     public class SettingsData
     {
+        public string Version;
+        
         public float MusicVolume = 1;
         public double AudioOffset;
 
