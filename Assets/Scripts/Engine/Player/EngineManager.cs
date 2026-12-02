@@ -8,6 +8,7 @@ using RetroRecord.Engine.Statistics;
 using RetroRecord.Engine.UI;
 using RetroRecord.Engine.UI.Statistics;
 using RetroRecord.Library;
+using RetroRecord.SaveManagement;
 using UnityEngine;
 
 namespace RetroRecord.Engine.Player
@@ -133,6 +134,7 @@ namespace RetroRecord.Engine.Player
             yield return new WaitForSeconds(EngineSettings.TimeAfterSong);
             
             m_statisticsDisplay.Enable();
+            SaveManager.SaveSong(EngineSettings.Song.SongInfo.SongId, StatisticsManager.Instance.Statistics);
             StatisticsManager.Dispose();
             StatisticsManager = null;
         }

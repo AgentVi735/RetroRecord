@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: It Ends Tonight
   m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Engine.Chart.Song
   SongInfo:
+    SongId: The All-American Rejects.Move Along.It Ends Tonight
     SongName: It Ends Tonight
     Album: {fileID: 11400000, guid: 29c2a3468fadd23489488ccf2548954d, type: 2}
     OverrideArtist: 
@@ -16174,3 +16175,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 27c8a6205abf26049b71dfc1536dd831, type: 2}
   - {fileID: 11400000, guid: 8f4a4b6d94b32a14c955fd78b15275df, type: 2}
   - {fileID: 11400000, guid: 233b32d00a6c59d41bb8f82c27b0aea8, type: 2}
+  Customisation:
+    OverrideLanes: []
+    OverrideNoteColors: {fileID: 0}
+    OverrideBeatlineColors: {fileID: 0}

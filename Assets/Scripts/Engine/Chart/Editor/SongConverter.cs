@@ -349,6 +349,8 @@ namespace RetroRecord.Engine.Chart.Editor
                     album.Cover = AssetDatabase.LoadAssetAtPath<Sprite>(assetsAlbumPath + s_albumLibrary.CoverFileName);
             }
 
+            song.SongInfo.SongId = $"{album.ArtistName}.{album.AlbumName}.{song.SongInfo.SongName}";
+
             EditorUtility.SetDirty(album);
             Debug.Log("Saved Album at: " + assetsAlbumPath);
 

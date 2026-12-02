@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Test Song
   m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Engine.Chart.Song
   SongInfo:
+    SongId: Test Artist.Test Album.Test Song
     SongName: Test Song
     Album: {fileID: 11400000, guid: 33b036cd7b78f4b46b0244a9d579aae5, type: 2}
     OverrideArtist: 
@@ -322,3 +323,7 @@ MonoBehaviour:
     Effects: []
     Lights: []
   Lights: []
+  Customisation:
+    OverrideLanes: []
+    OverrideNoteColors: {fileID: 0}
+    OverrideBeatlineColors: {fileID: 0}

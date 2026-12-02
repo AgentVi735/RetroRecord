@@ -34,5 +34,7 @@
         {
             m_statistics.NotesMissed++;
         }
+
+        public void OverrideStatistics(Statistics newStatistics) => m_statistics = newStatistics;
     }
 }

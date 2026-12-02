@@ -1,0 +1,72 @@
+﻿using System;
+using System.Collections.Generic;
+using UnityEngine;
+
+namespace RetroRecord.SaveManagement
+{
+    [Serializable]
+    public class SaveData
+    {
+        private Dictionary<string, SongScoreData> m_scores;
+        
+        public SongScoreData[] Scores = Array.Empty<SongScoreData>();
+        
+        [Serializable]
+        public class SongScoreData
+        {
+            public string songId;
+            public float percentageNotesHit;
+            public uint score;
+        }
+
+        public void LoadScores()
+        {
+            m_scores = new Dictionary<string, SongScoreData>();
+            foreach (SongScoreData data in Scores)
+            {
+                m_scores.TryAdd(data.songId, data);
+            }
+        }
+
+        public void SetScore(SongScoreData data)
+        {
+            if (m_scores.ContainsKey(data.songId))
+                m_scores[data.songId] = data;
+            else
+                m_scores.TryAdd(data.songId, data);
+        }
+        
+        public uint GetScore(string songId)
+        {
+            if (!m_scores.ContainsKey(songId)) return 0;
+            bool validValue = m_scores.TryGetValue(songId, out SongScoreData data);
+            if (validValue)
+                return data.score;
+
+            return 0;
+        }
+        
+        public float GetHitPercentage(string songId)
+        {
+            if (!m_scores.ContainsKey(songId)) return 0;
+            bool validValue = m_scores.TryGetValue(songId, out SongScoreData data);
+            if (validValue)
+                return data.percentageNotesHit;
+
+            return 0;
+        }
+
+        public void UpdateScoresArray()
+        {
+            if (m_scores == null || m_scores.Count == 0)
+                return;
+            Scores = new SongScoreData[m_scores.Count];
+            int idx = 0;
+            foreach (KeyValuePair<string, SongScoreData> valuePair in m_scores)
+            {
+                Scores[idx] = valuePair.Value;
+                idx++;
+            }
+        }
+    }
+}

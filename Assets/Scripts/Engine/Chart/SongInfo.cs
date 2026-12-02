@@ -6,6 +6,9 @@ namespace RetroRecord.Engine.Chart
     public class SongInfo
     {
         [SerializeField]
+        public string SongId;
+        
+        [SerializeField]
         public string SongName;
         
         [SerializeField]

@@ -1,5 +1,5 @@
-﻿using System;
-using System.Collections;
+﻿using System.Collections;
+using RetroRecord.Engine.Settings;
 using RetroRecord.Engine.Statistics;
 using TMPro;
 using UnityEngine;
@@ -54,14 +54,21 @@ namespace RetroRecord.Engine.UI.Statistics
             float hitPercentageFloat = (float)statistics.NotesHit / statistics.TotalNotes * 100;
             float perfectPercentageFloat = (float)statistics.PerfectNotes / statistics.NotesHit * 100;
             int hitPercentage = Mathf.FloorToInt(hitPercentageFloat);
+            statistics.PercentageNotesHit = hitPercentage;
             int perfectPercentage = Mathf.FloorToInt(perfectPercentageFloat);
             if (statistics.PerfectNotes == 0)
                 perfectPercentage = 0;
             if (statistics.NotesHit == 0)
                 hitPercentage = 0;
+            uint score = 0;
+            score += (statistics.NotesHit - statistics.PerfectNotes) * 25;
+            score += statistics.PerfectNotes * 50;
+            statistics.Score = score;
             m_notesHitText.text = $"{statistics.NotesHit} / {statistics.TotalNotes} ({hitPercentage}%)";
             m_perfectNotesHitText.text = $"{statistics.PerfectNotes} ({perfectPercentage}%)";
             m_notesMissedText.text = $"{statistics.NotesMissed}";
+            statistics.Difficulty = EngineSettings.Difficulty;
+            StatisticsManager.Instance.OverrideStatistics(statistics);
         }
     }
 }

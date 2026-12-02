@@ -1,4 +1,5 @@
 ﻿using RetroRecord.General.UI;
+using RetroRecord.SaveManagement;
 using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -110,6 +111,16 @@ namespace RetroRecord.Library.UI.Settings.Controls
         {
             m_rebindingOverlay.SetActive(false);
             field.UpdateKeyText();
+        }
+
+        public void Save()
+        {
+            SaveManager.SettingsData.ControlsOverride = m_inputActionAsset.SaveBindingOverridesAsJson();
+        }
+
+        public void Load()
+        {
+            m_inputActionAsset.LoadBindingOverridesFromJson(SaveManager.SettingsData.ControlsOverride);
         }
     }
 }

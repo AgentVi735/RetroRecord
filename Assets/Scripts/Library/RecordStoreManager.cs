@@ -5,6 +5,7 @@ using RetroRecord.Engine.Chart;
 using RetroRecord.General.UI;
 using RetroRecord.Library.Crates;
 using RetroRecord.Library.UI.MainMenu;
+using RetroRecord.SaveManagement;
 #if UNITY_EDITOR
 using UnityEditor;
 #endif
@@ -54,10 +55,17 @@ namespace RetroRecord.Library
 
         private void Awake()
         {
+            SaveManager.TryLoadSaves();
             m_crateManager.Load();
             m_libraryInputManager.Toggle(false);
             m_libraryInputManager.Setup();
             SetRandomAlbums();
+        }
+
+        private void OnDestroy()
+        {
+            m_libraryInputManager.Dispose();
+            SaveManager.Dispose(true);
         }
 
         private void SetRandomAlbums()
@@ -237,11 +245,6 @@ namespace RetroRecord.Library
 #else
         Application.Quit();
 #endif
-        }
-
-        private void OnDestroy()
-        {
-            m_libraryInputManager.Dispose();
         }
     }
 }

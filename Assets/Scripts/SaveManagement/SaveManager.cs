@@ -1,0 +1,132 @@
+﻿using System;
+using System.IO;
+using RetroRecord.Engine.Statistics;
+using UnityEngine;
+
+namespace RetroRecord.SaveManagement
+{
+    public static class SaveManager
+    {
+        public static SaveData SaveData;
+        public static SettingsData SettingsData;
+
+        private const string SAVE_DATA_FILE_NAME = "Save.txt";
+        private const string SETTINGS_DATA_FILE_NAME = "Settings.txt";
+
+        private static void CreateNewSaveData()
+        {
+            SaveData = new SaveData();
+        }
+
+        private static void CreateNewSettingsData()
+        {
+            SettingsData = new SettingsData();
+        }
+
+        public static void TryLoadSaves()
+        {
+            if (File.Exists(Path.Combine(Application.persistentDataPath, SAVE_DATA_FILE_NAME)))
+                LoadSaveData();
+            else
+                CreateNewSaveData();
+            
+            if (File.Exists(Path.Combine(Application.persistentDataPath, SETTINGS_DATA_FILE_NAME)))
+                LoadSettingsData();
+            else
+                CreateNewSettingsData();
+        }
+
+        private static void LoadSaveData()
+        {
+            string json = File.ReadAllText(Path.Combine(Application.persistentDataPath, SAVE_DATA_FILE_NAME));
+            
+            try
+            {
+                SaveData = (SaveData)JsonUtility.FromJson(json, typeof(SaveData));
+            }
+            catch (Exception e)
+            {
+                Debug.LogError($"Save file failed to load with exception: {e}");
+                CreateNewSaveData();
+            }
+            
+            SaveData.LoadScores();
+        }
+
+        private static void LoadSettingsData()
+        {
+            string json = File.ReadAllText(Path.Combine(Application.persistentDataPath, SETTINGS_DATA_FILE_NAME));
+            
+            try
+            {
+                SettingsData = (SettingsData)JsonUtility.FromJson(json, typeof(SettingsData));
+            }
+            catch (Exception e)
+            {
+                Debug.LogError($"Settings file failed to load with exception: {e}");
+                CreateNewSettingsData();
+            }
+        }
+
+        private static void SaveDataFile()
+        {
+            SaveData.UpdateScoresArray();
+            
+            string json = JsonUtility.ToJson(SaveData);
+            
+            try
+            {
+                File.WriteAllText(Path.Combine(Application.persistentDataPath, SAVE_DATA_FILE_NAME), json);
+            }
+            catch
+            {
+                Debug.LogError("Save data could not be saved");
+            }
+        }
+
+        private static void SaveSettingsFile()
+        {
+            string json = JsonUtility.ToJson(SettingsData);
+            
+            try
+            {
+                File.WriteAllText(Path.Combine(Application.persistentDataPath, SETTINGS_DATA_FILE_NAME), json);
+            }
+            catch
+            {
+                Debug.LogError("Settings data could not be saved");
+            }
+        }
+
+        public static void Dispose(bool shouldSave = false)
+        {
+            if (shouldSave)
+            {
+                if (SaveData != null)
+                    SaveDataFile();
+                if (SettingsData != null)
+                    SaveSettingsFile();
+            }
+
+            SaveData = null;
+            SettingsData = null;
+        }
+
+        public static void SaveSong(string songId, Statistics statistics)
+        {
+            uint prevScore = SaveData.GetScore(songId);
+
+            if (prevScore > statistics.Score)
+                return;
+            
+            SaveData.SongScoreData data = new()
+            {
+                songId = songId,
+                score = statistics.Score,
+                percentageNotesHit = statistics.PercentageNotesHit
+            };
+
+            SaveData.SetScore(data);
+        }
+    }
+}

@@ -1235,6 +1235,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 555948683359847532, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
+      propertyPath: m_openTime
+      value: 0.6
+      objectReference: {fileID: 0}
     - target: {fileID: 1354778651606949395, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
       propertyPath: m_LocalPosition.x
       value: 7
@@ -2143,7 +2147,6 @@ MonoBehaviour:
   - {fileID: 435039401}
   - {fileID: 818824259}
   - {fileID: 1221569632}
-  - {fileID: 807205423}
   m_randomAlbums:
   - {fileID: 189842120}
   - {fileID: 939818004}
@@ -3952,7 +3955,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.General.UI.FadeManager
   fadeImage: {fileID: 202101114}
-  fadeTime: 0.8
+  fadeTime: 0.5
   startOn: 0
   startColor: {r: 0, g: 0, b: 0, a: 1}
 --- !u!1 &1251278774

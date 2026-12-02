@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: War Pigs Luke's Wall
   m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Engine.Chart.Song
   SongInfo:
+    SongId: 'Black Sabbath.Paranoid.War Pigs / Luke''s Wall [WIP]'
     SongName: 'War Pigs / Luke''s Wall [WIP]'
     Album: {fileID: 11400000, guid: 64267922e2795ac40a7663f4c922861d, type: 2}
     OverrideArtist: Black Sababth

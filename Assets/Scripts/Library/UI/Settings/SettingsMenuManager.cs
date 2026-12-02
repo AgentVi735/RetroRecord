@@ -3,6 +3,7 @@ using RetroRecord.Engine.Settings;
 using RetroRecord.General.UI;
 using RetroRecord.Library.UI.MainMenu;
 using RetroRecord.Library.UI.Settings.Controls;
+using RetroRecord.SaveManagement;
 using TMPro;
 using UnityEngine;
 
@@ -36,6 +37,7 @@ namespace RetroRecord.Library.UI.Settings
 
         private void Awake()
         {
+            Load();
             m_musicSlider.value = m_engineSettings.Volume;
             m_audioDelayField.text = m_engineSettings.AudioOffset.ToString(CultureInfo.InvariantCulture);
         }
@@ -43,6 +45,7 @@ namespace RetroRecord.Library.UI.Settings
         public void OnReturnButton()
         {
             Toggle(false);
+            SaveSettingsData();
             m_mainMenuManager.Toggle(true);
         }
 
@@ -63,6 +66,22 @@ namespace RetroRecord.Library.UI.Settings
         {
             Toggle(false);
             m_controlsMenu.Toggle(true);
+        }
+
+        private void SaveSettingsData()
+        {
+            SaveManager.SettingsData.AudioOffset = m_engineSettings.AudioOffset;
+            SaveManager.SettingsData.MusicVolume = m_engineSettings.Volume;
+
+            m_controlsMenu.Save();
+        }
+
+        private void Load()
+        {
+            m_engineSettings.AudioOffset = SaveManager.SettingsData.AudioOffset;
+            m_engineSettings.Volume = SaveManager.SettingsData.MusicVolume;
+            
+            m_controlsMenu.Load();
         }
     }
 }
