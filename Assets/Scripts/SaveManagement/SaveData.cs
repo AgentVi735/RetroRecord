@@ -14,9 +14,10 @@ namespace RetroRecord.SaveManagement
         [Serializable]
         public class SongScoreData
         {
-            public string songId;
-            public float percentageNotesHit;
-            public uint score;
+            public string SongId;
+            public int PercentageNotesHit;
+            public uint Score;
+            public Difficulty Difficulty;
         }
 
         public void LoadScores()
@@ -24,16 +25,16 @@ namespace RetroRecord.SaveManagement
             m_scores = new Dictionary<string, SongScoreData>();
             foreach (SongScoreData data in Scores)
             {
-                m_scores.TryAdd(data.songId, data);
+                m_scores.TryAdd(data.SongId, data);
             }
         }
 
         public void SetScore(SongScoreData data)
         {
-            if (m_scores.ContainsKey(data.songId))
-                m_scores[data.songId] = data;
+            if (m_scores.ContainsKey(data.SongId))
+                m_scores[data.SongId] = data;
             else
-                m_scores.TryAdd(data.songId, data);
+                m_scores.TryAdd(data.SongId, data);
         }
         
         public uint GetScore(string songId)
@@ -41,7 +42,7 @@ namespace RetroRecord.SaveManagement
             if (!m_scores.ContainsKey(songId)) return 0;
             bool validValue = m_scores.TryGetValue(songId, out SongScoreData data);
             if (validValue)
-                return data.score;
+                return data.Score;
 
             return 0;
         }
@@ -51,9 +52,16 @@ namespace RetroRecord.SaveManagement
             if (!m_scores.ContainsKey(songId)) return 0;
             bool validValue = m_scores.TryGetValue(songId, out SongScoreData data);
             if (validValue)
-                return data.percentageNotesHit;
+                return data.PercentageNotesHit;
 
             return 0;
+        }
+        
+        public SongScoreData GetHighScoreData(string songId)
+        {
+            if (!m_scores.ContainsKey(songId)) return null;
+            bool validValue = m_scores.TryGetValue(songId, out SongScoreData data);
+            return validValue ? data : null;
         }
 
         public void UpdateScoresArray()

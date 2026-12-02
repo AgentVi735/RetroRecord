@@ -7,7 +7,7 @@
         public uint PerfectNotes;
         public uint NotesMissed;
         public uint Score;
-        public float PercentageNotesHit;
+        public uint PercentageNotesHit;
         public Difficulty Difficulty;
     }
 }

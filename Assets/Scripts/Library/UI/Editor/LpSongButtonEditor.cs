@@ -9,7 +9,7 @@ namespace RetroRecord.Library.UI.Editor
         private SerializedProperty[] m_properties;
         
         private readonly string[] m_propertyNames = {
-            "m_text"
+            "m_text", "m_scoreText"
         };
         
         protected override void OnEnable()

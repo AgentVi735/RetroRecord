@@ -9,7 +9,7 @@ namespace RetroRecord.General.UI
     {
         [Header("Object References")]
         [SerializeField]
-        private RectTransform m_rectTransform;
+        protected RectTransform m_rectTransform;
 
         [Header("Scale")]
         private Vector3 m_defaultScale;

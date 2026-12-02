@@ -121,9 +121,10 @@ namespace RetroRecord.SaveManagement
             
             SaveData.SongScoreData data = new()
             {
-                songId = songId,
-                score = statistics.Score,
-                percentageNotesHit = statistics.PercentageNotesHit
+                SongId = songId,
+                Score = statistics.Score,
+                PercentageNotesHit = (int)statistics.PercentageNotesHit,
+                Difficulty = statistics.Difficulty
             };
 
             SaveData.SetScore(data);

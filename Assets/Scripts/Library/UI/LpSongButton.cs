@@ -1,7 +1,9 @@
 ﻿using RetroRecord.Engine.Chart;
 using RetroRecord.General.UI;
+using RetroRecord.SaveManagement;
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 namespace RetroRecord.Library.UI
 {
@@ -9,6 +11,9 @@ namespace RetroRecord.Library.UI
     {
         [SerializeField]
         private TMP_Text m_text;
+
+        [SerializeField]
+        private TMP_Text m_scoreText;
         
         private Song m_song;
 
@@ -30,6 +35,14 @@ namespace RetroRecord.Library.UI
             {
                 interactable = true;
                 m_text.text = m_song.SongInfo.SongName;
+                SaveData.SongScoreData data = SaveManager.SaveData.GetHighScoreData(song.SongInfo.SongId);
+                if (data == null || data.Score == 0)
+                    m_scoreText.gameObject.SetActive(false);
+                else
+                {
+                    m_scoreText.gameObject.SetActive(true);
+                    m_scoreText.text = $"{data.Difficulty} - {data.PercentageNotesHit}% - {data.Score}";
+                }
             }
             else
             {
@@ -38,6 +51,7 @@ namespace RetroRecord.Library.UI
             }
             
             gameObject.SetActive(true);
+            LayoutRebuilder.ForceRebuildLayoutImmediate(m_rectTransform);
         }
 
         public void Load(Difficulty difficulty)
@@ -47,8 +61,11 @@ namespace RetroRecord.Library.UI
             
             interactable = true;
             m_text.text = difficulty.ToString();
+            
+            m_scoreText.gameObject.SetActive(false);
 
             gameObject.SetActive(true);
+            LayoutRebuilder.ForceRebuildLayoutImmediate(m_rectTransform);
         }
 
         public void Disable()

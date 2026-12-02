@@ -54,7 +54,7 @@ namespace RetroRecord.Engine.UI.Statistics
             float hitPercentageFloat = (float)statistics.NotesHit / statistics.TotalNotes * 100;
             float perfectPercentageFloat = (float)statistics.PerfectNotes / statistics.NotesHit * 100;
             int hitPercentage = Mathf.FloorToInt(hitPercentageFloat);
-            statistics.PercentageNotesHit = hitPercentage;
+            statistics.PercentageNotesHit = (uint)hitPercentage;
             int perfectPercentage = Mathf.FloorToInt(perfectPercentageFloat);
             if (statistics.PerfectNotes == 0)
                 perfectPercentage = 0;
