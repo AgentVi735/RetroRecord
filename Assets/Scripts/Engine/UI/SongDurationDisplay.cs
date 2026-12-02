@@ -16,7 +16,7 @@ namespace RetroRecord.Engine.UI
             if (!IsEnabled)
                 return;
 
-            if (SongPlayer.s_Instance.HasFinished)
+            if (SongPlayer.Instance.HasFinished)
             {
                 m_durationImage.fillAmount = 1;
                 IsEnabled = false;

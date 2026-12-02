@@ -1,37 +1,30 @@
 ﻿using System;
 using System.Linq;
 using RetroRecord.Engine.Chart;
-using RetroRecord.Engine.Player.Renderer;
 using RetroRecord.Engine.Settings;
-using UnityEngine;
 using UnityEngine.InputSystem;
 
 namespace RetroRecord.Engine.Player
 {
-    public class InputManager : MonoBehaviour
+    public class InputManager
     {
-        [SerializeField]
-        private HighwayRenderer m_highwayRenderer;
+        private readonly EngineManager m_engineManager;
 
         private NoteGroup[] m_groups;
 
-        [SerializeField]
-        private InputActionAsset m_inputActionAsset;
-
-        [SerializeField]
-        private string m_actionMapName;
-
-        [SerializeField]
-        private string[] m_laneNames;
+        private readonly InputSettings m_inputSettings;
 
         private Action<InputAction.CallbackContext>[] m_actionCallbacks;
 
-        [SerializeField]
-        private InputActionReference m_pauseAction;
-
-        public NoteGroup NextGroup { get; private set; }
-        public NoteGroup NextGroup2 { get; private set; }
+        private NoteGroup NextGroup;
+        private NoteGroup NextGroup2;
         private int m_groupIdx;
+
+        public InputManager(EngineManager engineManager, InputSettings inputSettings)
+        {
+            m_engineManager = engineManager;
+            m_inputSettings = inputSettings;
+        }
 
         public void Initialize(NoteGroup[] givenGroups, int currentIdx)
         {
@@ -40,40 +33,38 @@ namespace RetroRecord.Engine.Player
             NextGroup = m_groups[m_groupIdx];
             if (m_groups.Length > 1)
                 NextGroup2 = m_groupIdx < m_groups.Length ? m_groups[m_groupIdx + 1] : null;
-            InputActionMap actionMap = m_inputActionAsset.FindActionMap(m_actionMapName);
-            m_actionCallbacks = new Action<InputAction.CallbackContext>[m_laneNames.Length];
+            m_actionCallbacks = new Action<InputAction.CallbackContext>[m_inputSettings.LaneInputReferences.Length];
 
-            for (int i = 0; i < m_laneNames.Length; i++)
+            for (int i = 0; i < m_inputSettings.LaneInputReferences.Length; i++)
             {
                 if (i < EngineSettings.CurrentDifficultySettings.StartingLane ||
                     i >= EngineSettings.CurrentDifficultySettings.LaneAmount +
                     EngineSettings.CurrentDifficultySettings.StartingLane)
                     continue;
-                InputAction action = actionMap.FindAction(m_laneNames[i]);
+                InputAction action = m_inputSettings.LaneInputReferences[i].action;
                 int value = i;
                 m_actionCallbacks[i] = context => OnLaneInput(context, value);
                 action.performed += m_actionCallbacks[i];
-                m_highwayRenderer.SetLaneAction(i, action);
+                m_engineManager.m_highwayRenderer.SetLaneAction(i, action);
             }
 
-            m_pauseAction.action.performed += OnPause;
-            m_pauseAction.action.actionMap.Enable();
+            m_inputSettings.PauseAction.action.performed += OnPause;
+            m_inputSettings.PauseAction.action.actionMap.Enable();
         }
 
-        private void OnDestroy()
+        public void Dispose()
         {
-            m_pauseAction.action.actionMap.Disable();
-            m_pauseAction.action.performed -= OnPause;
-            InputActionMap actionMap = m_inputActionAsset.FindActionMap(m_actionMapName);
+            m_inputSettings.PauseAction.action.actionMap.Disable();
+            m_inputSettings.PauseAction.action.performed -= OnPause;
             if (m_actionCallbacks == null)
                 return;
-            for (int i = 0; i < m_laneNames.Length; i++)
+            for (int i = 0; i < m_inputSettings.LaneInputReferences.Length; i++)
             {
                 if (i < EngineSettings.CurrentDifficultySettings.StartingLane ||
                     i >= EngineSettings.CurrentDifficultySettings.LaneAmount +
                     EngineSettings.CurrentDifficultySettings.StartingLane)
                     continue;
-                InputAction action = actionMap.FindAction(m_laneNames[i]);
+                InputAction action = m_inputSettings.LaneInputReferences[i].action;
                 action.performed -= m_actionCallbacks[i];
             }
         }
@@ -112,12 +103,12 @@ namespace RetroRecord.Engine.Player
                     return;
 
                 item2.WasHit = true;
-                m_highwayRenderer.HitNote(item2, ctx.action, diff < EngineSettings.PerfectHitboxSec);
+                m_engineManager.m_highwayRenderer.HitNote(item2, ctx.action, diff < EngineSettings.PerfectHitboxSec);
                 return;
             }
 
 
-            m_highwayRenderer.HitNote(item, ctx.action, diff < EngineSettings.PerfectHitboxSec);
+            m_engineManager.m_highwayRenderer.HitNote(item, ctx.action, diff < EngineSettings.PerfectHitboxSec);
 
             int amt = NextGroup.Notes.Count(groupItem => groupItem.WasHit);
             if (amt == NextGroup.Notes.Length)
@@ -126,7 +117,7 @@ namespace RetroRecord.Engine.Player
 
         public void ManualUpdate()
         {
-            if (!SongPlayer.s_Instance.HasStarted)
+            if (!SongPlayer.Instance.HasStarted)
                 return;
 
             if (NextGroup == null)
@@ -143,7 +134,7 @@ namespace RetroRecord.Engine.Player
                 foreach (Note note in NextGroup.Notes)
                 {
                     if (!note.WasHit)
-                        m_highwayRenderer.MissNote(note);
+                        m_engineManager.m_highwayRenderer.MissNote(note);
                 }
             }
 
@@ -157,11 +148,10 @@ namespace RetroRecord.Engine.Player
             {
                 NextGroup = null;
                 NextGroup2 = null;
-                gameObject.SetActive(false);
             }
         }
 
-        private void OnPause(InputAction.CallbackContext ctx)
+        private static void OnPause(InputAction.CallbackContext ctx)
         {
             EngineManager.s_Instance.OnExitStatistics();
         }

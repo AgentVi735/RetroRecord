@@ -1277,7 +1277,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d494542a80884083922c0398cb220d05, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HighwayRenderer
-  m_notesManager: {fileID: 2037834004}
   m_laneSettings:
   - {fileID: 11400000, guid: 7efa20d065c8ac348be96c71d85745f7, type: 2}
   - {fileID: 11400000, guid: aa043367d38203847b45733502eebaf9, type: 2}
@@ -1285,7 +1284,6 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 8224296f601eac34fa58a1f8a0e469df, type: 2}
   m_cam: {fileID: 330585546}
   m_camOffset: 3.75
-  m_songPlayer: {fileID: 1427049901}
   m_notePoolParent: {fileID: 176330516}
   m_noteObjectPrefab: {fileID: 5362488395051796712, guid: 75a91455d7633af41819c958d24ef481, type: 3}
   m_amountOfNotesToPool: 200
@@ -2733,50 +2731,6 @@ MonoBehaviour:
   m_renderer: {fileID: 979174465}
   m_colorOffset: 0
   <LaneIndex>k__BackingField: -1
---- !u!1 &987996282
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 987996283}
-  - component: {fileID: 987996284}
-  m_Layer: 0
-  m_Name: StatisticsManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &987996283
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 987996282}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1487071657}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &987996284
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 987996282}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ad0d814f2b404dd7a5fe9fc1320862da, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Engine.StatisticsManager
 --- !u!1001 &1027916329
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4086,7 +4040,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d2a8eecbfcf94018a83b2c7af6dec94e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Engine.Lights.LightManager
-  m_inputManager: {fileID: 1897579543}
   m_lightControllers:
   - {fileID: 1679947287}
   - {fileID: 1942555845}
@@ -4753,95 +4706,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1399474234}
   m_CullTransparentMesh: 1
---- !u!1 &1427049900
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1427049902}
-  - component: {fileID: 1427049901}
-  m_Layer: 0
-  m_Name: SongPlayer
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1427049901
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1427049900}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1d5d06ec35314d3e9ae051dafeb1a9e7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Engine.Player.SongPlayer
-  m_audioPlayer: {fileID: 1437768308}
---- !u!4 &1427049902
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1427049900}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1487071657}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1437768307
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1437768309}
-  - component: {fileID: 1437768308}
-  m_Layer: 0
-  m_Name: AudioPlayer
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1437768308
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1437768307}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2e948c5434b9497d9f2f65889deefa99, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DefaultNamespace.BassAudioPlayer
---- !u!4 &1437768309
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1437768307}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1487071657}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1487071656
 GameObject:
   m_ObjectHideFlags: 0
@@ -4874,13 +4738,6 @@ Transform:
   - {fileID: 330585546}
   - {fileID: 599626647}
   - {fileID: 1985344718}
-  - {fileID: 1709767318}
-  - {fileID: 1437768309}
-  - {fileID: 2038263460}
-  - {fileID: 1427049902}
-  - {fileID: 2037834005}
-  - {fileID: 1897579544}
-  - {fileID: 987996283}
   - {fileID: 176330516}
   - {fileID: 62528129}
   - {fileID: 821060970}
@@ -5360,50 +5217,6 @@ MonoBehaviour:
   m_renderer: {fileID: 1679947286}
   m_colorOffset: 0
   <LaneIndex>k__BackingField: 0
---- !u!1 &1709767316
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1709767318}
-  - component: {fileID: 1709767317}
-  m_Layer: 0
-  m_Name: BassManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1709767317
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1709767316}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4d243908b39048f782be776353122c37, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DefaultNamespace.BassManager
---- !u!4 &1709767318
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1709767316}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1487071657}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1745040941
 GameObject:
   m_ObjectHideFlags: 0
@@ -5947,63 +5760,6 @@ MonoBehaviour:
   m_renderer: {fileID: 1861519038}
   m_colorOffset: 3
   <LaneIndex>k__BackingField: 3
---- !u!1 &1897579542
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1897579544}
-  - component: {fileID: 1897579543}
-  m_Layer: 0
-  m_Name: InputManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1897579543
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1897579542}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 852c3bab7c1f4a37bf98484b5d5768ad, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::InputManager
-  m_highwayRenderer: {fileID: 539115988}
-  m_inputActionAsset: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-  m_actionMapName: Rhythm Game
-  m_laneNames:
-  - Lane 1
-  - Lane 2
-  - Lane 3
-  - Lane 4
-  - Lane 5
-  - Lane 6
-  - Lane 7
-  - Lane 8
-  m_pauseAction: {fileID: -3434344754801609769, guid: 052faaac586de48259a63d0c4782560b, type: 3}
---- !u!4 &1897579544
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1897579542}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1487071657}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1924881868
 GameObject:
   m_ObjectHideFlags: 0
@@ -6312,14 +6068,11 @@ MonoBehaviour:
   m_renderTexture: {fileID: 8400000, guid: 8aee48af5584a2f44861b329101a2ecf, type: 2}
   m_gameParent: {fileID: 1487071656}
   m_statisticsDisplay: {fileID: 1031692460}
-  m_engineSettings: {fileID: 2038263459}
-  m_bassManager: {fileID: 1709767317}
-  m_notesManager: {fileID: 2037834004}
-  m_inputManager: {fileID: 1897579543}
+  m_engineSettingsObj: {fileID: 11400000, guid: f500ad84e08d5ec4e8df06dd30d4a4ee, type: 2}
+  m_inputSettings: {fileID: 11400000, guid: 2283e48c20b38e445b8d652034457756, type: 2}
   m_highwayRenderer: {fileID: 539115988}
-  m_songPlayer: {fileID: 1427049901}
   m_lightManager: {fileID: 1336867527}
-  m_statisticsManager: {fileID: 987996284}
+  m_effectsManager: {fileID: 80239994}
   m_songInfoDisplay: {fileID: 1803524845}
   m_songDurationDisplay: {fileID: 1613336127}
   m_autoStart: 1
@@ -6476,101 +6229,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2035277893}
   m_CullTransparentMesh: 1
---- !u!1 &2037834003
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2037834005}
-  - component: {fileID: 2037834004}
-  m_Layer: 0
-  m_Name: NotesManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &2037834004
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2037834003}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 91631d49620943daa67b9f14c021af08, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NotesManager
-  m_highwayRenderer: {fileID: 539115988}
-  m_inputManager: {fileID: 1897579543}
-  m_songPlayer: {fileID: 1427049901}
-  m_songInfoDisplay: {fileID: 1803524845}
-  m_effectManager: {fileID: 80239994}
-  m_lightManager: {fileID: 1336867527}
---- !u!4 &2037834005
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2037834003}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1487071657}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &2038263458
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2038263460}
-  - component: {fileID: 2038263459}
-  m_Layer: 0
-  m_Name: EngineSettings
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &2038263459
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2038263458}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2928c6ae9ca84f2fb78ae317b8ae7539, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Engine.EngineSettings
-  m_settings: {fileID: 11400000, guid: f500ad84e08d5ec4e8df06dd30d4a4ee, type: 2}
---- !u!4 &2038263460
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2038263458}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1487071657}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2121945232
 GameObject:
   m_ObjectHideFlags: 0

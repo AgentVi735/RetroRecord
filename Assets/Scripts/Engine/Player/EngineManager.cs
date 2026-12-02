@@ -1,6 +1,6 @@
-﻿using System;
-using System.Collections;
+﻿using System.Collections;
 using RetroRecord.Audio;
+using RetroRecord.Engine.Effects;
 using RetroRecord.Engine.Lights;
 using RetroRecord.Engine.Player.Renderer;
 using RetroRecord.Engine.Settings;
@@ -8,11 +8,7 @@ using RetroRecord.Engine.Statistics;
 using RetroRecord.Engine.UI;
 using RetroRecord.Engine.UI.Statistics;
 using RetroRecord.Library;
-#if UNITY_EDITOR
-using UnityEditor;
-#endif
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 namespace RetroRecord.Engine.Player
 {
@@ -32,32 +28,37 @@ namespace RetroRecord.Engine.Player
         [SerializeField]
         private StatisticsDisplay m_statisticsDisplay;
         
-        [SerializeField]
-        private EngineSettings m_engineSettings;
+        public EngineSettings EngineSettings { get; private set; }
         
         [SerializeField]
-        private BassManager m_bassManager;
+        private EngineSettingsObj m_engineSettingsObj;
+
+        private BassManager BassManager { get; set; }
+
+        public BassAudioPlayer BassAudioPlayer { get; private set; }
+        
+        public NotesManager NotesManager { get; private set; }
+
+        public InputManager InputManager { get; private set; }
         
         [SerializeField]
-        private NotesManager m_notesManager;
+        private InputSettings m_inputSettings;
 
         [SerializeField]
-        private InputManager m_inputManager;
+        public HighwayRenderer m_highwayRenderer;
+
+        private SongPlayer SongPlayer { get; set; }
 
         [SerializeField]
-        private HighwayRenderer m_highwayRenderer;
+        public LightManager m_lightManager;
 
         [SerializeField]
-        private SongPlayer m_songPlayer;
+        public EffectsManager m_effectsManager;
+
+        private StatisticsManager StatisticsManager { get; set; }
 
         [SerializeField]
-        private LightManager m_lightManager;
-
-        [SerializeField]
-        private StatisticsManager m_statisticsManager;
-
-        [SerializeField]
-        private SongInfoDisplay m_songInfoDisplay;
+        public SongInfoDisplay m_songInfoDisplay;
 
         [SerializeField]
         private SongDurationDisplay m_songDurationDisplay;
@@ -74,15 +75,27 @@ namespace RetroRecord.Engine.Player
         {
             s_Instance = this;
             m_recordStoreManager = FindAnyObjectByType<RecordStoreManager>();
-            m_engineSettings.Initialize();
-            m_bassManager.Initialize();
-            m_songPlayer.Initialize();
-            m_songPlayer.LoadSong();
-            m_highwayRenderer.Initialize();
-            m_statisticsManager.Initialize();
+            EngineSettings = new EngineSettings(m_engineSettingsObj);
+            BassManager = new BassManager();
+            BassAudioPlayer = new BassAudioPlayer();
+            SongPlayer = new SongPlayer(this);
+            m_highwayRenderer.InitializeLanes();
             m_lightManager.Initialize();
-            m_notesManager.Initialize();
+            StatisticsManager = new StatisticsManager();
+            InputManager = new InputManager(this, m_inputSettings);
+            NotesManager = new NotesManager(this);
+            m_highwayRenderer.InitializeNotes(this);
             StartCoroutine(m_songInfoDisplay.Initialize(EngineSettings.Song.SongInfo));
+        }
+
+        private void OnDestroy()
+        {
+            InputManager?.Dispose();
+            EngineSettings?.Dispose();
+            BassManager?.Dispose();
+            NotesManager?.Dispose();
+            SongPlayer?.Dispose();
+            StatisticsManager?.Dispose();
         }
 
         private void Start()
@@ -93,21 +106,21 @@ namespace RetroRecord.Engine.Player
 
         private void Update()
         {
-            if (!SongPlayer.s_Instance.HasStarted)
+            if (!SongPlayer.Instance.HasStarted)
                 return;
             
-            m_songPlayer.ManualUpdate();
-            m_notesManager.ManualUpdate();
+            SongPlayer.ManualUpdate();
+            NotesManager.ManualUpdate();
             m_highwayRenderer.ManualUpdate();
             m_lightManager.ManualUpdate();
-            m_inputManager.ManualUpdate();
+            InputManager.ManualUpdate();
         }
 
         private IEnumerator StartSong()
         {
             yield return new WaitForSeconds(m_delayUntilStart);
             m_songDurationDisplay.IsEnabled = true;
-            m_songPlayer.StartMusic();
+            SongPlayer.StartMusic();
         }
 
         public void Finished()
@@ -121,6 +134,7 @@ namespace RetroRecord.Engine.Player
             
             m_statisticsDisplay.Enable();
             StatisticsManager.Dispose();
+            StatisticsManager = null;
         }
 
         public void OnExitStatistics()

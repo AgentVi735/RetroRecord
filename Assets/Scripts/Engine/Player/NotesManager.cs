@@ -3,36 +3,15 @@ using System.Collections.Generic;
 using System.Linq;
 using RetroRecord.Engine.Chart;
 using RetroRecord.Engine.Chart.Events;
-using RetroRecord.Engine.Effects;
-using RetroRecord.Engine.Lights;
-using RetroRecord.Engine.Player.Renderer;
 using RetroRecord.Engine.Settings;
 using RetroRecord.Engine.Statistics;
-using RetroRecord.Engine.UI;
-using UnityEngine;
 
 namespace RetroRecord.Engine.Player
 {
-    public class NotesManager : MonoBehaviour
+    public class NotesManager
     {
-        [SerializeField]
-        private HighwayRenderer m_highwayRenderer;
-
-        [SerializeField]
-        private InputManager m_inputManager;
-
-        [SerializeField]
-        private SongPlayer m_songPlayer;
-
-        [SerializeField]
-        private SongInfoDisplay m_songInfoDisplay;
-
-        [SerializeField]
-        private EffectsManager m_effectManager;
-
-        [SerializeField]
-        private LightManager m_lightManager;
-
+        private readonly EngineManager m_engineManager;
+        
         private NoteGroup[] m_noteGroups;
         private TempoChange[] m_tempoChanges;
         private TimeSignatureChange[] m_timeSignatureChanges;
@@ -51,6 +30,12 @@ namespace RetroRecord.Engine.Player
         private int m_currentGlobalEventIndex;
         private int m_currentBeatlineIndex;
 
+        public NotesManager(EngineManager engineManager)
+        {
+            m_engineManager = engineManager;
+            Initialize();
+        }
+
         public event Action<Note> OnNoteSpawn;
 
         public static float s_CurrentTempo { get; private set; } = 120;
@@ -58,8 +43,12 @@ namespace RetroRecord.Engine.Player
         public delegate uint GetBeatlineRatePower(TimeSignatureChange timeSignature);
 
         public delegate BeatlineType GetBeatlineType(TimeSignatureChange timeSignature, uint beatlineCount);
-
-
+        
+        public void Dispose()
+        {
+            OnNoteSpawn = null;
+        }
+        
         public void Initialize()
         {
             Song song = EngineSettings.Song;
@@ -146,7 +135,7 @@ namespace RetroRecord.Engine.Player
                 }
                 
                 if (item.Time > spawnTime) continue;
-                switch (m_lightManager.GetLightSide(item))
+                switch (m_engineManager.m_lightManager.GetLightSide(item))
                 {
                     default:
                     case LightSide.All:
@@ -163,9 +152,9 @@ namespace RetroRecord.Engine.Player
             }
 
             if (currentSidesLights != null)
-                m_lightManager.OnLightEvent(currentSidesLights);
+                m_engineManager.m_lightManager.OnLightEvent(currentSidesLights);
             if (currentLanesLights != null)
-                m_lightManager.OnLightEvent(currentLanesLights);
+                m_engineManager.m_lightManager.OnLightEvent(currentLanesLights);
 
             GenerateBeatlines(noteChart.LastTick);
             RefreshStrongBeats();
@@ -180,17 +169,17 @@ namespace RetroRecord.Engine.Player
             }
 
             int noteCount = m_noteGroups.Sum(group => group.Notes.Length);
-            StatisticsManager.s_Instance.SetTotalNotes((uint)(noteCount - m_currentGroupIndex));
+            StatisticsManager.Instance.SetTotalNotes((uint)(noteCount - m_currentGroupIndex));
 
-            m_inputManager.Initialize(m_noteGroups, m_currentGroupIndex);
+            m_engineManager.InputManager.Initialize(m_noteGroups, m_currentGroupIndex);
         }
 
         public void ManualUpdate()
         {
-            if (!SongPlayer.s_Instance.HasStarted)
+            if (!SongPlayer.Instance.HasStarted)
                 return;
 
-            m_highwayRenderer.UpdatePos(SyncTrack.TimeToYPos(SongPlayer.ConvertedCurrentInputTime));
+            m_engineManager.m_highwayRenderer.UpdatePos(SyncTrack.TimeToYPos(SongPlayer.ConvertedCurrentInputTime));
 
             // Check for next note
             if (m_currentGroupIndex < m_noteGroups.Length)
@@ -275,7 +264,7 @@ namespace RetroRecord.Engine.Player
                    currentBeatline.Time <= SongPlayer.ConvertedCurrentInputTime +
                    EngineSettings.NoteSpawnDistance)
             {
-                m_highwayRenderer.SpawnBeatline(currentBeatline);
+                m_engineManager.m_highwayRenderer.SpawnBeatline(currentBeatline);
 
                 m_currentBeatlineIndex++;
                 if (m_currentBeatlineIndex < m_beatlines.Count)
@@ -306,16 +295,16 @@ namespace RetroRecord.Engine.Player
             switch (item.ItemType)
             {
                 case SongItemType.LaneSwitch:
-                    m_highwayRenderer.ChangeLaneLayout(m_localEvents.LaneSwitchEvents[item.Index].Lanes);
+                    m_engineManager.m_highwayRenderer.ChangeLaneLayout(m_localEvents.LaneSwitchEvents[item.Index].Lanes);
                     break;
                 case SongItemType.ShowSongInfo:
-                    m_songInfoDisplay.ShowSongNameEvent(item.Time);
+                    m_engineManager.m_songInfoDisplay.ShowSongNameEvent(item.Time);
                     break;
                 case SongItemType.Effect:
-                    m_effectManager.ShowEffect(m_globalEvents.Effects[item.Index]);
+                    m_engineManager.m_effectsManager.ShowEffect(m_globalEvents.Effects[item.Index]);
                     break;
                 case SongItemType.Light:
-                    m_lightManager.OnLightEvent(m_globalEvents.Lights[item.Index]);
+                    m_engineManager.m_lightManager.OnLightEvent(m_globalEvents.Lights[item.Index]);
                     break;
             }
         }
@@ -482,11 +471,6 @@ namespace RetroRecord.Engine.Player
             }
 
             m_strongBeatlines.TrimExcess();
-        }
-
-        private void OnDestroy()
-        {
-            OnNoteSpawn = null;
         }
     }
 }

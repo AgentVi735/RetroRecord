@@ -3,13 +3,8 @@ using UnityEngine;
 
 namespace RetroRecord.Engine.Settings
 {
-    public class EngineSettings : MonoBehaviour
+    public class EngineSettings
     {
-        [SerializeField]
-        private EngineSettingsObj m_settings;
-
-        public static string CoverFileName = "Cover.png";
-
         public const int RESOLUTION = 192;
 
         public static Song Song;
@@ -60,22 +55,18 @@ namespace RetroRecord.Engine.Settings
         /// </summary>
         public static float ShowSongNameStayBeatCount = 4;
 
-        public void Initialize()
+        public EngineSettings(EngineSettingsObj settingsObj)
         {
-            if (!m_settings) return;
-
-            CoverFileName = m_settings.CoverFileName;
-
-            Song = m_settings.Song;
-            Difficulty = m_settings.Difficulty;
-            Volume = m_settings.Volume;
-            StartTime = m_settings.StartTime;
+            Song = settingsObj.Song;
+            Difficulty = settingsObj.Difficulty;
+            Volume = settingsObj.Volume;
+            StartTime = settingsObj.StartTime;
 
             CurrentDifficultySettings = Difficulty switch
             {
-                Difficulty.Hard => m_settings.HardSettings,
-                Difficulty.Normal => m_settings.NormalSettings,
-                Difficulty.Easy => m_settings.EasySettings,
+                Difficulty.Hard => settingsObj.HardSettings,
+                Difficulty.Normal => settingsObj.NormalSettings,
+                Difficulty.Easy => settingsObj.EasySettings,
                 _ => CurrentDifficultySettings
             };
 
@@ -83,33 +74,39 @@ namespace RetroRecord.Engine.Settings
             {
                 NoteHitboxSec = CurrentDifficultySettings.NoteHitboxSec > 0
                     ? CurrentDifficultySettings.NoteHitboxSec
-                    : m_settings.NoteHitboxInSec;
+                    : settingsObj.NoteHitboxInSec;
                 PerfectHitboxSec = CurrentDifficultySettings.PerfectHitboxSec > 0
                     ? CurrentDifficultySettings.PerfectHitboxSec
-                    : m_settings.PerfectHitboxInSec;
+                    : settingsObj.PerfectHitboxInSec;
                 HighwaySpeed = CurrentDifficultySettings.HighwaySpeed > 0
                     ? CurrentDifficultySettings.HighwaySpeed
-                    : m_settings.HighwaySpeed;
+                    : settingsObj.HighwaySpeed;
             }
             else
             {
-                NoteHitboxSec = m_settings.NoteHitboxInSec;
-                PerfectHitboxSec = m_settings.PerfectHitboxInSec;
-                HighwaySpeed = m_settings.HighwaySpeed;
+                NoteHitboxSec = settingsObj.NoteHitboxInSec;
+                PerfectHitboxSec = settingsObj.PerfectHitboxInSec;
+                HighwaySpeed = settingsObj.HighwaySpeed;
             }
 
-            NoteSpawnDistance = m_settings.NoteSpawnDistance;
-            MinSecShowStopSustain = m_settings.MinSecShowStopSustain;
+            NoteSpawnDistance = settingsObj.NoteSpawnDistance;
+            MinSecShowStopSustain = settingsObj.MinSecShowStopSustain;
 
-            MinSecUntilNoteDespawn = m_settings.MinSecUntilNoteDespawn;
+            MinSecUntilNoteDespawn = settingsObj.MinSecUntilNoteDespawn;
 
-            TimeAfterSong = m_settings.TimeAfterSong;
+            TimeAfterSong = settingsObj.TimeAfterSong;
 
-            AudioOffset = m_settings.AudioOffset;
+            AudioOffset = settingsObj.AudioOffset;
 
-            LaneColorUpdateBeatCount = m_settings.LaneColourUpdateTimeCount;
-            ShowSongNameBeatCount = m_settings.ShowSongNameTimeCount;
-            ShowSongNameStayBeatCount = m_settings.ShowSongNameStayBeatCount;
+            LaneColorUpdateBeatCount = settingsObj.LaneColourUpdateTimeCount;
+            ShowSongNameBeatCount = settingsObj.ShowSongNameTimeCount;
+            ShowSongNameStayBeatCount = settingsObj.ShowSongNameStayBeatCount;
+        }
+
+        public void Dispose()
+        {
+            CurrentDifficultySettings = null;
+            Song = null;
         }
     }
 }

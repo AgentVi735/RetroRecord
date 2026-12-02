@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edcff20e3415492b8c0cc8567fd4c004, type: 3}
+  m_Name: Input Settings
+  m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Engine.Player.InputSettings
+  m_inputActionAsset: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  InputActionAsset: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  m_actionMapName: Rhythm Game
+  ActionMapName: Rhythm Game
+  m_laneNames:
+  - Lane 1
+  - Lane 2
+  - Lane 3
+  - Lane 4
+  - Lane 5
+  - Lane 6
+  - Lane 7
+  - Lane 8
+  LaneInputReferences:
+  - {fileID: 2114055875417538941, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  - {fileID: -6106041565673163906, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  - {fileID: -4244705356099916942, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  - {fileID: 3221365619168191929, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  - {fileID: -8873821590972783679, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  - {fileID: -4289044514992908850, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  - {fileID: -5170947385973582972, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  - {fileID: 8769339477471117174, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  m_pauseAction: {fileID: -3434344754801609769, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  PauseAction: {fileID: -3434344754801609769, guid: 052faaac586de48259a63d0c4782560b, type: 3}

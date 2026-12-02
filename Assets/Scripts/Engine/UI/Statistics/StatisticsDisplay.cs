@@ -26,7 +26,7 @@ namespace RetroRecord.Engine.UI.Statistics
         public void Enable()
         {
             m_canvasGroup.alpha = 0;
-            LoadStatistics(StatisticsManager.s_Instance.Statistics);
+            LoadStatistics(StatisticsManager.Instance.Statistics);
             gameObject.SetActive(true);
             StartCoroutine(LerpFadeCoroutine(true));
         }

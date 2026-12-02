@@ -1,5 +1,4 @@
-﻿using UnityEngine;
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
@@ -7,6 +6,7 @@ using RetroRecord.Engine.Chart.Events;
 using RetroRecord.Engine.Lights;
 using RetroRecord.Engine.Settings;
 using RetroRecord.Library;
+using UnityEngine;
 #if UNITY_EDITOR
 using UnityEditor;
 #endif

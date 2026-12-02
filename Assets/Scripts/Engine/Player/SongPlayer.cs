@@ -1,23 +1,20 @@
-﻿using RetroRecord.Audio;
-using RetroRecord.Engine.Settings;
-using UnityEngine;
+﻿using RetroRecord.Engine.Settings;
 using UnityEngine.InputSystem.LowLevel;
 
 namespace RetroRecord.Engine.Player
 {
-    public class SongPlayer : MonoBehaviour
+    public class SongPlayer
     {
-        [SerializeField]
-        private BassAudioPlayer m_audioPlayer;
+        private readonly EngineManager m_engineManager;
 
-        public static SongPlayer s_Instance;
+        public static SongPlayer Instance;
 
         /// <summary>
         /// The current Audio Time, used for visual times.
         /// </summary>
         public static double CurrentAudioTime { get; private set; }
 
-        public static double CurrentInputTime { get; private set; }
+        private double CurrentInputTime;
         public static double InputTimeOffset { get; private set; }
 
         /// <summary>
@@ -25,22 +22,30 @@ namespace RetroRecord.Engine.Player
         /// </summary>
         public static double ConvertedCurrentInputTime { get; private set; }
 
-        public double AudioOffset { get; private set; }
+        private double AudioOffset;
 
         public bool HasStarted { get; private set; }
         public bool HasFinished { get; private set; }
 
         public static double SongTime;
 
-        public void Initialize()
+        public SongPlayer(EngineManager engineManager)
         {
-            if (s_Instance != null)
-                Destroy(s_Instance.gameObject);
-
-            s_Instance = this;
+            m_engineManager = engineManager;
+            Instance = this;
+            LoadSong();
         }
 
-        public void LoadSong()
+        public void Dispose()
+        {
+            Instance = null;
+            CurrentAudioTime = 0;
+            InputTimeOffset = 0;
+            ConvertedCurrentInputTime = 0;
+            SongTime = 0;
+        }
+
+        private void LoadSong()
         {
             HasStarted = false;
             CurrentAudioTime = 0;
@@ -48,15 +53,15 @@ namespace RetroRecord.Engine.Player
             InputTimeOffset = 0;
             ConvertedCurrentInputTime = 0;
             HasFinished = false;
-            m_audioPlayer.Load(EngineSettings.Song.SongInfo.Audio);
+            m_engineManager.BassAudioPlayer.Load(EngineSettings.Song.SongInfo.Audio);
 
-            SongTime = m_audioPlayer.Length;
+            SongTime = m_engineManager.BassAudioPlayer.Length;
         }
 
         public void StartMusic()
         {
             HasStarted = true;
-            m_audioPlayer.Play();
+            m_engineManager.BassAudioPlayer.Play();
 
             InputTimeOffset = InputState.currentTime - EngineSettings.StartTime;
             AudioOffset = EngineSettings.StartTime + EngineSettings.AudioOffset;
@@ -67,7 +72,7 @@ namespace RetroRecord.Engine.Player
         {
             CurrentInputTime = InputState.currentTime;
             ConvertedCurrentInputTime = CurrentInputTime - InputTimeOffset;
-            CurrentAudioTime = m_audioPlayer.PlaybackPosition + AudioOffset;
+            CurrentAudioTime = m_engineManager.BassAudioPlayer.PlaybackPosition + AudioOffset;
         }
 
         public void ManualUpdate()

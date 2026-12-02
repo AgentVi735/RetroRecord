@@ -1,12 +1,11 @@
 ﻿using System;
 using ManagedBass;
-using RetroRecord.Engine;
 using RetroRecord.Engine.Settings;
 using UnityEngine;
 
 namespace RetroRecord.Audio
 {
-    public class BassAudioPlayer : MonoBehaviour
+    public class BassAudioPlayer
     {
         private AudioClip m_audioClip;
         private int m_streamHandle;
@@ -16,7 +15,7 @@ namespace RetroRecord.Audio
         private int m_channels;
         private int m_totalFrames;
 
-        public bool IsLoaded => m_streamHandle != 0;
+        private bool IsLoaded => m_streamHandle != 0;
 
         public double PlaybackPosition
         {
@@ -45,12 +44,6 @@ namespace RetroRecord.Audio
         public void Load(AudioClip clip)
         {
             FreeStream();
-
-            if (BassManager.s_Instance == null || !BassManager.s_Instance.IsInitialised)
-            {
-                Debug.LogError("BASS has not been initialized");
-                return;
-            }
 
             if (clip == null)
             {
@@ -153,7 +146,7 @@ namespace RetroRecord.Audio
                 Bass.ChannelStop(m_streamHandle);
         }
 
-        public void SetPosition(double seconds)
+        private void SetPosition(double seconds)
         {
             if (m_samples == null || m_sampleRate == 0)
                 return;
@@ -174,7 +167,7 @@ namespace RetroRecord.Audio
                 Bass.ChannelPlay(m_streamHandle);
         }
 
-        public void SetVolume(float volume)
+        private void SetVolume(float volume)
         {
             if (m_streamHandle == 0) return;
 

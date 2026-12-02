@@ -3,22 +3,17 @@ using UnityEngine;
 
 namespace RetroRecord.Audio
 {
-    public class BassManager : MonoBehaviour
+    public class BassManager
     {
-        public static BassManager s_Instance { get; private set; }
-
-        public bool IsInitialised { get; private set; }
-
-        public void Initialize()
+        public BassManager()
         {
-            if (s_Instance != null && s_Instance != this)
-            {
-                Destroy(gameObject);
-                return;
-            }
+            Initialize();
+        }
 
-            s_Instance = this;
+        private bool IsInitialised { get; set; }
 
+        private void Initialize()
+        {
             IsInitialised = Bass.Init();
 
             if (!IsInitialised)
@@ -33,18 +28,11 @@ namespace RetroRecord.Audio
             }
         }
 
-        private void OnDestroy()
+        public void Dispose()
         {
-            if (s_Instance != this)
-                return;
-
-            if (IsInitialised)
-            {
-                Bass.Free();
-                IsInitialised = false;
-            }
-
-            s_Instance = null;
+            if (!IsInitialised) return;
+            Bass.Free();
+            IsInitialised = false;
         }
     }
 }

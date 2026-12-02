@@ -3,7 +3,6 @@ using System.Collections.Generic;
 using System.Linq;
 using RetroRecord.Engine.Chart;
 using RetroRecord.Engine.Chart.Events;
-using RetroRecord.Engine.Player;
 using RetroRecord.Engine.Settings;
 using UnityEngine;
 
@@ -11,9 +10,6 @@ namespace RetroRecord.Engine.Lights
 {
     public class LightManager : MonoBehaviour
     {
-        [SerializeField]
-        private InputManager m_inputManager;
-        
         [SerializeField]
         private LightController[] m_lightControllers;
 

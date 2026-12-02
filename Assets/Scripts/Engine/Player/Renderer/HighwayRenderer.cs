@@ -9,8 +9,7 @@ namespace RetroRecord.Engine.Player.Renderer
 {
     public class HighwayRenderer : MonoBehaviour
     {
-        [SerializeField]
-        private NotesManager m_notesManager;
+        private EngineManager m_engineManager;
         
         [SerializeField]
         private LaneSettings[] m_laneSettings;
@@ -20,9 +19,6 @@ namespace RetroRecord.Engine.Player.Renderer
 
         [SerializeField]
         private float m_camOffset;
-
-        [SerializeField]
-        private SongPlayer m_songPlayer;
 
         [SerializeField]
         private Transform m_notePoolParent;
@@ -68,37 +64,8 @@ namespace RetroRecord.Engine.Player.Renderer
         [SerializeField]
         private Transform m_perfectHitboxTransform;
 
-        public void Initialize()
+        public void InitializeLanes()
         {
-            NoteColor noteColor = m_defaultNoteColors;
-            if (EngineSettings.Song.Customisation.OverrideNoteColors != null)
-                noteColor = EngineSettings.Song.Customisation.OverrideNoteColors;
-            
-            m_pooledNotes = new List<NoteObject>();
-            for (int i = 0; i < m_amountOfNotesToPool; i++)
-            {
-                NoteObject tmp = Instantiate(m_noteObjectPrefab, m_notePoolParent);
-                tmp.gameObject.SetActive(false);
-                tmp.Initialize(noteColor);
-                m_pooledNotes.Add(tmp);
-            }
-
-            m_activeNotes = new List<NoteObject>();
-            
-            BeatlineColor beatlineColor = m_defaultBeatlineColors;
-            if (EngineSettings.Song.Customisation.OverrideBeatlineColors != null)
-                beatlineColor = EngineSettings.Song.Customisation.OverrideBeatlineColors;
-            
-            m_pooledBeatlines = new List<BeatlineObject>();
-            for (int i = 0; i < m_amountOfBeatlinesToPool; i++)
-            {
-                BeatlineObject tmp = Instantiate(m_beatlineObjectPrefab, m_beatlinePoolParent);
-                tmp.Initialize(beatlineColor);
-                m_pooledBeatlines.Add(tmp);
-            }
-
-            m_activeBeatlines = new List<BeatlineObject>();
-
             LaneSettings[] overrideSettings = null;
             if (EngineSettings.Song.Customisation.OverrideLanes != null)
                 overrideSettings = EngineSettings.Song.Customisation.OverrideLanes;
@@ -143,8 +110,42 @@ namespace RetroRecord.Engine.Player.Renderer
                 new Vector3(xScale, SyncTrack.TimeToYPos(EngineSettings.PerfectHitboxSec), 1);
 
             UpdatePos(0);
+        }
+        
+        public void InitializeNotes(EngineManager engineManager)
+        {
+            m_engineManager = engineManager;
+            
+            NoteColor noteColor = m_defaultNoteColors;
+            if (EngineSettings.Song.Customisation.OverrideNoteColors != null)
+                noteColor = EngineSettings.Song.Customisation.OverrideNoteColors;
+            
+            m_pooledNotes = new List<NoteObject>();
+            for (int i = 0; i < m_amountOfNotesToPool; i++)
+            {
+                NoteObject tmp = Instantiate(m_noteObjectPrefab, m_notePoolParent);
+                tmp.gameObject.SetActive(false);
+                tmp.Initialize(noteColor);
+                m_pooledNotes.Add(tmp);
+            }
 
-            m_notesManager.OnNoteSpawn += SpawnNote;
+            m_activeNotes = new List<NoteObject>();
+            
+            BeatlineColor beatlineColor = m_defaultBeatlineColors;
+            if (EngineSettings.Song.Customisation.OverrideBeatlineColors != null)
+                beatlineColor = EngineSettings.Song.Customisation.OverrideBeatlineColors;
+            
+            m_pooledBeatlines = new List<BeatlineObject>();
+            for (int i = 0; i < m_amountOfBeatlinesToPool; i++)
+            {
+                BeatlineObject tmp = Instantiate(m_beatlineObjectPrefab, m_beatlinePoolParent);
+                tmp.Initialize(beatlineColor);
+                m_pooledBeatlines.Add(tmp);
+            }
+
+            m_activeBeatlines = new List<BeatlineObject>();
+
+            m_engineManager.NotesManager.OnNoteSpawn += SpawnNote;
         }
 
         public void SetLaneAction(int idx, InputAction action) => Lanes[idx].SetActionEvents(action);
@@ -171,7 +172,7 @@ namespace RetroRecord.Engine.Player.Renderer
             return null;
         }
 
-        public void SpawnNote(Note note)
+        private void SpawnNote(Note note)
         {
             if (m_activeNotes.Count == m_amountOfNotesToPool)
                 return;
@@ -191,7 +192,7 @@ namespace RetroRecord.Engine.Player.Renderer
 
         public void ManualUpdate()
         {
-            if (!SongPlayer.s_Instance.HasStarted) return;
+            if (!SongPlayer.Instance.HasStarted) return;
 
             for (int i = 0; i < m_activeNotes.Count; i++)
             {
@@ -220,7 +221,7 @@ namespace RetroRecord.Engine.Player.Renderer
 
         public void HitNote(Note item, InputAction action, bool isPerfect)
         {
-            StatisticsManager.s_Instance.HitNote(isPerfect);
+            StatisticsManager.Instance.HitNote(isPerfect);
             foreach (NoteObject note in m_activeNotes)
             {
                 if (note.Note.Tick != item.Tick || note.Note.Lane != item.Lane)
@@ -239,7 +240,7 @@ namespace RetroRecord.Engine.Player.Renderer
 
         public void MissNote(Note item)
         {
-            StatisticsManager.s_Instance.MissNote();
+            StatisticsManager.Instance.MissNote();
             foreach (NoteObject note in m_activeNotes)
             {
                 if (note.Note.Tick != item.Tick || note.Note.Lane != item.Lane) continue;
