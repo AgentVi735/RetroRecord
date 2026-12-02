@@ -2751,10 +2751,6 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 2664772995821601598, guid: 5e52e721930b22246ad0fa165d649ab5, type: 3}
-      propertyPath: m_Layer
-      value: 8
-      objectReference: {fileID: 0}
     - target: {fileID: 3492935028407748827, guid: 5e52e721930b22246ad0fa165d649ab5, type: 3}
       propertyPath: m_lightController
       value: 

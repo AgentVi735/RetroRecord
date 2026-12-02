@@ -18,12 +18,12 @@ MonoBehaviour:
     <DefaultColor>k__BackingField: {r: 0.11372549, g: 0.11372549, b: 0.11372549, a: 1}
     <SecondaryColor>k__BackingField: {r: 0.18039216, g: 0.18039216, b: 0.18039216, a: 1}
   <Strikeline>k__BackingField:
-    <PrimaryMaterial>k__BackingField: {fileID: 0}
-    <SecondaryMaterial>k__BackingField: {fileID: 0}
+    <PrimaryMaterial>k__BackingField: {fileID: 2100000, guid: ba3f69347f6b6be40b8288d034128e00, type: 2}
+    <SecondaryMaterial>k__BackingField: {fileID: 2100000, guid: ba3f69347f6b6be40b8288d034128e00, type: 2}
     <DefaultColor>k__BackingField: {r: 0.3679245, g: 0, b: 0, a: 1}
     <SecondaryColor>k__BackingField: {r: 0.50980395, g: 0, b: 0, a: 1}
   <StrikelineHit>k__BackingField:
-    <PrimaryMaterial>k__BackingField: {fileID: 0}
-    <SecondaryMaterial>k__BackingField: {fileID: 0}
+    <PrimaryMaterial>k__BackingField: {fileID: 2100000, guid: ba3f69347f6b6be40b8288d034128e00, type: 2}
+    <SecondaryMaterial>k__BackingField: {fileID: 2100000, guid: ba3f69347f6b6be40b8288d034128e00, type: 2}
     <DefaultColor>k__BackingField: {r: 0.1792453, g: 0, b: 0, a: 1}
     <SecondaryColor>k__BackingField: {r: 0.2924528, g: 0, b: 0, a: 1}

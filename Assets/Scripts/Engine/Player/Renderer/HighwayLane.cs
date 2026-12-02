@@ -45,12 +45,13 @@ namespace RetroRecord.Engine.Player.Renderer
                 gameObject.SetActive(false);
             
             m_settings = settings;
-            m_strikeline.Initialize(m_settings);
+            bool isSecondary = Idx % 2 == 0;
+            m_strikeline.Initialize(m_settings, isSecondary);
             
             m_holdAction = _ => { m_strikeline.Hold(true); };
             m_releaseAction = _ => { m_strikeline.Hold(false); };
 
-            if (Idx % 2 == 0)
+            if (!isSecondary)
             {
                 m_meshRenderer.material = m_settings.Lanes.PrimaryMaterial;
                 m_meshRenderer.material.color = m_settings.Lanes.DefaultColor;

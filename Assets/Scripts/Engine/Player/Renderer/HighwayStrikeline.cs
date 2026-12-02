@@ -5,7 +5,7 @@ namespace RetroRecord.Engine.Player
     public class HighwayStrikeline : MonoBehaviour
     {
         [SerializeField]
-        private SpriteRenderer m_spriteRenderer;
+        private MeshRenderer m_meshRenderer;
 
         private LaneSettings m_settings;
 
@@ -18,9 +18,11 @@ namespace RetroRecord.Engine.Player
         private int m_colorIdx = -1;
         private bool m_isHolding;
 
-        public void Initialize(LaneSettings settings)
+        public void Initialize(LaneSettings settings, bool isSecondary)
         {
             m_settings = settings;
+            m_meshRenderer.material =
+                isSecondary ? settings.Strikeline.SecondaryMaterial : settings.Strikeline.PrimaryMaterial;
         }
         
         public void ChangeColor(bool isSecondColor)
@@ -65,13 +67,13 @@ namespace RetroRecord.Engine.Player
             Color color = m_isHolding
                 ? Color.Lerp(m_prevColorHit, m_newColorHit, amt)
                 : Color.Lerp(m_prevColor, m_newColor, amt);
-            m_spriteRenderer.color = color;
+            m_meshRenderer.material.color = color;
         }
 
         public void Hold(bool toggle)
         {
             m_isHolding = toggle;
-            m_spriteRenderer.color = m_isHolding ? m_newColorHit : m_newColor;
+            m_meshRenderer.material.color = m_isHolding ? m_newColorHit : m_newColor;
         }
     }
 }
