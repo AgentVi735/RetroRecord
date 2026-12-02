@@ -15,6 +15,9 @@ namespace RetroRecord.Engine.UI.Statistics
         private float m_fadeTime;
 
         [SerializeField]
+        private TMP_Text m_scoreText;
+
+        [SerializeField]
         private TMP_Text m_notesHitText;
 
         [SerializeField]
@@ -60,13 +63,16 @@ namespace RetroRecord.Engine.UI.Statistics
                 perfectPercentage = 0;
             if (statistics.NotesHit == 0)
                 hitPercentage = 0;
-            uint score = 0;
-            score += (statistics.NotesHit - statistics.PerfectNotes) * 25;
-            score += statistics.PerfectNotes * 50;
-            statistics.Score = score;
+            double score = 0;
+            score += (statistics.NotesHit - statistics.PerfectNotes) * Engine.Statistics.Statistics.NOTE_HIT_SCORE_MULTIPLIER;
+            score += statistics.PerfectNotes * Engine.Statistics.Statistics.PERFECT_NOTE_HIT_SCORE_MULTIPLIER;
+            score += statistics.SustainLength * Engine.Statistics.Statistics.SUSTAIN_SCORE_MULTIPLIER;
+            statistics.Score = (uint)Mathf.FloorToInt((float)score);
+            m_notesHitText.text = $"{statistics.Score}";
             m_notesHitText.text = $"{statistics.NotesHit} / {statistics.TotalNotes} ({hitPercentage}%)";
             m_perfectNotesHitText.text = $"{statistics.PerfectNotes} ({perfectPercentage}%)";
             m_notesMissedText.text = $"{statistics.NotesMissed}";
+            
             statistics.Difficulty = EngineSettings.Difficulty;
             StatisticsManager.Instance.OverrideStatistics(statistics);
         }

@@ -30,6 +30,11 @@
                 m_statistics.PerfectNotes++;
         }
 
+        public void FinishSustain(ulong time)
+        {
+            m_statistics.SustainLength += time;
+        }
+
         public void MissNote()
         {
             m_statistics.NotesMissed++;

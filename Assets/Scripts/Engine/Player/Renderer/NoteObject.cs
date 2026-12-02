@@ -2,6 +2,7 @@
 using System.Collections;
 using RetroRecord.Engine.Chart;
 using RetroRecord.Engine.Settings;
+using RetroRecord.Engine.Statistics;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -28,6 +29,8 @@ namespace RetroRecord.Engine.Player.Renderer
         private float m_lanePos;
         private double m_sustainEndTime;
 
+        private double m_sustainTime;
+
         public double DespawnTime { get; private set; }
 
         public void Initialize(NoteColor noteColor)
@@ -48,6 +51,7 @@ namespace RetroRecord.Engine.Player.Renderer
             m_meshRenderer.material.SetColor(EmissionColor, m_colors.MainEmissionColor);
             transform.rotation = Quaternion.Euler(m_defaultRotation);
             m_meshRenderer.enabled = true;
+            m_sustainTime = 0;
 
             if (Note.TickSustainLength > 0)
             {
@@ -78,9 +82,9 @@ namespace RetroRecord.Engine.Player.Renderer
 
         public void HitSustain(InputAction action)
         {
-            m_meshRenderer.enabled = false;
             m_isHoldingSustain = true;
             StartCoroutine(SustainLoop());
+            m_sustainTime = 0;
             m_sustainAction = action;
             m_sustainAction.canceled += OnCancelledInput;
         }
@@ -102,6 +106,7 @@ namespace RetroRecord.Engine.Player.Renderer
                     yield break;
                 }
 
+                m_sustainTime += Time.deltaTime;
                 yield return null;
             }
         }
@@ -114,6 +119,9 @@ namespace RetroRecord.Engine.Player.Renderer
                 Miss();
             else
                 Unload();
+
+            ulong sustainTime = (ulong)Mathf.FloorToInt((float)(m_sustainTime * 1000));
+            StatisticsManager.Instance.FinishSustain(sustainTime);
 
             if (m_sustainAction == null) return;
             m_sustainAction.canceled -= OnCancelledInput;
