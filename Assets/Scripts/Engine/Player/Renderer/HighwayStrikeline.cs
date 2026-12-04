@@ -1,4 +1,5 @@
-﻿using UnityEngine;
+﻿using Engine.Player.Renderer;
+using UnityEngine;
 
 namespace RetroRecord.Engine.Player
 {
@@ -6,6 +7,9 @@ namespace RetroRecord.Engine.Player
     {
         [SerializeField]
         private MeshRenderer m_meshRenderer;
+
+        [SerializeField]
+        private ParticleManager m_hitParticleManager;
 
         private LaneSettings m_settings;
 
@@ -74,6 +78,16 @@ namespace RetroRecord.Engine.Player
         {
             m_isHolding = toggle;
             m_meshRenderer.material.color = m_isHolding ? m_newColorHit : m_newColor;
+        }
+
+        public void Hit(bool isSustain, ParticleSystem.MinMaxGradient newGradient)
+        {
+            m_hitParticleManager.PlayParticle(newGradient, isSustain);
+        }
+
+        public void ReleaseSustain()
+        {
+            m_hitParticleManager.StopParticle();
         }
     }
 }

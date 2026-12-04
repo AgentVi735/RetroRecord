@@ -76,12 +76,62 @@ namespace RetroRecord.Engine.Player
         [field: SerializeField]
         public LaneData StrikelineHit { get; private set; }
 
+        [field: SerializeField]
+        public ParticleSystem.MinMaxGradient HitParticleColor { get; private set; }
+
+        [field: SerializeField]
+        public ParticleSystem.MinMaxGradient PerfectHitParticleColor { get; private set; }
+
 #if UNITY_EDITOR
         private void Reset()
         {
             Lanes.Reset(0);
             Strikeline.Reset(1);
             StrikelineHit.Reset(2);
+            
+            HitParticleColor = new ParticleSystem.MinMaxGradient
+            {
+                mode = ParticleSystemGradientMode.RandomColor,
+                gradient = new Gradient
+                {
+                    mode = GradientMode.Blend,
+                    colorKeys = new []
+                    {
+                        new GradientColorKey
+                        {
+                            color = new Color(1,0,0),
+                            time = 0
+                        },
+                        new GradientColorKey
+                        {
+                            color = new Color(0, 0.030966520309448242f, 1),
+                            time = 1
+                        }
+                    }
+                }
+            };
+            
+            PerfectHitParticleColor = new ParticleSystem.MinMaxGradient
+            {
+                mode = ParticleSystemGradientMode.RandomColor,
+                gradient = new Gradient
+                {
+                    mode = GradientMode.Blend,
+                    colorKeys = new []
+                    {
+                        new GradientColorKey
+                        {
+                            color = new Color(1,0.906f,0.627f),
+                            time = 0
+                        },
+                        new GradientColorKey
+                        {
+                            color = Color.gold,
+                            time = 1
+                        }
+                    }
+                }
+            };
         }
 #endif
     }

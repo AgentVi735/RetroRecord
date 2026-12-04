@@ -152,5 +152,18 @@ namespace RetroRecord.Engine.Player.Renderer
             m_holdInputActionAlt.started -= m_holdAction;
             m_holdInputActionAlt.canceled -= m_releaseAction;
         }
+
+        public void OnNoteHit(bool isPerfect, bool isSustain)
+        {
+            ParticleSystem.MinMaxGradient gradient =
+                isPerfect ? m_settings.PerfectHitParticleColor : m_settings.HitParticleColor;
+            
+            m_strikeline.Hit(isSustain, gradient);
+        }
+
+        public void OnSustainRelease()
+        {
+            m_strikeline.ReleaseSustain();
+        }
     }
 }

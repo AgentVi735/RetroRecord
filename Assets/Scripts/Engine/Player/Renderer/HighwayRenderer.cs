@@ -227,11 +227,15 @@ namespace RetroRecord.Engine.Player.Renderer
                 if (note.Note.Tick != item.Tick || note.Note.Lane != item.Lane)
                     continue;
                 if (item.TickSustainLength > 0)
+                {
                     note.HitSustain(action);
+                    Lanes[item.Lane].OnNoteHit(isPerfect, true);
+                }
                 else
                 {
                     note.Unload();
                     m_activeNotes.Remove(note);
+                    Lanes[item.Lane].OnNoteHit(isPerfect, false);
                 }
 
                 return;
@@ -263,6 +267,11 @@ namespace RetroRecord.Engine.Player.Renderer
                 LaneSettings settings = m_laneSettings[idx];
                 lane.ChangeColor(settings);
             }
+        }
+
+        public void OnReleaseSustain(int laneIdx)
+        {
+            Lanes[laneIdx].OnSustainRelease();
         }
     }
 }

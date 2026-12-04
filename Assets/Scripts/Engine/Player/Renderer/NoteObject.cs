@@ -72,6 +72,8 @@ namespace RetroRecord.Engine.Player.Renderer
 
         public void Unload()
         {
+            if (m_isHoldingSustain)
+                EngineManager.s_Instance.HighwayRenderer.OnReleaseSustain(Note.Lane);
             m_isHoldingSustain = false;
             gameObject.SetActive(false);
             m_lineRenderer.enabled = false;
@@ -101,7 +103,6 @@ namespace RetroRecord.Engine.Player.Renderer
                 }
                 else
                 {
-                    m_isHoldingSustain = false;
                     Unload();
                     yield break;
                 }
@@ -113,7 +114,6 @@ namespace RetroRecord.Engine.Player.Renderer
 
         private void OnCancelledInput(InputAction.CallbackContext ctx)
         {
-            m_isHoldingSustain = false;
             if (Math.Abs(Note.Time + Note.TimeSustainLength - SongPlayer.ConvertedCurrentInputTime) >
                 EngineSettings.MinSecShowStopSustain)
                 Miss();
@@ -130,6 +130,9 @@ namespace RetroRecord.Engine.Player.Renderer
 
         public void Miss()
         {
+            if (m_isHoldingSustain)
+                EngineManager.s_Instance.HighwayRenderer.OnReleaseSustain(Note.Lane);
+            m_isHoldingSustain = false;
             m_meshRenderer.material.color = m_colors.MissedColor;
             m_meshRenderer.material.SetColor(EmissionColor, m_colors.MissedEmissionColor);
             m_meshRenderer.enabled = true;
