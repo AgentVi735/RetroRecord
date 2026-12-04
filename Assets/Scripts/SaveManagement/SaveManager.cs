@@ -144,7 +144,7 @@ namespace RetroRecord.SaveManagement
         {
             Version version = Version.Parse(SaveData.Version);
             
-            if (version < Version.Parse("0.1.2"))
+            if (version < Version.Parse("0.1.4"))
                 SaveData.ResetAllSongScores();
             
             SaveData.Version = Application.version;
