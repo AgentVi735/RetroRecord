@@ -16,5 +16,5 @@ MonoBehaviour:
   StartingLane: 2
   <AreLanesInMiddle>k__BackingField: 1
   HighwaySpeed: 6
-  NoteHitboxSec: 0.15
-  PerfectHitboxSec: 0.075
+  NoteHitboxSec: 0.09
+  PerfectHitboxSec: 0.03

@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DifficultySettings
   LaneAmount: 6
   StartingLane: 1
-  AreLanesInMiddle: 0
+  <AreLanesInMiddle>k__BackingField: 0
   HighwaySpeed: 10
-  NoteHitboxSec: 0.08
-  PerfectHitboxSec: 0.045
+  NoteHitboxSec: 0.075
+  PerfectHitboxSec: 0.03

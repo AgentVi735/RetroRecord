@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using UnityEngine;
 
 namespace RetroRecord.SaveManagement
 {
@@ -25,9 +26,7 @@ namespace RetroRecord.SaveManagement
         {
             m_scores = new Dictionary<string, SongScoreData>();
             foreach (SongScoreData data in Scores)
-            {
                 m_scores.TryAdd(data.SongId, data);
-            }
         }
 
         public void SetScore(SongScoreData data)
@@ -57,6 +56,12 @@ namespace RetroRecord.SaveManagement
         
         public SongScoreData GetHighScoreData(string songId)
         {
+            if (m_scores == null)
+            {
+                Debug.LogWarning("Scores dictionary is null");
+                m_scores = new Dictionary<string, SongScoreData>();
+                return null;
+            }
             if (!m_scores.ContainsKey(songId)) return null;
             bool validValue = m_scores.TryGetValue(songId, out SongScoreData data);
             return validValue ? data : null;

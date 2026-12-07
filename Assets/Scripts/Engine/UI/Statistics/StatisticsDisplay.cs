@@ -68,7 +68,7 @@ namespace RetroRecord.Engine.UI.Statistics
             score += statistics.PerfectNotes * Engine.Statistics.Statistics.PERFECT_NOTE_HIT_SCORE_MULTIPLIER;
             score += statistics.SustainLength * Engine.Statistics.Statistics.SUSTAIN_SCORE_MULTIPLIER;
             statistics.Score = (uint)Mathf.FloorToInt((float)score);
-            m_notesHitText.text = $"{statistics.Score}";
+            m_scoreText.text = $"{statistics.Score}";
             m_notesHitText.text = $"{statistics.NotesHit} / {statistics.TotalNotes} ({hitPercentage}%)";
             m_perfectNotesHitText.text = $"{statistics.PerfectNotes} ({perfectPercentage}%)";
             m_notesMissedText.text = $"{statistics.NotesMissed}";
