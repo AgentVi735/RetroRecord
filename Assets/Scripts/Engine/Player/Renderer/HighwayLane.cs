@@ -46,7 +46,8 @@ namespace RetroRecord.Engine.Player.Renderer
             
             m_settings = settings;
             bool isSecondary = Idx % 2 == 0;
-            m_strikeline.Initialize(m_settings, isSecondary);
+            m_strikeline.UpdateSettings(m_settings);
+            m_strikeline.Initialize(isSecondary);
             
             m_holdAction = _ => { m_strikeline.Hold(true); };
             m_releaseAction = _ => { m_strikeline.Hold(false); };
@@ -88,6 +89,7 @@ namespace RetroRecord.Engine.Player.Renderer
             if (newSettings.name == m_settings.name)
                 return;
             m_settings = newSettings;
+            m_strikeline.UpdateSettings(m_settings);
             Color tempNewColor;
             bool isAlt;
             if (Idx % 2 == 0)

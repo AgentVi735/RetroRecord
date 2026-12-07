@@ -85,8 +85,11 @@ namespace RetroRecord.Engine.Player
 #if UNITY_EDITOR
         private void Reset()
         {
+            Lanes ??= new LaneData();
             Lanes.Reset(0);
+            Strikeline ??= new LaneData();
             Strikeline.Reset(1);
+            StrikelineHit ??= new LaneData();
             StrikelineHit.Reset(2);
             
             HitParticleColor = new ParticleSystem.MinMaxGradient

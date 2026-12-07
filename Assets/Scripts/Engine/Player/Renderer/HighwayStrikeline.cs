@@ -22,12 +22,13 @@ namespace RetroRecord.Engine.Player
         private int m_colorIdx = -1;
         private bool m_isHolding;
 
-        public void Initialize(LaneSettings settings, bool isSecondary)
+        public void Initialize(bool isSecondary)
         {
-            m_settings = settings;
             m_meshRenderer.material =
-                isSecondary ? settings.Strikeline.SecondaryMaterial : settings.Strikeline.PrimaryMaterial;
+                isSecondary ? m_settings.Strikeline.SecondaryMaterial : m_settings.Strikeline.PrimaryMaterial;
         }
+
+        public void UpdateSettings(LaneSettings settings) => m_settings = settings;
         
         public void ChangeColor(bool isSecondColor)
         {

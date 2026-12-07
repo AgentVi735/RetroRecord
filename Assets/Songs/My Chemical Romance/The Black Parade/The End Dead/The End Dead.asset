@@ -13808,21 +13808,108 @@ MonoBehaviour:
       - Tick: 17856
         Time: 63.4971612008906
         Lanes: 00001111
+      - Tick: 32256
+        Time: 114.31988468860581
+        Lanes: 22223333
       - Tick: 35136
         Time: 118.8747070236312
-        Lanes: 11111111
+        Lanes: 33333333
       - Tick: 41280
         Time: 128.49368277872156
-        Lanes: 00001111
+        Lanes: 22223333
       - Tick: 112128
         Time: 239.8894436139031
-        Lanes: 11111111
+        Lanes: 33333333
       - Tick: 124416
         Time: 259.25024048168694
-        Lanes: 00001111
+        Lanes: 22223333
     LastTick: 153600
   GlobalEvents:
-    <Items>k__BackingField: []
+    <Items>k__BackingField:
+    - Tick: 576
+      Time: 1.8181818181818183
+      ItemType: 9
+      Index: 0
+    - Tick: 2304
+      Time: 7.954545454545454
+      ItemType: 9
+      Index: 1
+    - Tick: 2304
+      Time: 7.954545454545454
+      ItemType: 6
+      Index: 0
+    - Tick: 11520
+      Time: 41.111035315927055
+      ItemType: 9
+      Index: 2
+    - Tick: 18432
+      Time: 65.54261574634515
+      ItemType: 9
+      Index: 3
+    - Tick: 23040
+      Time: 81.83420279731877
+      ItemType: 9
+      Index: 4
+    - Tick: 27648
+      Time: 98.04616927358605
+      ItemType: 9
+      Index: 5
+    - Tick: 32256
+      Time: 114.31988468860581
+      ItemType: 9
+      Index: 6
+    - Tick: 32256
+      Time: 114.31988468860581
+      ItemType: 6
+      Index: 1
+    - Tick: 35328
+      Time: 119.1747070236312
+      ItemType: 9
+      Index: 7
+    - Tick: 41472
+      Time: 128.79519031641001
+      ItemType: 9
+      Index: 8
+    - Tick: 47616
+      Time: 138.48314348160383
+      ItemType: 9
+      Index: 9
+    - Tick: 56832
+      Time: 153.06768525717052
+      ItemType: 9
+      Index: 10
+    - Tick: 69120
+      Time: 172.3720227230735
+      ItemType: 9
+      Index: 11
+    - Tick: 72192
+      Time: 177.19741390495304
+      ItemType: 9
+      Index: 12
+    - Tick: 78336
+      Time: 186.82895041980697
+      ItemType: 9
+      Index: 13
+    - Tick: 87552
+      Time: 201.29694288642986
+      ItemType: 9
+      Index: 14
+    - Tick: 99840
+      Time: 220.61587959647673
+      ItemType: 9
+      Index: 15
+    - Tick: 112128
+      Time: 239.8894436139031
+      ItemType: 9
+      Index: 16
+    - Tick: 125952
+      Time: 261.59170389632106
+      ItemType: 9
+      Index: 17
+    - Tick: 139776
+      Time: 283.8290523337406
+      ItemType: 9
+      Index: 18
     Sections:
     - Tick: 576
       Time: 1.8181818181818183
@@ -13906,6 +13993,10 @@ MonoBehaviour:
     Lights: []
   Lights: []
   Customisation:
-    OverrideLanes: []
-    OverrideNoteColors: {fileID: 0}
+    OverrideLanes:
+    - {fileID: 11400000, guid: e787e375c726e6f40944cfcdde6100ca, type: 2}
+    - {fileID: 11400000, guid: bb255b202a4e5564c8cb890f9f1440aa, type: 2}
+    - {fileID: 11400000, guid: 0a32107192717104aaa4c1df1640139a, type: 2}
+    - {fileID: 11400000, guid: a9bd4d99dccb7c345811f731d7ed643f, type: 2}
+    OverrideNoteColors: {fileID: 11400000, guid: f6624a53754b7a8419b8f2fcee8f34bb, type: 2}
     OverrideBeatlineColors: {fileID: 0}
