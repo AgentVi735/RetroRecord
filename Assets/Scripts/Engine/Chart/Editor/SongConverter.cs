@@ -114,6 +114,8 @@ namespace RetroRecord.Engine.Chart.Editor
             albumLibrary.Albums = tempAlbums.OrderBy(album => album.ArtistName)
                 .ThenBy(album => album.AlbumName)
                 .ToArray();
+            
+            EditorUtility.SetDirty(albumLibrary);
 
             AssetDatabase.Refresh();
         }
@@ -167,6 +169,8 @@ namespace RetroRecord.Engine.Chart.Editor
             albumLibrary.Albums = albumLibrary.Albums.OrderBy(album => album.ArtistName)
                 .ThenBy(album => album.AlbumName)
                 .ToArray();
+            
+            EditorUtility.SetDirty(albumLibrary);
 
             AssetDatabase.Refresh();
         }

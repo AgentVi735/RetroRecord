@@ -14,8 +14,29 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Engine.Chart.AlbumLibrary
   Albums:
   - {fileID: 11400000, guid: 64267922e2795ac40a7663f4c922861d, type: 2}
+  - {fileID: 11400000, guid: b78e8711361128b418b5beb27e1f1c62, type: 2}
+  - {fileID: 11400000, guid: cea7c2c3dea3c834ba052ef624941228, type: 2}
+  - {fileID: 11400000, guid: 2fdf92c185680c745ba05a00b8045cc1, type: 2}
+  - {fileID: 11400000, guid: d0d006f197b6b7a4b9ae8c4adfcd4543, type: 2}
+  - {fileID: 11400000, guid: 6a8d69f5188fde44b99de18f258242c7, type: 2}
+  - {fileID: 11400000, guid: 2cdd1246bff4d954dbc17de9fb226285, type: 2}
+  - {fileID: 11400000, guid: 4061b95c8516d9042a5a63626cdace46, type: 2}
+  - {fileID: 11400000, guid: ae5eb1ad5f80078498f401d4a5f32945, type: 2}
+  - {fileID: 11400000, guid: d33d979184b3f804c9bec26fbc9866d2, type: 2}
+  - {fileID: 11400000, guid: d17a25a115a10d346b70b99a7955a52e, type: 2}
+  - {fileID: 11400000, guid: 2ffd464ee4effe140b70b1a1efca5011, type: 2}
+  - {fileID: 11400000, guid: ddd73d9ebbaf6cb4f9779168c0af5dbd, type: 2}
+  - {fileID: 11400000, guid: b7dea81f8e2e6c144a0e1a9f3dd15ae5, type: 2}
   - {fileID: 11400000, guid: 1ff4375ebd4146a40a5e72c487cab915, type: 2}
+  - {fileID: 11400000, guid: d36e3e44e3f5f7a42ae4f38681be9265, type: 2}
+  - {fileID: 11400000, guid: 25f7c6a2b5d4d224291f319795b9dbf4, type: 2}
+  - {fileID: 11400000, guid: 04ea9905ae82bb043a63b1cbb5ceba54, type: 2}
+  - {fileID: 11400000, guid: 77a1d0690f676544d83df514f6d5d2bc, type: 2}
+  - {fileID: 11400000, guid: 43918b465a1832f429502ed8994c9f93, type: 2}
+  - {fileID: 11400000, guid: d3d9c11e62202bd4ca4c9dd5dae30212, type: 2}
   - {fileID: 11400000, guid: e110eca6adba62041b60772626db4c93, type: 2}
+  - {fileID: 11400000, guid: 054d49ad51e6b98488edd10a2c74d5d7, type: 2}
+  - {fileID: 11400000, guid: 69702e750681519458363abb9ff8a975, type: 2}
   - {fileID: 11400000, guid: cebcce9de6d4f3947abfb9055bc2a1ec, type: 2}
   - {fileID: 11400000, guid: 722ccd688340d0f4291ad816b776be9b, type: 2}
   - {fileID: 11400000, guid: fb4132004b122d848aa201cc91c2283e, type: 2}
@@ -25,5 +46,11 @@ MonoBehaviour:
   - {fileID: 11400000, guid: f53dccc855a89fc44bbd29d590b2a546, type: 2}
   - {fileID: 11400000, guid: d5bee6b3788eb1d40817c03bd52b6b8b, type: 2}
   - {fileID: 11400000, guid: 29c2a3468fadd23489488ccf2548954d, type: 2}
+  - {fileID: 11400000, guid: bcc8d3e0977d02149966329fbcc22e4b, type: 2}
+  - {fileID: 11400000, guid: 0bd70b1cba6d27f439f55d32f7816dc9, type: 2}
+  - {fileID: 11400000, guid: 928590f01e2877b42a96c51f674ec4d9, type: 2}
+  - {fileID: 11400000, guid: b63f1048858942242929a0aba115d611, type: 2}
+  - {fileID: 11400000, guid: 0689f0d55149b2246a78211aefb9a048, type: 2}
+  - {fileID: 11400000, guid: 52ce1c86d5e4abb4b819d8b113424ef2, type: 2}
   Resolution: 192
   CoverFileName: Cover.png
