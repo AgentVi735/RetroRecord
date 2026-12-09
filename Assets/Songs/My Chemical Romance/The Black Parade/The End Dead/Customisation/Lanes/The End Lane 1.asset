@@ -18,15 +18,15 @@ MonoBehaviour:
     <DefaultColor>k__BackingField: {r: 0.5283019, g: 0.5283019, b: 0.5283019, a: 1}
     <SecondaryColor>k__BackingField: {r: 0.38679248, g: 0.38679248, b: 0.38679248, a: 1}
   <Strikeline>k__BackingField:
-    <PrimaryMaterial>k__BackingField: {fileID: 2100000, guid: ba3f69347f6b6be40b8288d034128e00, type: 2}
+    <PrimaryMaterial>k__BackingField: {fileID: 2100000, guid: dadf4610654db50429832e38c694f528, type: 2}
     <SecondaryMaterial>k__BackingField: {fileID: 2100000, guid: ba3f69347f6b6be40b8288d034128e00, type: 2}
-    <DefaultColor>k__BackingField: {r: 0.29411766, g: 0.45490196, b: 0.2509804, a: 1}
-    <SecondaryColor>k__BackingField: {r: 0.4117647, g: 0.9529412, b: 0.26666668, a: 1}
+    <DefaultColor>k__BackingField: {r: 0.5019608, g: 0.5568628, b: 0.5568628, a: 1}
+    <SecondaryColor>k__BackingField: {r: 0.25882354, g: 0.30980393, b: 0.30980393, a: 1}
   <StrikelineHit>k__BackingField:
-    <PrimaryMaterial>k__BackingField: {fileID: 2100000, guid: ba3f69347f6b6be40b8288d034128e00, type: 2}
+    <PrimaryMaterial>k__BackingField: {fileID: 2100000, guid: dadf4610654db50429832e38c694f528, type: 2}
     <SecondaryMaterial>k__BackingField: {fileID: 2100000, guid: ba3f69347f6b6be40b8288d034128e00, type: 2}
-    <DefaultColor>k__BackingField: {r: 0.2509804, g: 0.36862746, b: 0.22352941, a: 1}
-    <SecondaryColor>k__BackingField: {r: 0.20784314, g: 0.7176471, b: 0.07450981, a: 1}
+    <DefaultColor>k__BackingField: {r: 0.39355642, g: 0.41509432, b: 0.41509432, a: 1}
+    <SecondaryColor>k__BackingField: {r: 0.18903525, g: 0.2264151, b: 0.2264151, a: 1}
   <HitParticleColor>k__BackingField:
     m_Mode: 4
     m_GradientMin:
@@ -61,8 +61,8 @@ MonoBehaviour:
       m_NumAlphaKeys: 2
     m_GradientMax:
       serializedVersion: 2
-      key0: {r: 1, g: 0, b: 0, a: 1}
-      key1: {r: 0, g: 0.03096652, b: 1, a: 1}
+      key0: {r: 0.5686275, g: 0.6901961, b: 0.6901961, a: 1}
+      key1: {r: 0.19215687, g: 0.32941177, b: 0.32941177, a: 1}
       key2: {r: 0, g: 0, b: 0, a: 0}
       key3: {r: 0, g: 0, b: 0, a: 0}
       key4: {r: 0, g: 0, b: 0, a: 0}
@@ -86,7 +86,7 @@ MonoBehaviour:
       atime6: 0
       atime7: 0
       m_Mode: 0
-      m_ColorSpace: -1
+      m_ColorSpace: 0
       m_NumColorKeys: 2
       m_NumAlphaKeys: 2
     m_ColorMin: {r: 0, g: 0, b: 0, a: 0}

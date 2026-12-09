@@ -99,7 +99,7 @@ namespace RetroRecord.Engine.Lights
                     }
 
                     bool shouldLerp = lightsEvent.ShouldLerp;
-                    if (m_currentLaneColor?.Type == data.Type)
+                    if (m_currentLaneColor?.Type == data.Type && data.Side is LightSide.All or LightSide.Lanes)
                     {
                         foreach (LightController light in m_laneLights)
                         {
@@ -109,7 +109,7 @@ namespace RetroRecord.Engine.Lights
                                 light.ForceChangeColor(m_currentLaneColor);
                         }
                     }
-                    if (m_currentSideColor?.Type == data.Type)
+                    if (m_currentSideColor?.Type == data.Type && data.Side is LightSide.All or LightSide.Side)
                     {
                         foreach (LightController light in m_sideLights)
                         {

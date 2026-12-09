@@ -7,10 +7,13 @@ namespace RetroRecord.Engine.Lights
     public class BeatHandler
     {
         private int m_lastCount;
-        private double m_currentProgress { get; set; }
+        private double m_currentProgress;
         private int m_currentCount => Mathf.FloorToInt((float)m_currentProgress);
 
-        private readonly double m_divisor;
+        private double m_divisor;
+
+        private uint m_numerator;
+        private readonly LightTime m_timeType;
 
         public event Action<LightColor> Action;
 
@@ -19,13 +22,20 @@ namespace RetroRecord.Engine.Lights
         public BeatHandler(LightColor color, Action<LightColor> action)
         {
             Action += action;
-            LightTime timeType = color.Time;
+            m_timeType = color.Time;
             m_color = color;
-            m_divisor = timeType.GetDivisor();
+            m_numerator = SyncTrack.s_CurrentTimeSignature.Numerator;
+            m_divisor = m_timeType.GetNumeratorDivisor(m_numerator);
         }
         
         public void Update()
         {
+            if (SyncTrack.s_CurrentTimeSignature.Numerator != m_numerator)
+            {
+                m_numerator = SyncTrack.s_CurrentTimeSignature.Numerator;
+                m_divisor = m_timeType.GetNumeratorDivisor(m_numerator);
+            }
+            
             uint quarterTick = SyncTrack.TimeToTick(SongPlayer.ConvertedCurrentInputTime);
             double progress = SyncTrack.GetQuarterNotePosition(quarterTick);
             

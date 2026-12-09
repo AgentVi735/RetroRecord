@@ -305,7 +305,7 @@ GameObject:
   - component: {fileID: 166884643}
   - component: {fileID: 166884642}
   m_Layer: 6
-  m_Name: Right Light 0
+  m_Name: Right Light 1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -399,7 +399,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Engine.Lights.LightController
   m_renderer: {fileID: 166884642}
-  m_colorOffset: 0
+  m_colorOffset: 3
   <LaneIndex>k__BackingField: -1
 --- !u!1 &176330515
 GameObject:
@@ -646,7 +646,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Engine.Lights.LightController
   m_renderer: {fileID: 195258278}
-  m_colorOffset: 0
+  m_colorOffset: 7
   <LaneIndex>k__BackingField: 7
 --- !u!1001 &213542135
 PrefabInstance:
@@ -2461,7 +2461,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Engine.Lights.LightController
   m_renderer: {fileID: 816882391}
-  m_colorOffset: 2
+  m_colorOffset: 5
   <LaneIndex>k__BackingField: 5
 --- !u!1 &821060969
 GameObject:
@@ -2847,7 +2847,7 @@ GameObject:
   - component: {fileID: 918298200}
   - component: {fileID: 918298199}
   m_Layer: 6
-  m_Name: Right Light 1
+  m_Name: Right Light 0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2941,7 +2941,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Engine.Lights.LightController
   m_renderer: {fileID: 918298199}
-  m_colorOffset: 1
+  m_colorOffset: 2
   <LaneIndex>k__BackingField: -1
 --- !u!1 &979174463
 GameObject:
@@ -4435,8 +4435,8 @@ MonoBehaviour:
   - {fileID: 195258279}
   - {fileID: 979174466}
   - {fileID: 184267830}
-  - {fileID: 166884643}
   - {fileID: 918298200}
+  - {fileID: 166884643}
   m_laneLights:
   - {fileID: 1679947287}
   - {fileID: 1942555845}
@@ -4449,8 +4449,8 @@ MonoBehaviour:
   m_sideLights:
   - {fileID: 979174466}
   - {fileID: 184267830}
-  - {fileID: 166884643}
   - {fileID: 918298200}
+  - {fileID: 166884643}
 --- !u!1 &1340678595
 GameObject:
   m_ObjectHideFlags: 0
@@ -5271,7 +5271,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Engine.Lights.LightController
   m_renderer: {fileID: 1508781331}
-  m_colorOffset: 1
+  m_colorOffset: 6
   <LaneIndex>k__BackingField: 6
 --- !u!1 &1563460892
 GameObject:
@@ -6069,8 +6069,8 @@ Transform:
   m_Children:
   - {fileID: 979174464}
   - {fileID: 184267828}
-  - {fileID: 166884641}
   - {fileID: 918298198}
+  - {fileID: 166884641}
   m_Father: {fileID: 1336867526}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1861519036
@@ -6908,7 +6908,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Engine.Lights.LightController
   m_renderer: {fileID: 2121945234}
-  m_colorOffset: 3
+  m_colorOffset: 4
   <LaneIndex>k__BackingField: 4
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

@@ -1,4 +1,4 @@
-﻿using System;
+﻿using RetroRecord.Engine.Chart;
 
 namespace RetroRecord.Engine.Lights
 {
@@ -28,6 +28,16 @@ namespace RetroRecord.Engine.Lights
                 LightTime.SixtyFourthNote => 0.0625f,
                 _ => 1
             };
+        }
+        
+        public static float GetNumeratorDivisor(this LightTime time, uint numerator)
+        {
+            float divisor = time.GetDivisor();
+
+            divisor /= 4;
+            divisor *= numerator;
+
+            return divisor;
         }
     }
 }

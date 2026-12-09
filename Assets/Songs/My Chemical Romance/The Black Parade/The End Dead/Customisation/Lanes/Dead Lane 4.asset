@@ -18,12 +18,12 @@ MonoBehaviour:
     <DefaultColor>k__BackingField: {r: 0.13923994, g: 0.18830098, b: 0.1981132, a: 1}
     <SecondaryColor>k__BackingField: {r: 0.081612684, g: 0.13207549, b: 0.13207549, a: 1}
   <Strikeline>k__BackingField:
-    <PrimaryMaterial>k__BackingField: {fileID: 2100000, guid: ba3f69347f6b6be40b8288d034128e00, type: 2}
+    <PrimaryMaterial>k__BackingField: {fileID: 2100000, guid: dadf4610654db50429832e38c694f528, type: 2}
     <SecondaryMaterial>k__BackingField: {fileID: 2100000, guid: ba3f69347f6b6be40b8288d034128e00, type: 2}
     <DefaultColor>k__BackingField: {r: 0.2025187, g: 0.34491205, b: 0.38679248, a: 1}
     <SecondaryColor>k__BackingField: {r: 0.1440459, g: 0.31925526, b: 0.3679245, a: 1}
   <StrikelineHit>k__BackingField:
-    <PrimaryMaterial>k__BackingField: {fileID: 2100000, guid: ba3f69347f6b6be40b8288d034128e00, type: 2}
+    <PrimaryMaterial>k__BackingField: {fileID: 2100000, guid: dadf4610654db50429832e38c694f528, type: 2}
     <SecondaryMaterial>k__BackingField: {fileID: 2100000, guid: ba3f69347f6b6be40b8288d034128e00, type: 2}
     <DefaultColor>k__BackingField: {r: 0.14818442, g: 0.25146186, b: 0.2830189, a: 1}
     <SecondaryColor>k__BackingField: {r: 0.08495015, g: 0.18686876, b: 0.21698111, a: 1}
@@ -61,8 +61,8 @@ MonoBehaviour:
       m_NumAlphaKeys: 2
     m_GradientMax:
       serializedVersion: 2
-      key0: {r: 0.14901961, g: 0.21568628, b: 0.23529412, a: 1}
-      key1: {r: 0.2798149, g: 0.41521817, b: 0.4528302, a: 1}
+      key0: {r: 0, g: 0.4205697, b: 0.46226418, a: 1}
+      key1: {r: 0.009033469, g: 0.019007798, b: 0.2735849, a: 1}
       key2: {r: 0, g: 0, b: 0, a: 0}
       key3: {r: 0, g: 0, b: 0, a: 0}
       key4: {r: 0, g: 0, b: 0, a: 0}

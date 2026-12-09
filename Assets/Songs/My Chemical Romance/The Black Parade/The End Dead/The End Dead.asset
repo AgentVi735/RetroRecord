@@ -3850,8 +3850,8 @@ MonoBehaviour:
       - Tick: 27648
         Time: 98.04616927358605
         Lane: 4
-        TickSustainLength: 288
-        TimeSustainLength: 1.0227272727272663
+        TickSustainLength: 240
+        TimeSustainLength: 0.8522727272727337
     - Tick: 27936
       Time: 99.06889654631331
       Notes:
@@ -3863,8 +3863,8 @@ MonoBehaviour:
       - Tick: 27936
         Time: 99.06889654631331
         Lane: 5
-        TickSustainLength: 288
-        TimeSustainLength: 1.0227272727272805
+        TickSustainLength: 240
+        TimeSustainLength: 0.8522727272727337
     - Tick: 28224
       Time: 100.09162381904059
       Notes:
@@ -3954,8 +3954,8 @@ MonoBehaviour:
       - Tick: 28800
         Time: 102.13707836449514
         Lane: 4
-        TickSustainLength: 288
-        TimeSustainLength: 1.0227272727272663
+        TickSustainLength: 240
+        TimeSustainLength: 0.8522727272727195
     - Tick: 29088
       Time: 103.1598056372224
       Notes:
@@ -3967,8 +3967,8 @@ MonoBehaviour:
       - Tick: 29088
         Time: 103.1598056372224
         Lane: 5
-        TickSustainLength: 288
-        TimeSustainLength: 1.0227272727272805
+        TickSustainLength: 240
+        TimeSustainLength: 0.8522727272727337
     - Tick: 29376
       Time: 104.18253290994969
       Notes:
@@ -4038,8 +4038,8 @@ MonoBehaviour:
       - Tick: 29952
         Time: 106.22798745540423
         Lane: 4
-        TickSustainLength: 288
-        TimeSustainLength: 1.0227272727272663
+        TickSustainLength: 240
+        TimeSustainLength: 0.8522727272727195
     - Tick: 30240
       Time: 107.2507147281315
       Notes:
@@ -4051,8 +4051,8 @@ MonoBehaviour:
       - Tick: 30240
         Time: 107.2507147281315
         Lane: 5
-        TickSustainLength: 288
-        TimeSustainLength: 1.0227272727272805
+        TickSustainLength: 240
+        TimeSustainLength: 0.8522727272727337
     - Tick: 30528
       Time: 108.27344200085878
       Notes:
@@ -4132,8 +4132,8 @@ MonoBehaviour:
       - Tick: 31104
         Time: 110.27443014315126
         Lane: 4
-        TickSustainLength: 288
-        TimeSustainLength: 1.0227272727272805
+        TickSustainLength: 240
+        TimeSustainLength: 0.8522727272727337
     - Tick: 31392
       Time: 111.29715741587854
       Notes:
@@ -4145,8 +4145,8 @@ MonoBehaviour:
       - Tick: 31392
         Time: 111.29715741587854
         Lane: 5
-        TickSustainLength: 288
-        TimeSustainLength: 1.0227272727272663
+        TickSustainLength: 240
+        TimeSustainLength: 0.8522727272727195
     - Tick: 31680
       Time: 112.31988468860581
       Notes:
@@ -4171,8 +4171,8 @@ MonoBehaviour:
       - Tick: 31968
         Time: 113.31988468860581
         Lane: 5
-        TickSustainLength: 288
-        TimeSustainLength: 1
+        TickSustainLength: 240
+        TimeSustainLength: 0.8333333333333286
     - Tick: 32256
       Time: 114.31988468860581
       Notes:
@@ -4347,9 +4347,9 @@ MonoBehaviour:
       Notes:
       - Tick: 34368
         Time: 117.67013849571241
-        Lane: 0
-        TickSustainLength: 960
-        TimeSustainLength: 1.5045685279187921
+        Lane: 2
+        TickSustainLength: 864
+        TimeSustainLength: 1.3545685279187865
       - Tick: 34368
         Time: 117.67013849571241
         Lane: 4
@@ -4517,7 +4517,7 @@ MonoBehaviour:
       Notes:
       - Tick: 35328
         Time: 119.1747070236312
-        Lane: 2
+        Lane: 3
         TickSustainLength: 384
         TimeSustainLength: 0.5769230769230802
       - Tick: 35328
@@ -16818,7 +16818,7 @@ MonoBehaviour:
       Notes:
       - Tick: 34368
         Time: 117.67013849571241
-        Lane: 1
+        Lane: 2
         TickSustainLength: 864
         TimeSustainLength: 1.3545685279187865
       - Tick: 34368
@@ -16903,14 +16903,9 @@ MonoBehaviour:
       Notes:
       - Tick: 35328
         Time: 119.1747070236312
-        Lane: 2
+        Lane: 3
         TickSustainLength: 288
         TimeSustainLength: 0.4326923076923066
-      - Tick: 35328
-        Time: 119.1747070236312
-        Lane: 4
-        TickSustainLength: 0
-        TimeSustainLength: 0
     - Tick: 35712
       Time: 119.75163010055428
       Notes:
@@ -29457,9 +29452,2868 @@ MonoBehaviour:
         Charter: Vicky
         Difficulty: 0
         Audio: {fileID: 0}
-    Effects: []
-    Lights: []
-  Lights: []
+    Effects:
+    - Tick: 28224
+      Time: 100.09162381904059
+      EffectType: 3
+      TickDuration: 192
+      TimeDuration: 0.681818181818187
+    - Tick: 30528
+      Time: 108.27344200085878
+      EffectType: 3
+      TickDuration: 192
+      TimeDuration: 0.6521739130434838
+    - Tick: 35328
+      Time: 119.1747070236312
+      EffectType: 1
+      TickDuration: 192
+      TimeDuration: 0.288461538461533
+    - Tick: 112128
+      Time: 239.8894436139031
+      EffectType: 1
+      TickDuration: 192
+      TimeDuration: 0.3076923076923208
+    Lights:
+    - Tick: 0
+      Time: 0
+      Index: 0
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 564
+      Time: 1.7803030303030303
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 576
+      Time: 1.8181818181818183
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.34090909090909083
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 852
+      Time: 2.7982954545454546
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 864
+      Time: 2.840909090909091
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.34090909090909083
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 1140
+      Time: 3.821022727272727
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 1152
+      Time: 3.8636363636363638
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.3409090909090913
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 1428
+      Time: 4.84375
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 1440
+      Time: 4.886363636363637
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.34090909090908994
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 1716
+      Time: 5.8664772727272725
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 1728
+      Time: 5.909090909090909
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.34090909090909083
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 2004
+      Time: 6.889204545454545
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 2016
+      Time: 6.931818181818182
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.34090909090909083
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 2292
+      Time: 7.9119318181818175
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 2304
+      Time: 7.954545454545454
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.35714285714285676
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 2304
+      Time: 7.954545454545454
+      Index: 1
+      AltLightTick: 96
+      AltLightTime: 0.35714285714285676
+      Type: 0
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 2580
+      Time: 8.981331168831169
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 2592
+      Time: 9.025974025974026
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.3571428571428559
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 2868
+      Time: 10.05275974025974
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 2880
+      Time: 10.097402597402597
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.3333333333333339
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 3156
+      Time: 11.055735930735931
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 3168
+      Time: 11.097402597402597
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.3333333333333339
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 3432
+      Time: 12.014069264069263
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 3444
+      Time: 12.055735930735931
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.34689922480620083
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 3732
+      Time: 13.100309574146783
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 3744
+      Time: 13.143914225309574
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.3488372093023262
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 4020
+      Time: 14.14682120205376
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 4032
+      Time: 14.190425853216551
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.3448275862068968
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 4308
+      Time: 15.181805163561378
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 4320
+      Time: 15.224908611837241
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.344827586206895
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 4596
+      Time: 16.21628792218207
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 4608
+      Time: 16.25939137045793
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.3448275862068968
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 4884
+      Time: 17.25077068080276
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 4896
+      Time: 17.29387412907862
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.3448275862068968
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 5172
+      Time: 18.28525343942345
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 5184
+      Time: 18.32835688769931
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.3448275862068968
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 5460
+      Time: 19.319736198044136
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 5472
+      Time: 19.362839646319998
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.3448275862068968
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 5748
+      Time: 20.354218956664827
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 5760
+      Time: 20.397322404940688
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.3448275862068968
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 6036
+      Time: 21.388701715285517
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 6048
+      Time: 21.43180516356138
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.3448275862068968
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 6324
+      Time: 22.423184473906208
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 6336
+      Time: 22.46628792218207
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.3488372093023244
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 6612
+      Time: 23.469194898926254
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 6624
+      Time: 23.512799550089046
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.3488372093023244
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 6900
+      Time: 24.51570652683323
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 6912
+      Time: 24.559311177996022
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.3448275862068968
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 7188
+      Time: 25.55069048834085
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 7200
+      Time: 25.593793936616713
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.3448275862068968
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 7476
+      Time: 26.58517324696154
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 7488
+      Time: 26.628276695237403
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.3448275862068968
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 7764
+      Time: 27.61965600558223
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 7776
+      Time: 27.662759453858094
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.34482758620689324
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 8052
+      Time: 28.65413876420292
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 8064
+      Time: 28.69724221247878
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.3448275862068968
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 8340
+      Time: 29.68862152282361
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 8352
+      Time: 29.73172497109947
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.3448275862068968
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 8628
+      Time: 30.7231042814443
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 8640
+      Time: 30.76620772972016
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.3448275862068968
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 8916
+      Time: 31.75758704006499
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 8928
+      Time: 31.80069048834085
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.34482758620689324
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 9204
+      Time: 32.79206979868568
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 9216
+      Time: 32.83517324696154
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.3448275862068968
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 9492
+      Time: 33.82655255730637
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 9504
+      Time: 33.86965600558223
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.3448275862068968
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 9780
+      Time: 34.861035315927055
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 9792
+      Time: 34.90413876420292
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.3448275862068968
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 10068
+      Time: 35.895518074547745
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 10080
+      Time: 35.93862152282361
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.3448275862068968
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 10356
+      Time: 36.930000833168435
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 10368
+      Time: 36.9731042814443
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.3448275862068968
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 10644
+      Time: 37.964483591789126
+      Index: 2
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 10656
+      Time: 38.00758704006499
+      Index: 3
+      AltLightTick: 96
+      AltLightTime: 0.3448275862068968
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 10944
+      Time: 39.04206979868568
+      Index: 4
+      AltLightTick: 48
+      AltLightTime: 0.17241379310344485
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 11040
+      Time: 39.38689738489258
+      Index: 4
+      AltLightTick: 48
+      AltLightTime: 0.17241379310344485
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 11232
+      Time: 40.07655255730637
+      Index: 4
+      AltLightTick: 48
+      AltLightTime: 0.17241379310344485
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 11328
+      Time: 40.42138014351326
+      Index: 4
+      AltLightTick: 48
+      AltLightTime: 0.17241379310345195
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 11424
+      Time: 40.766207729720165
+      Index: 4
+      AltLightTick: 48
+      AltLightTime: 0.17241379310344485
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 11514
+      Time: 41.089483591789126
+      Index: 5
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 11514
+      Time: 41.089483591789126
+      Index: 7
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 11520
+      Time: 41.111035315927055
+      Index: 0
+      AltLightTick: 384
+      AltLightTime: 1.3793103448275872
+      Type: 1
+      TimeType: 1
+      ShouldLerp: 1
+    - Tick: 11802
+      Time: 42.123966350409816
+      Index: 5
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 11802
+      Time: 42.123966350409816
+      Index: 7
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 11808
+      Time: 42.14551807454775
+      Index: 0
+      AltLightTick: 384
+      AltLightTime: 1.3715614103060787
+      Type: 1
+      TimeType: 1
+      ShouldLerp: 1
+    - Tick: 12090
+      Time: 43.15844910903051
+      Index: 5
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 12090
+      Time: 43.15844910903051
+      Index: 7
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 12096
+      Time: 43.180000833168435
+      Index: 0
+      AltLightTick: 192
+      AltLightTime: 0.6741573033707837
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 12186
+      Time: 43.496012069123495
+      Index: 5
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 12186
+      Time: 43.496012069123495
+      Index: 7
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 12192
+      Time: 43.51707948485383
+      Index: 0
+      AltLightTick: 192
+      AltLightTime: 0.6741573033707837
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 12282
+      Time: 43.83309072080888
+      Index: 5
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 12282
+      Time: 43.83309072080888
+      Index: 7
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 12288
+      Time: 43.85415813653922
+      Index: 0
+      AltLightTick: 192
+      AltLightTime: 0.6741573033707908
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 12378
+      Time: 44.17016937249428
+      Index: 5
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 12378
+      Time: 44.17016937249428
+      Index: 7
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 12384
+      Time: 44.191236788224614
+      Index: 0
+      AltLightTick: 384
+      AltLightTime: 1.3521450459652726
+      Type: 1
+      TimeType: 1
+      ShouldLerp: 1
+    - Tick: 12570
+      Time: 44.84432667586506
+      Index: 5
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 12570
+      Time: 44.84432667586506
+      Index: 7
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 12576
+      Time: 44.8653940915954
+      Index: 0
+      AltLightTick: 192
+      AltLightTime: 0.6779877425944889
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 12666
+      Time: 45.18140532755046
+      Index: 5
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 12666
+      Time: 45.18140532755046
+      Index: 7
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 12672
+      Time: 45.202472743280794
+      Index: 0
+      AltLightTick: 384
+      AltLightTime: 1.3636363636363669
+      Type: 1
+      TimeType: 1
+      ShouldLerp: 1
+    - Tick: 12954
+      Time: 46.20389319782625
+      Index: 5
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 12954
+      Time: 46.20389319782625
+      Index: 7
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 12960
+      Time: 46.22520001600807
+      Index: 0
+      AltLightTick: 384
+      AltLightTime: 1.356060606060609
+      Type: 1
+      TimeType: 1
+      ShouldLerp: 1
+    - Tick: 13242
+      Time: 47.22662047055352
+      Index: 5
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 13242
+      Time: 47.22662047055352
+      Index: 7
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 13248
+      Time: 47.24792728873534
+      Index: 0
+      AltLightTick: 384
+      AltLightTime: 1.3333333333333357
+      Type: 1
+      TimeType: 1
+      ShouldLerp: 1
+    - Tick: 13530
+      Time: 48.227093955402005
+      Index: 5
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 13530
+      Time: 48.227093955402005
+      Index: 7
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 13536
+      Time: 48.24792728873534
+      Index: 0
+      AltLightTick: 384
+      AltLightTime: 1.3409090909090935
+      Type: 1
+      TimeType: 1
+      ShouldLerp: 1
+    - Tick: 13818
+      Time: 49.227093955402005
+      Index: 5
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 13818
+      Time: 49.227093955402005
+      Index: 7
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 13824
+      Time: 49.24792728873534
+      Index: 0
+      AltLightTick: 384
+      AltLightTime: 1.3636363636363669
+      Type: 1
+      TimeType: 1
+      ShouldLerp: 1
+    - Tick: 14106
+      Time: 50.249347743280794
+      Index: 5
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 14106
+      Time: 50.249347743280794
+      Index: 7
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 14112
+      Time: 50.270654561462614
+      Index: 0
+      AltLightTick: 384
+      AltLightTime: 1.3636363636363598
+      Type: 1
+      TimeType: 1
+      ShouldLerp: 1
+    - Tick: 14394
+      Time: 51.27207501600807
+      Index: 5
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 14394
+      Time: 51.27207501600807
+      Index: 7
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 14400
+      Time: 51.29338183418989
+      Index: 0
+      AltLightTick: 384
+      AltLightTime: 1.3636363636363598
+      Type: 1
+      TimeType: 1
+      ShouldLerp: 1
+    - Tick: 14682
+      Time: 52.29480228873534
+      Index: 5
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 14682
+      Time: 52.29480228873534
+      Index: 7
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 14688
+      Time: 52.31610910691716
+      Index: 0
+      AltLightTick: 192
+      AltLightTime: 0.6818181818181799
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 14778
+      Time: 52.635711379644434
+      Index: 5
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 14778
+      Time: 52.635711379644434
+      Index: 7
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 14784
+      Time: 52.65701819782625
+      Index: 0
+      AltLightTick: 192
+      AltLightTime: 0.681818181818187
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 14874
+      Time: 52.97662047055352
+      Index: 5
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 14874
+      Time: 52.97662047055352
+      Index: 7
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 14880
+      Time: 52.99792728873534
+      Index: 0
+      AltLightTick: 192
+      AltLightTime: 0.6779877425944889
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 14970
+      Time: 53.317529561462614
+      Index: 5
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 14970
+      Time: 53.317529561462614
+      Index: 7
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 14976
+      Time: 53.338836379644434
+      Index: 0
+      AltLightTick: 384
+      AltLightTime: 1.3483146067415746
+      Type: 1
+      TimeType: 1
+      ShouldLerp: 1
+    - Tick: 15258
+      Time: 54.32900491897028
+      Index: 5
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 15258
+      Time: 54.32900491897028
+      Index: 7
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 15264
+      Time: 54.35007233470061
+      Index: 0
+      AltLightTick: 384
+      AltLightTime: 1.3483146067415746
+      Type: 1
+      TimeType: 1
+      ShouldLerp: 1
+    - Tick: 15546
+      Time: 55.340240874026456
+      Index: 5
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 15546
+      Time: 55.340240874026456
+      Index: 7
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 15552
+      Time: 55.36130828975679
+      Index: 0
+      AltLightTick: 384
+      AltLightTime: 1.3483146067415746
+      Type: 1
+      TimeType: 1
+      ShouldLerp: 1
+    - Tick: 15552
+      Time: 55.36130828975679
+      Index: 4
+      AltLightTick: 192
+      AltLightTime: 0.6741573033707908
+      Type: 2
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 15648
+      Time: 55.69838694144219
+      Index: 4
+      AltLightTick: 192
+      AltLightTime: 0.6741573033707837
+      Type: 2
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 15834
+      Time: 56.351476829082635
+      Index: 5
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 15834
+      Time: 56.351476829082635
+      Index: 7
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 15840
+      Time: 56.37254424481297
+      Index: 0
+      AltLightTick: 384
+      AltLightTime: 1.3521450459652726
+      Type: 1
+      TimeType: 1
+      ShouldLerp: 1
+    - Tick: 15840
+      Time: 56.37254424481297
+      Index: 4
+      AltLightTick: 192
+      AltLightTime: 0.6741573033707908
+      Type: 2
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 15936
+      Time: 56.70962289649837
+      Index: 4
+      AltLightTick: 192
+      AltLightTime: 0.6741573033707837
+      Type: 2
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 16032
+      Time: 57.04670154818376
+      Index: 4
+      AltLightTick: 192
+      AltLightTime: 0.6779877425944818
+      Type: 2
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 16122
+      Time: 57.362712784138814
+      Index: 5
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 16122
+      Time: 57.362712784138814
+      Index: 7
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 16128
+      Time: 57.38378019986915
+      Index: 0
+      AltLightTick: 384
+      AltLightTime: 1.3636363636363669
+      Type: 1
+      TimeType: 1
+      ShouldLerp: 1
+    - Tick: 16698
+      Time: 59.40792792714188
+      Index: 6
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 16704
+      Time: 59.4292347453237
+      Index: 5
+      AltLightTick: 192
+      AltLightTime: 0.6818181818181799
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 16704
+      Time: 59.4292347453237
+      Index: 7
+      AltLightTick: 192
+      AltLightTime: 0.6818181818181799
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 17178
+      Time: 61.11247338168733
+      Index: 6
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 17184
+      Time: 61.13378019986915
+      Index: 7
+      AltLightTick: 192
+      AltLightTime: 0.6779877425944889
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 17184
+      Time: 61.13378019986915
+      Index: 5
+      AltLightTick: 96
+      AltLightTime: 0.3409090909090935
+      Type: 1
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 17274
+      Time: 61.453382472596424
+      Index: 6
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 17280
+      Time: 61.474689290778244
+      Index: 5
+      AltLightTick: 192
+      AltLightTime: 0.6741573033707837
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 17280
+      Time: 61.474689290778244
+      Index: 7
+      AltLightTick: 192
+      AltLightTime: 0.6741573033707837
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 17856
+      Time: 63.4971612008906
+      Index: 4
+      AltLightTick: 96
+      AltLightTime: 0.3409090909090935
+      Type: 2
+      TimeType: 3
+      ShouldLerp: 0
+    - Tick: 17856
+      Time: 63.4971612008906
+      Index: 1
+      AltLightTick: 96
+      AltLightTime: 0.3409090909090935
+      Type: 0
+      TimeType: 3
+      ShouldLerp: 1
+    - Tick: 22464
+      Time: 79.7411795415048
+      Index: 4
+      AltLightTick: 48
+      AltLightTime: 0.17441860465116577
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 22560
+      Time: 80.09001675080714
+      Index: 4
+      AltLightTick: 48
+      AltLightTime: 0.17441860465115155
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 22752
+      Time: 80.78769116941179
+      Index: 4
+      AltLightTick: 48
+      AltLightTime: 0.17441860465116577
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 22848
+      Time: 81.1365283787141
+      Index: 4
+      AltLightTick: 48
+      AltLightTime: 0.17441860465116577
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 22944
+      Time: 81.48536558801644
+      Index: 4
+      AltLightTick: 48
+      AltLightTime: 0.17441860465116577
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 23040
+      Time: 81.83420279731877
+      Index: 8
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 23040
+      Time: 81.83420279731877
+      Index: 9
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 26784
+      Time: 95.03493331852987
+      Index: 1
+      AltLightTick: 192
+      AltLightTime: 0.6741573033707908
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 26784
+      Time: 95.03493331852987
+      Index: 3
+      AltLightTick: 192
+      AltLightTime: 0.6741573033707908
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 27072
+      Time: 96.04616927358605
+      Index: 4
+      AltLightTick: 48
+      AltLightTime: 0.1666666666666714
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 27168
+      Time: 96.37950260691937
+      Index: 4
+      AltLightTick: 48
+      AltLightTime: 0.1666666666666714
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 27360
+      Time: 97.04616927358605
+      Index: 4
+      AltLightTick: 48
+      AltLightTime: 0.1666666666666714
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 27456
+      Time: 97.37950260691937
+      Index: 4
+      AltLightTick: 48
+      AltLightTime: 0.1666666666666714
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 27552
+      Time: 97.71283594025272
+      Index: 4
+      AltLightTick: 48
+      AltLightTime: 0.1666666666666572
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 27648
+      Time: 98.04616927358605
+      Index: 8
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 27648
+      Time: 98.04616927358605
+      Index: 9
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 30528
+      Time: 108.27344200085878
+      Index: 1
+      AltLightTick: 384
+      AltLightTime: 1.3191699604743121
+      Type: 0
+      TimeType: 1
+      ShouldLerp: 1
+    - Tick: 30528
+      Time: 108.27344200085878
+      Index: 3
+      AltLightTick: 384
+      AltLightTime: 1.3191699604743121
+      Type: 0
+      TimeType: 1
+      ShouldLerp: 1
+    - Tick: 31104
+      Time: 110.27443014315126
+      Index: 10
+      AltLightTick: 768
+      AltLightTime: 2.712121212121218
+      Type: 0
+      TimeType: 0
+      ShouldLerp: 1
+    - Tick: 31680
+      Time: 112.31988468860581
+      Index: 11
+      AltLightTick: 384
+      AltLightTime: 1.3333333333333286
+      Type: 0
+      TimeType: 1
+      ShouldLerp: 1
+    - Tick: 32256
+      Time: 114.31988468860581
+      Index: 15
+      AltLightTick: 192
+      AltLightTime: 0.3045685279187751
+      Type: 2
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 32256
+      Time: 114.31988468860581
+      Index: 0
+      AltLightTick: 192
+      AltLightTime: 0.3045685279187751
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 32448
+      Time: 114.62445321652459
+      Index: 15
+      AltLightTick: 192
+      AltLightTime: 0.3045685279187893
+      Type: 2
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 32640
+      Time: 114.92902174444338
+      Index: 15
+      AltLightTick: 192
+      AltLightTime: 0.3045685279187751
+      Type: 2
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 32832
+      Time: 115.23359027236215
+      Index: 15
+      AltLightTick: 192
+      AltLightTime: 0.3045685279187893
+      Type: 2
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 33024
+      Time: 115.53815880028094
+      Index: 15
+      AltLightTick: 192
+      AltLightTime: 0.3045685279187751
+      Type: 2
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 33216
+      Time: 115.84272732819971
+      Index: 15
+      AltLightTick: 192
+      AltLightTime: 0.3045685279187893
+      Type: 2
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 33408
+      Time: 116.1472958561185
+      Index: 15
+      AltLightTick: 96
+      AltLightTime: 0.15228426395938754
+      Type: 2
+      TimeType: 3
+      ShouldLerp: 0
+    - Tick: 33504
+      Time: 116.29958012007789
+      Index: 15
+      AltLightTick: 96
+      AltLightTime: 0.15228426395938754
+      Type: 2
+      TimeType: 3
+      ShouldLerp: 0
+    - Tick: 33600
+      Time: 116.45186438403728
+      Index: 15
+      AltLightTick: 96
+      AltLightTime: 0.15228426395940176
+      Type: 2
+      TimeType: 3
+      ShouldLerp: 0
+    - Tick: 33696
+      Time: 116.60414864799668
+      Index: 15
+      AltLightTick: 96
+      AltLightTime: 0.15228426395938754
+      Type: 2
+      TimeType: 3
+      ShouldLerp: 0
+    - Tick: 33792
+      Time: 116.75643291195607
+      Index: 15
+      AltLightTick: 192
+      AltLightTime: 0.3045685279187751
+      Type: 2
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 33984
+      Time: 117.06100143987484
+      Index: 15
+      AltLightTick: 192
+      AltLightTime: 0.3045685279187893
+      Type: 2
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 34176
+      Time: 117.36556996779363
+      Index: 15
+      AltLightTick: 192
+      AltLightTime: 0.3045685279187751
+      Type: 2
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 34368
+      Time: 117.67013849571241
+      Index: 13
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 35328
+      Time: 119.1747070236312
+      Index: 11
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 35334
+      Time: 119.18372144670812
+      Index: 16
+      AltLightTick: 384
+      AltLightTime: 0.5769230769230802
+      Type: 1
+      TimeType: 1
+      ShouldLerp: 1
+    - Tick: 35712
+      Time: 119.75163010055428
+      Index: 16
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 41472
+      Time: 128.79519031641001
+      Index: 0
+      AltLightTick: 192
+      AltLightTime: 0.31088082901553094
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 41664
+      Time: 129.10607114542555
+      Index: 17
+      AltLightTick: 192
+      AltLightTime: 0.31088082901555936
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 41856
+      Time: 129.4169519744411
+      Index: 17
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 47616
+      Time: 138.48314348160383
+      Index: 18
+      AltLightTick: 192
+      AltLightTime: 0.3045685279187751
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 47808
+      Time: 138.7877120095226
+      Index: 19
+      AltLightTick: 192
+      AltLightTime: 0.3045685279187751
+      Type: 2
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 48192
+      Time: 139.3968490653602
+      Index: 19
+      AltLightTick: 192
+      AltLightTime: 0.3045685279187751
+      Type: 2
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 48576
+      Time: 140.0122984222945
+      Index: 19
+      AltLightTick: 192
+      AltLightTime: 0.31088082901555936
+      Type: 2
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 48960
+      Time: 140.63406008032558
+      Index: 19
+      AltLightTick: 192
+      AltLightTime: 0.31088082901555936
+      Type: 2
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 49152
+      Time: 140.94494090934114
+      Index: 17
+      AltLightTick: 192
+      AltLightTime: 0.3061224489795791
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 49344
+      Time: 141.25106335832072
+      Index: 17
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 56256
+      Time: 152.15397967341417
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07614213197970798
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 56304
+      Time: 152.23012180539388
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07614213197967956
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 56352
+      Time: 152.30626393737356
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07614213197970798
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 56400
+      Time: 152.38240606935327
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07614213197967956
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 56448
+      Time: 152.45854820133295
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07614213197970798
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 56496
+      Time: 152.53469033331265
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07614213197967956
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 56544
+      Time: 152.61083246529233
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07614213197970798
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 56592
+      Time: 152.68697459727204
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07614213197970798
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 56640
+      Time: 152.76311672925175
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07614213197967956
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 56832
+      Time: 153.06768525717052
+      Index: 16
+      AltLightTick: 192
+      AltLightTime: 0.30150753768845107
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 57024
+      Time: 153.36919279485898
+      Index: 16
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 62592
+      Time: 162.10118565859383
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07462686567163246
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 62640
+      Time: 162.17581252426547
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07462686567163246
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 62688
+      Time: 162.2504393899371
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07462686567166088
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 62736
+      Time: 162.32506625560876
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07462686567163246
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 62784
+      Time: 162.3996931212804
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07462686567163246
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 62832
+      Time: 162.47431998695203
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07462686567166088
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 62880
+      Time: 162.5489468526237
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07462686567163246
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 62928
+      Time: 162.62357371829532
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07462686567163246
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 62976
+      Time: 162.69820058396695
+      Index: 16
+      AltLightTick: 192
+      AltLightTime: 0.3045685279187751
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 63168
+      Time: 163.00276911188573
+      Index: 16
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 69024
+      Time: 172.2212689542293
+      Index: 20
+      AltLightTick: 192
+      AltLightTime: 0.29781259237364566
+      Type: 2
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 70176
+      Time: 174.01003177284727
+      Index: 20
+      AltLightTick: 384
+      AltLightTime: 0.6153846153846132
+      Type: 2
+      TimeType: 1
+      ShouldLerp: 0
+    - Tick: 70656
+      Time: 174.77926254207804
+      Index: 20
+      AltLightTick: 192
+      AltLightTime: 0.30150753768845107
+      Type: 2
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 72192
+      Time: 177.19741390495304
+      Index: 21
+      AltLightTick: 192
+      AltLightTime: 0.30303030303031164
+      Type: 2
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 72384
+      Time: 177.50044420798335
+      Index: 17
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 78336
+      Time: 186.82895041980697
+      Index: 18
+      AltLightTick: 192
+      AltLightTime: 0.2985074626865867
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 78528
+      Time: 187.12745788249356
+      Index: 19
+      AltLightTick: 96
+      AltLightTime: 0.14925373134326492
+      Type: 2
+      TimeType: 3
+      ShouldLerp: 0
+    - Tick: 78576
+      Time: 187.2020847481652
+      Index: 19
+      AltLightTick: 96
+      AltLightTime: 0.14925373134329334
+      Type: 2
+      TimeType: 3
+      ShouldLerp: 0
+    - Tick: 78912
+      Time: 187.72447280786668
+      Index: 19
+      AltLightTick: 192
+      AltLightTime: 0.2985074626865867
+      Type: 2
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 79296
+      Time: 188.33225862106872
+      Index: 19
+      AltLightTick: 192
+      AltLightTime: 0.30927835051548414
+      Type: 2
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 79680
+      Time: 188.95081532209966
+      Index: 19
+      AltLightTick: 192
+      AltLightTime: 0.3092783505154557
+      Type: 2
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 79872
+      Time: 189.2600936726151
+      Index: 17
+      AltLightTick: 192
+      AltLightTime: 0.29850746268655826
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 80064
+      Time: 189.55860113530167
+      Index: 17
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 86976
+      Time: 200.39242027336454
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07537688442209856
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 87024
+      Time: 200.46779715778663
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07537688442212698
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 87072
+      Time: 200.54317404220876
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07537688442209856
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 87120
+      Time: 200.61855092663086
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07537688442212698
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 87168
+      Time: 200.693927811053
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07537688442209856
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 87216
+      Time: 200.76930469547509
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07537688442209856
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 87264
+      Time: 200.84468157989718
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07537688442212698
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 87312
+      Time: 200.9200584643193
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07537688442209856
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 87360
+      Time: 200.9954353487414
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07537688442212698
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 87552
+      Time: 201.29694288642986
+      Index: 16
+      AltLightTick: 192
+      AltLightTime: 0.30150753768845107
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 87744
+      Time: 201.5984504241183
+      Index: 16
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 93312
+      Time: 210.3533965206666
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07499999999998863
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 93360
+      Time: 210.42839652066658
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07499999999998863
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 93408
+      Time: 210.50339652066657
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07500000000001705
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 93456
+      Time: 210.5783965206666
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07499999999998863
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 93504
+      Time: 210.65339652066658
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07500000000001705
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 93552
+      Time: 210.7283965206666
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07499999999998863
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 93600
+      Time: 210.80339652066658
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07499999999998863
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 93648
+      Time: 210.87839652066657
+      Index: 19
+      AltLightTick: 48
+      AltLightTime: 0.07500000000001705
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 93696
+      Time: 210.9533965206666
+      Index: 16
+      AltLightTick: 192
+      AltLightTime: 0.29999999999998295
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 93888
+      Time: 211.25339652066657
+      Index: 16
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 99744
+      Time: 220.46662586513347
+      Index: 23
+      AltLightTick: 48
+      AltLightTime: 0.07462686567163246
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 99840
+      Time: 220.61587959647673
+      Index: 22
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 110592
+      Time: 237.47738331239555
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442209856
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 110640
+      Time: 237.55276019681764
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442212698
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 110688
+      Time: 237.62813708123977
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442209856
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 110736
+      Time: 237.70351396566187
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442212698
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 110784
+      Time: 237.778890850084
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442209856
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 110832
+      Time: 237.8542677345061
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442209856
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 110880
+      Time: 237.9296446189282
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442212698
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 110928
+      Time: 238.00502150335032
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442209856
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 110976
+      Time: 238.08039838777242
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442212698
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 111024
+      Time: 238.15577527219455
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442209856
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 111072
+      Time: 238.23115215661664
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442212698
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 111120
+      Time: 238.30652904103877
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442209856
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 111168
+      Time: 238.38190592546087
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442212698
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 111216
+      Time: 238.457282809883
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442209856
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 111264
+      Time: 238.5326596943051
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442209856
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 111312
+      Time: 238.6080365787272
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442212698
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 111360
+      Time: 238.68341346314932
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442209856
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 111408
+      Time: 238.75879034757142
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442212698
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 111456
+      Time: 238.83416723199355
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442209856
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 111504
+      Time: 238.90954411641565
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442209856
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 111552
+      Time: 238.98492100083774
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442212698
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 111600
+      Time: 239.06029788525987
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442209856
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 111648
+      Time: 239.13567476968197
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442212698
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 111696
+      Time: 239.2110516541041
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442209856
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 111744
+      Time: 239.2864285385262
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442212698
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 111792
+      Time: 239.36180542294832
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442209856
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 111840
+      Time: 239.43718230737042
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442209856
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 111888
+      Time: 239.51255919179252
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442212698
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 111936
+      Time: 239.58793607621465
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442209856
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 111984
+      Time: 239.66331296063674
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442212698
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 112032
+      Time: 239.73868984505887
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442209856
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 112080
+      Time: 239.81406672948097
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07537688442212698
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 112128
+      Time: 239.8894436139031
+      Index: 11
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 112134
+      Time: 239.89905899851848
+      Index: 16
+      AltLightTick: 384
+      AltLightTime: 0.6153846153846132
+      Type: 1
+      TimeType: 1
+      ShouldLerp: 1
+    - Tick: 112512
+      Time: 240.5048282292877
+      Index: 16
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 121344
+      Time: 254.25225170218025
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.08333333333334281
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 121408
+      Time: 254.36336281329136
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.08333333333334281
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 121472
+      Time: 254.47447392440247
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.08333333333331439
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 121536
+      Time: 254.5855850355136
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.08333333333331439
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 121600
+      Time: 254.6966961466247
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.08333333333331439
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 121664
+      Time: 254.8078072577358
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.08333333333334281
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 121728
+      Time: 254.9189183688469
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.08333333333334281
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 121792
+      Time: 255.03002947995802
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.08333333333334281
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 121856
+      Time: 255.14114059106913
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.08333333333334281
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 121920
+      Time: 255.25225170218025
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.08333333333334281
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 121984
+      Time: 255.36336281329136
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.08333333333334281
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 122048
+      Time: 255.47447392440247
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.08333333333331439
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 122112
+      Time: 255.5855850355136
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07462686567163246
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 122176
+      Time: 255.68508752307577
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07462686567166088
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 122240
+      Time: 255.78459001063797
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07462686567163246
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 122304
+      Time: 255.88409249820015
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07462686567166088
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 122368
+      Time: 255.98359498576235
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07462686567163246
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 122432
+      Time: 256.08309747332453
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07462686567163246
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 122496
+      Time: 256.1825999608867
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07462686567163246
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 122560
+      Time: 256.28210244844894
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07462686567163246
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 122624
+      Time: 256.3816049360111
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07462686567163246
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 122688
+      Time: 256.4811074235733
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07462686567163246
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 122752
+      Time: 256.58060991113547
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07462686567163246
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 122816
+      Time: 256.68011239869764
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.0746268656716893
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 122880
+      Time: 256.7796148862599
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07462686567163246
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 122944
+      Time: 256.87911737382206
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07462686567163246
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 123008
+      Time: 256.97861986138423
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07462686567163246
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 123072
+      Time: 257.0781223489464
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07462686567163246
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 123136
+      Time: 257.1776248365086
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.0746268656716893
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 123200
+      Time: 257.2771273240708
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07462686567163246
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 123264
+      Time: 257.376629811633
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07462686567163246
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 123328
+      Time: 257.47613229919517
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07462686567163246
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 123392
+      Time: 257.57563478675735
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.0746268656716893
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 123456
+      Time: 257.6751372743196
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07462686567163246
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 123520
+      Time: 257.77463976188176
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07462686567163246
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 123584
+      Time: 257.87414224944393
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07462686567163246
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 123648
+      Time: 257.9736447370061
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07978723404255561
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 123776
+      Time: 258.18641069445295
+      Index: 24
+      AltLightTick: 48
+      AltLightTime: 0.07978723404255561
+      Type: 2
+      TimeType: 4
+      ShouldLerp: 0
+    - Tick: 124416
+      Time: 259.25024048168694
+      Index: 0
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 125952
+      Time: 261.59170389632106
+      Index: 26
+      AltLightTick: 384
+      AltLightTime: 0.6030150753769021
+      Type: 0
+      TimeType: 1
+      ShouldLerp: 1
+    - Tick: 125952
+      Time: 261.59170389632106
+      Index: 5
+      AltLightTick: 384
+      AltLightTime: 0.6030150753769021
+      Type: 0
+      TimeType: 1
+      ShouldLerp: 1
+    - Tick: 126336
+      Time: 262.19471897169797
+      Index: 25
+      AltLightTick: 384
+      AltLightTime: 0.6030150753768453
+      Type: 0
+      TimeType: 1
+      ShouldLerp: 1
+    - Tick: 127488
+      Time: 264.041257363137
+      Index: 16
+      AltLightTick: 192
+      AltLightTime: 0.31088082901555936
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 127680
+      Time: 264.35213819215255
+      Index: 16
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 139776
+      Time: 283.8290523337406
+      Index: 29
+      AltLightTick: 192
+      AltLightTime: 0.3092783505154557
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 139776
+      Time: 283.8290523337406
+      Index: 30
+      AltLightTick: 192
+      AltLightTime: 0.3092783505154557
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 152064
+      Time: 303.6228667667303
+      Index: 28
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 1
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 152064
+      Time: 303.6228667667303
+      Index: 27
+      AltLightTick: 0
+      AltLightTime: 0
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 0
+    - Tick: 153024
+      Time: 305.1304044551725
+      Index: 0
+      AltLightTick: 192
+      AltLightTime: 0.30150753768845107
+      Type: 0
+      TimeType: 2
+      ShouldLerp: 1
+    - Tick: 153600
+      Time: 306.03492706823783
+      Index: 20
+      AltLightTick: 192
+      AltLightTime: 0.30150753768845107
+      Type: 2
+      TimeType: 2
+      ShouldLerp: 0
+  Lights:
+  - {fileID: 11400000, guid: a5384bd492722534783b80dcc924e67f, type: 2}
+  - {fileID: 11400000, guid: 70d3f5c0b6e9a9a4bb80c37a0a99f707, type: 2}
+  - {fileID: 11400000, guid: 218b677bf0a801443a6ca97eb1df59a0, type: 2}
+  - {fileID: 11400000, guid: d799e46ee5ed32941b11425396156713, type: 2}
+  - {fileID: 11400000, guid: 2ac058adb3feb4248bc9ebacfd5679b0, type: 2}
+  - {fileID: 11400000, guid: 740586b05bfaa8a49bd55ea9ed1d2f21, type: 2}
+  - {fileID: 11400000, guid: 4bc7a887b8f985d48ba8edebc3d6ca02, type: 2}
+  - {fileID: 11400000, guid: a9cca83a0b87a1e4ebb44360ebba51bf, type: 2}
+  - {fileID: 11400000, guid: 5aaa277836123374eb5685a4ac211e22, type: 2}
+  - {fileID: 11400000, guid: 49ca6ba795c00e8458e1c78c86387af3, type: 2}
+  - {fileID: 11400000, guid: e295ccc0463eafd43a9c605a08ac0149, type: 2}
+  - {fileID: 11400000, guid: 949e4075d2e7a064c810405db25a88d6, type: 2}
+  - {fileID: 11400000, guid: d4185bc90e501684e8bdfe79f1707d08, type: 2}
+  - {fileID: 11400000, guid: 081b0a067dbec0b4fbc3db46b193eb5c, type: 2}
+  - {fileID: 11400000, guid: 4221c63036be7564fbe948d87ad53fee, type: 2}
+  - {fileID: 11400000, guid: ba8a88d628a44604d9f19c83fb294688, type: 2}
+  - {fileID: 11400000, guid: 504137a5caf02834d95291d98f87fc98, type: 2}
+  - {fileID: 11400000, guid: 9de766eb80b4d3f44ae8f43821aeda50, type: 2}
+  - {fileID: 11400000, guid: c340233ef9faa1f4f9248beb75e5b809, type: 2}
+  - {fileID: 11400000, guid: ba65d2aae4b1c284aa085929ab57335f, type: 2}
+  - {fileID: 11400000, guid: ba30a1f3be4fd8a408dce7def05f2c21, type: 2}
+  - {fileID: 11400000, guid: a70a1b4a47e2d224c9adc7c54fd25b06, type: 2}
+  - {fileID: 11400000, guid: fe1f6eaea34983444bba94643c6128eb, type: 2}
+  - {fileID: 11400000, guid: 51e3dcdbd887ff24284b71d669765106, type: 2}
+  - {fileID: 11400000, guid: 3dcb72b1a10257d4fa70c62ad6af7aa4, type: 2}
+  - {fileID: 11400000, guid: 2d7608d948c76e94e8f77f3980721d67, type: 2}
+  - {fileID: 11400000, guid: 18004b9cdf299ce448b7683b4efb6061, type: 2}
+  - {fileID: 11400000, guid: 0666a3a7fa3756544bdad5ff182643c2, type: 2}
+  - {fileID: 11400000, guid: a048eedada71380479608d1ffcdea6c7, type: 2}
+  - {fileID: 11400000, guid: 3723608987b4273448c0f8e9fffcf24b, type: 2}
+  - {fileID: 11400000, guid: 885b23c6019322643a88f59896989f4d, type: 2}
   Customisation:
     OverrideLanes:
     - {fileID: 11400000, guid: e787e375c726e6f40944cfcdde6100ca, type: 2}

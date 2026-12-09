@@ -47,10 +47,10 @@ namespace RetroRecord.Engine.Player
 
                         break;
                     default:
-                        if (AssetDatabase.AssetPathExists("Assets/Models/Game/Strikeline/Strikeline 1.mat"))
+                        if (AssetDatabase.AssetPathExists("Assets/Models/Game/Strikeline/Strikeline.mat"))
                         {
                             PrimaryMaterial =
-                                (Material)AssetDatabase.LoadAssetAtPath("Assets/Models/Game/Strikeline/Strikeline 1.mat",
+                                (Material)AssetDatabase.LoadAssetAtPath("Assets/Models/Game/Strikeline/Strikeline.mat",
                                     typeof(Material));
                         }
                         
