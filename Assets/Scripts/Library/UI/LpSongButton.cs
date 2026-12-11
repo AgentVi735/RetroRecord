@@ -3,6 +3,7 @@ using RetroRecord.General.UI;
 using RetroRecord.SaveManagement;
 using TMPro;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
 namespace RetroRecord.Library.UI
@@ -79,6 +80,20 @@ namespace RetroRecord.Library.UI
                 m_uiLpManager.OnSelectSong(m_song);
             else
                 m_uiLpManager.OnSelectDifficulty(m_difficulty);
+        }
+        
+        public override void OnPointerEnter(PointerEventData eventData)
+        {
+            base.OnPointerEnter(eventData);
+            if (m_song == null) return;
+            m_uiLpManager.OnHoverSong(m_song.SongInfo);
+        }
+
+        public override void OnPointerExit(PointerEventData eventData)
+        {
+            base.OnPointerExit(eventData);
+            if (m_song == null) return;
+            m_uiLpManager.OnHoverStop(m_song.SongInfo.SongId);
         }
     }
 }

@@ -9,6 +9,9 @@ namespace RetroRecord.Library.UI
     {
         [SerializeField]
         private RecordStoreManager m_recordStoreManager;
+
+        [SerializeField]
+        private UISongInfo m_songInfo;
         
         [SerializeField]
         private LpSongButton m_buttonPrefab;
@@ -33,6 +36,8 @@ namespace RetroRecord.Library.UI
                 button.Setup(this);
                 m_songButtons[i] = button;
             }
+
+            gameObject.SetActive(false);
         }
 
         public bool SelectAlbum(Album album)
@@ -52,6 +57,8 @@ namespace RetroRecord.Library.UI
                 button.Load(album.Songs.Length <= m_songButtons.Length ? album.Songs[i] : null);
             }
 
+            m_songInfo.OnSelectAlbum(album);
+            
             gameObject.SetActive(true);
 
             return true;
@@ -59,6 +66,7 @@ namespace RetroRecord.Library.UI
         
         public void DeselectAlbum()
         {
+            m_songInfo.OnDeselectAlbum();
             gameObject.SetActive(false);
             foreach (LpSongButton button in m_songButtons)
                 button.Disable();
@@ -80,6 +88,16 @@ namespace RetroRecord.Library.UI
                 m_songButtons[i].Load(song.Charts[i].Difficulty);
         }
 
+        public void OnHoverSong(SongInfo songInfo)
+        {
+            StartCoroutine(m_songInfo.LoadSong(songInfo));
+        }
+
+        public void OnHoverStop(string songId)
+        {
+            StartCoroutine(m_songInfo.OnHoverStop(songId));
+        }
+        
         public void OnSelectDifficulty(Difficulty difficulty)
         {
             gameObject.SetActive(false);

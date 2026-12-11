@@ -22,6 +22,9 @@ namespace RetroRecord.Engine.Chart
         
         [SerializeField]
         public ushort Difficulty;
+
+        [SerializeField]
+        public bool IsExplicit;
         
         [SerializeField]
         public AudioClip Audio;
@@ -36,6 +39,7 @@ namespace RetroRecord.Engine.Chart
                 OverrideArtist = item.OverrideArtist,
                 Charter = item.Charter,
                 Difficulty = item.Difficulty,
+                IsExplicit = item.IsExplicit,
                 Audio = item.Audio
             };
             return newItem;

@@ -19,6 +19,7 @@ MonoBehaviour:
     OverrideArtist: 
     Charter: Vicky
     Difficulty: 4
+    IsExplicit: 1
     Audio: {fileID: 8300000, guid: d2d8eba50a44ee34b9e2f99eb4495c41, type: 3}
   BeatTrack:
     TempoChanges:
@@ -29441,6 +29442,7 @@ MonoBehaviour:
         OverrideArtist: 
         Charter: Vicky
         Difficulty: 0
+        IsExplicit: 0
         Audio: {fileID: 0}
     - Tick: 32256
       Time: 114.31988468860581
@@ -29451,6 +29453,7 @@ MonoBehaviour:
         OverrideArtist: 
         Charter: Vicky
         Difficulty: 0
+        IsExplicit: 0
         Audio: {fileID: 0}
     Effects:
     - Tick: 28224
