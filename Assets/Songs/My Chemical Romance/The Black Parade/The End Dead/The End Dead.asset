@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Engine.Chart.Song
   SongInfo:
     SongId: 'My Chemical Romance.The Black Parade.The End/Dead [WIP]'
-    SongName: 'The End/Dead [WIP]'
+    SongName: The End/Dead
     Album: {fileID: 11400000, guid: e110eca6adba62041b60772626db4c93, type: 2}
     OverrideArtist: 
     Charter: Vicky
