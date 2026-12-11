@@ -2338,7 +2338,6 @@ MonoBehaviour:
   m_objectToHide:
   - {fileID: 1822329740}
   - {fileID: 435039401}
-  - {fileID: 818824259}
   - {fileID: 1221569632}
   m_randomAlbums:
   - {fileID: 189842120}

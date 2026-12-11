@@ -1,4 +1,5 @@
-﻿using System.Linq;
+﻿using System;
+using System.Linq;
 using RetroRecord.Engine.Chart;
 using RetroRecord.Engine.Settings;
 using UnityEngine;
@@ -46,6 +47,7 @@ namespace RetroRecord.Library.UI
             {
                 foreach (LpSongButton button in m_songButtons)
                     button.Disable();
+                gameObject.SetActive(false);
                 return false;
             }
             
@@ -100,6 +102,7 @@ namespace RetroRecord.Library.UI
         
         public void OnSelectDifficulty(Difficulty difficulty)
         {
+            m_songInfo.OnDeselectAlbum();
             gameObject.SetActive(false);
             m_engineSettings.Difficulty = difficulty;
             m_recordStoreManager.OnSelectSong();
