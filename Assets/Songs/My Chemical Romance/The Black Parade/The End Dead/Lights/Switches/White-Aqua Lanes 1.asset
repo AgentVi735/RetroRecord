@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: White-Aqua Lanes 1
   m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Engine.Lights.LightColor
   <Colors>k__BackingField:
-  - {r: 0.81960785, g: 0.81960785, b: 0.81960785, a: 0.050980393}
+  - {r: 0.81960785, g: 0.81960785, b: 0.81960785, a: 0.6039216}
   - {r: 0.26962438, g: 0.6482441, b: 0.6886792, a: 0.14901961}
   <Type>k__BackingField: 1
   <Side>k__BackingField: 2

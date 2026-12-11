@@ -13,6 +13,9 @@ namespace RetroRecord.Library.UI
 
         [SerializeField]
         private UISongInfo m_songInfo;
+
+        [SerializeField]
+        private Transform m_buttonParent;
         
         [SerializeField]
         private LpSongButton m_buttonPrefab;
@@ -33,7 +36,7 @@ namespace RetroRecord.Library.UI
 
             for (int i = 0; i < m_songButtons.Length; i++)
             {
-                LpSongButton button = Instantiate(m_buttonPrefab, transform);
+                LpSongButton button = Instantiate(m_buttonPrefab, m_buttonParent);
                 button.Setup(this);
                 m_songButtons[i] = button;
             }
