@@ -17,6 +17,8 @@ namespace RetroRecord.Library.UI
         [SerializeField]
         private TMP_Text m_artistNameText;
 
+        private string m_artistName;
+
         [SerializeField]
         private TMP_Text m_albumNameText;
 
@@ -37,7 +39,8 @@ namespace RetroRecord.Library.UI
         public void OnSelectAlbum(Album album)
         {
             m_songNameText.text = "";
-            m_artistNameText.text = album.ArtistName;
+            m_artistName = album.ArtistName;
+            m_artistNameText.text = m_artistName;
             m_albumNameText.text = album.AlbumName;
             m_genreText.text = album.Genre;
             m_charterText.gameObject.SetActive(false);
@@ -57,6 +60,9 @@ namespace RetroRecord.Library.UI
             m_songNameText.text = info.SongName;
             m_charterText.text = $"Charted by: {info.Charter}";
             m_difficultyText.text = $"Difficulty: {info.Difficulty.ToString()}";
+
+            if (!string.IsNullOrEmpty(info.OverrideArtist))
+                m_artistNameText.text = info.OverrideArtist;
             
             m_songNameText.gameObject.SetActive(true);
             m_charterText.gameObject.SetActive(true);
@@ -81,6 +87,7 @@ namespace RetroRecord.Library.UI
             if (songId != m_songId) yield break;
             m_songId = "";
             m_songNameText.text = "";
+            m_artistNameText.text = m_artistName;
             m_charterText.gameObject.SetActive(false);
             m_difficultyText.gameObject.SetActive(false);
             m_ratingText.gameObject.SetActive(false);
