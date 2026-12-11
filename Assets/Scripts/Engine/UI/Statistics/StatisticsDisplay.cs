@@ -15,21 +15,16 @@ namespace RetroRecord.Engine.UI.Statistics
         private float m_fadeTime;
 
         [SerializeField]
-        private TMP_Text m_scoreText;
+        private StatisticsPanel m_statisticsPanel;
 
         [SerializeField]
-        private TMP_Text m_notesHitText;
-
-        [SerializeField]
-        private TMP_Text m_perfectNotesHitText;
-
-        [SerializeField]
-        private TMP_Text m_notesMissedText;
+        private SongPanel m_songPanel;
         
         public void Enable()
         {
             m_canvasGroup.alpha = 0;
-            LoadStatistics(StatisticsManager.Instance.Statistics);
+            m_statisticsPanel.LoadStatistics(StatisticsManager.Instance.Statistics);
+            m_songPanel.Load(EngineSettings.Song.SongInfo);
             gameObject.SetActive(true);
             StartCoroutine(LerpFadeCoroutine(true));
         }
@@ -50,30 +45,6 @@ namespace RetroRecord.Engine.UI.Statistics
             m_canvasGroup.alpha = endAlpha;
             if (!toggle) yield break;
             m_canvasGroup.interactable = true;
-        }
-
-        private void LoadStatistics(Engine.Statistics.Statistics statistics)
-        {
-            float hitPercentageFloat = (float)statistics.NotesHit / statistics.TotalNotes * 100;
-            float perfectPercentageFloat = (float)statistics.PerfectNotes / statistics.NotesHit * 100;
-            int hitPercentage = Mathf.FloorToInt(hitPercentageFloat);
-            statistics.PercentageNotesHit = (uint)hitPercentage;
-            int perfectPercentage = Mathf.FloorToInt(perfectPercentageFloat);
-            if (statistics.PerfectNotes == 0)
-                perfectPercentage = 0;
-            if (statistics.NotesHit == 0)
-                hitPercentage = 0;
-            double score = 0;
-            score += (statistics.NotesHit - statistics.PerfectNotes) * Engine.Statistics.Statistics.NOTE_HIT_SCORE_MULTIPLIER;
-            score += statistics.PerfectNotes * Engine.Statistics.Statistics.PERFECT_NOTE_HIT_SCORE_MULTIPLIER;
-            score += statistics.SustainLength * Engine.Statistics.Statistics.SUSTAIN_SCORE_MULTIPLIER;
-            statistics.Score = (uint)Mathf.FloorToInt((float)score);
-            m_scoreText.text = $"{statistics.Score}";
-            m_notesHitText.text = $"{statistics.NotesHit} / {statistics.TotalNotes} ({hitPercentage}%)";
-            m_perfectNotesHitText.text = $"{statistics.PerfectNotes} ({perfectPercentage}%)";
-            m_notesMissedText.text = $"{statistics.NotesMissed}";
-            statistics.Difficulty = EngineSettings.Difficulty;
-            StatisticsManager.Instance.OverrideStatistics(statistics);
         }
     }
 }

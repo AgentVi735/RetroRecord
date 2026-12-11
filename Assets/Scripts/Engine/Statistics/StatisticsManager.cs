@@ -7,6 +7,8 @@
         private Statistics m_statistics;
         public Statistics Statistics => m_statistics;
 
+        private uint m_currentCombo;
+        
         public StatisticsManager()
         {
             Instance = this;
@@ -28,6 +30,9 @@
             m_statistics.NotesHit++;
             if (isPerfect)
                 m_statistics.PerfectNotes++;
+            m_currentCombo++;
+            if (m_currentCombo > m_statistics.MaxCombo)
+                m_statistics.MaxCombo = m_currentCombo;
         }
 
         public void FinishSustain(ulong time)
@@ -38,6 +43,9 @@
         public void MissNote()
         {
             m_statistics.NotesMissed++;
+            if (m_currentCombo > m_statistics.MaxCombo)
+                m_statistics.MaxCombo = m_currentCombo;
+            m_currentCombo = 0;
         }
 
         public void OverrideStatistics(Statistics newStatistics) => m_statistics = newStatistics;

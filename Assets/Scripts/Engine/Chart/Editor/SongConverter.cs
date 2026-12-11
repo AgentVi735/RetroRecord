@@ -318,6 +318,8 @@ namespace RetroRecord.Engine.Chart.Editor
                 song.SongInfo.Difficulty = difficulty;
             if (string.IsNullOrEmpty(song.SongInfo.Charter))
                 song.SongInfo.Charter = rawSongInfo.charter;
+            if (string.IsNullOrEmpty(song.SongInfo.Genre))
+                song.SongInfo.Genre = rawSongInfo.genre;
             if (song.SongInfo.Audio == null)
             {
                 if (rawSongInfo.audioFileName != "")

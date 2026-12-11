@@ -24,6 +24,9 @@ namespace RetroRecord.Engine.Chart
         public ushort Difficulty;
 
         [SerializeField]
+        public string Genre;
+
+        [SerializeField]
         public bool IsExplicit;
         
         [SerializeField]
@@ -39,6 +42,7 @@ namespace RetroRecord.Engine.Chart
                 OverrideArtist = item.OverrideArtist,
                 Charter = item.Charter,
                 Difficulty = item.Difficulty,
+                Genre = item.Genre,
                 IsExplicit = item.IsExplicit,
                 Audio = item.Audio
             };

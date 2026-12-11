@@ -13,6 +13,7 @@
         public ulong SustainLength;
         public uint Score;
         public uint PercentageNotesHit;
+        public uint MaxCombo;
         public Difficulty Difficulty;
     }
 }
