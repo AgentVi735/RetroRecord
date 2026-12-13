@@ -11980,6 +11980,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: be1af53e218c4c1ab37ef488ec2e877f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Engine.UI.SongInfoDisplay
+  m_albumImage: {fileID: 399138766}
   m_songNameText: {fileID: 1399474237}
   m_artistNameText: {fileID: 2035277896}
   m_albumNameText: {fileID: 1793481073}

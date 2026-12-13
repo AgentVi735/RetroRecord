@@ -12,6 +12,9 @@ namespace RetroRecord.Engine.UI
     public class SongInfoDisplay : MonoBehaviour
     {
         [SerializeField]
+        private Image m_albumImage;
+        
+        [SerializeField]
         private TMP_Text m_songNameText;
 
         [SerializeField]
@@ -45,6 +48,7 @@ namespace RetroRecord.Engine.UI
             foreach (Behaviour component in m_displayComponents)
                 component.enabled = true;
             gameObject.SetActive(true);
+            m_albumImage.sprite = songInfo.Album.Cover;
             m_songNameText.text = songInfo.SongName;
             m_artistNameText.text = songInfo.Album.ArtistName;
             m_albumNameText.text = songInfo.Album.AlbumName;
