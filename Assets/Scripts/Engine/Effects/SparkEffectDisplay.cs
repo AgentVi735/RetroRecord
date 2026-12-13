@@ -36,7 +36,7 @@ namespace RetroRecord.Engine.Effects
         private void StopSparks()
         {
             foreach (var manager in m_sparkManagers)
-                manager.ForceStopParticle();
+                manager.StopParticle();
         }
     }
 }

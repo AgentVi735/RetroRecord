@@ -88,7 +88,7 @@ namespace RetroRecord.Engine.Player
 
         public void ReleaseSustain()
         {
-            m_hitParticleManager.ForceStopParticle();
+            m_hitParticleManager.StopParticle();
         }
     }
 }

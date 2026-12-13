@@ -26,16 +26,8 @@ namespace Engine.Player.Renderer
             ChangeColor(newGradient);
             PlayParticle(shouldLoop);
         }
-
-        // public void StopParticle()
-        // {
-        //     ParticleSystem.MainModule main = m_particleSystem.main;
-        //     main.duration = m_particleSystem.time;
-        //     main.loop = false;
-        //     m_particleSystem.Stop();
-        // }
-
-        public void ForceStopParticle()
+        
+        public void StopParticle()
         {
             ParticleSystem.MainModule main = m_particleSystem.main;
             main.loop = false;
