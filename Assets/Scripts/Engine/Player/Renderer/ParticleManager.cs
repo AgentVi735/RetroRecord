@@ -13,21 +13,29 @@ namespace Engine.Player.Renderer
             main.startColor = newGradient;
         }
 
-        public void PlayParticle(bool isHolding = false)
+        public void PlayParticle(bool shouldLoop = false)
         {
             m_particleSystem.Stop();
             ParticleSystem.MainModule main = m_particleSystem.main;
-            main.loop = isHolding;
+            main.loop = shouldLoop;
             m_particleSystem.Play();
         }
         
-        public void PlayParticle(ParticleSystem.MinMaxGradient newGradient, bool isHolding = false)
+        public void PlayParticle(ParticleSystem.MinMaxGradient newGradient, bool shouldLoop = false)
         {
             ChangeColor(newGradient);
-            PlayParticle(isHolding);
+            PlayParticle(shouldLoop);
         }
 
-        public void StopParticle()
+        // public void StopParticle()
+        // {
+        //     ParticleSystem.MainModule main = m_particleSystem.main;
+        //     main.duration = m_particleSystem.time;
+        //     main.loop = false;
+        //     m_particleSystem.Stop();
+        // }
+
+        public void ForceStopParticle()
         {
             ParticleSystem.MainModule main = m_particleSystem.main;
             main.loop = false;
