@@ -54,7 +54,7 @@ namespace RetroRecord.Engine.Player
             HasFinished = false;
             m_engineManager.BassAudioPlayer.Load(EngineSettings.Song.SongInfo.Audio);
 
-            SongTime = m_engineManager.BassAudioPlayer.Length - 0.25f; // remove quarter of a second to account for BASS stopping the stream too early
+            SongTime = m_engineManager.BassAudioPlayer.Length - (EngineSettings.StartTime + EngineSettings.AudioOffset);
         }
 
         public void StartMusic()
