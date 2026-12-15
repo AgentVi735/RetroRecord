@@ -69,6 +69,7 @@ namespace RetroRecord.Library.UI.Settings
         public void SetMusicVolume(float value)
         {
             m_engineSettings.Volume = value;
+            RecordStoreManager.s_Instance.OnVolumeChange();
         }
 
         public void SetAudioDelay(string value)

@@ -5923,6 +5923,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: af59be81ccd148f0b81f34b0d4c10689, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Library.JukeboxPlayer
+  m_engineSettingsObj: {fileID: 11400000, guid: f500ad84e08d5ec4e8df06dd30d4a4ee, type: 2}
   m_albumLibrary: {fileID: 11400000, guid: de9be64837f063c4b9678e2adf020671, type: 2}
   m_audioSource: {fileID: 1490901593}
   m_fadeTime: 0.4

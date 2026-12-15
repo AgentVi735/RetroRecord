@@ -18,6 +18,8 @@ namespace RetroRecord.Library
 {
     public class RecordStoreManager : MonoBehaviour
     {
+        public static RecordStoreManager s_Instance;
+        
         [SerializeField]
         private AlbumLibrary m_albumLibrary;
         
@@ -62,6 +64,8 @@ namespace RetroRecord.Library
 
         private void Awake()
         {
+            s_Instance = this;
+            
             SaveManager.TryLoadSaves();
             m_settingsMenuManager.Load();
             m_crateManager.Load();
@@ -257,6 +261,11 @@ namespace RetroRecord.Library
 #else
         Application.Quit();
 #endif
+        }
+
+        public void OnVolumeChange()
+        {
+            m_jukeboxPlayer.UpdateVolume();
         }
     }
 }

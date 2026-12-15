@@ -33,7 +33,12 @@ namespace RetroRecord.Engine.Player
             m_groupIdx = currentIdx;
             NextGroup = m_groups[m_groupIdx];
             if (m_groups.Length > 1)
-                NextGroup2 = m_groupIdx < m_groups.Length ? m_groups[m_groupIdx + 1] : null;
+            {
+                if (m_groupIdx + 1 < m_groups.Length)
+                    NextGroup2 = m_groupIdx < m_groups.Length ? m_groups[m_groupIdx + 1] : null;
+                else
+                    NextGroup2 = null;
+            }
             m_actionCallbacks = new Action<InputAction.CallbackContext>[m_inputSettings.LaneInputReferences.Length];
 
             for (int i = 0; i < m_inputSettings.LaneInputReferences.Length; i++)

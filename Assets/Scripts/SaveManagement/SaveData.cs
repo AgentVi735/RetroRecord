@@ -17,7 +17,7 @@ namespace RetroRecord.SaveManagement
         public class SaveSongData
         {
             public string SongId;
-            public SongScoreData[] Scores = new SongScoreData[3];
+            public SongScoreData[] Scores = { new(), new(), new() };
             public uint PlayCount;
             public uint FinishCount;
         }
@@ -45,10 +45,7 @@ namespace RetroRecord.SaveManagement
             int idx = (int)data.Difficulty;
             saveData.Scores[idx] = data;
 
-            if (m_scores.ContainsKey(songId))
-                m_scores[songId] = saveData;
-            else
-                m_scores.TryAdd(songId, saveData);
+            SetData(songId, saveData);
         }
         
         public uint GetScore(string songId, Difficulty difficulty)
@@ -76,9 +73,10 @@ namespace RetroRecord.SaveManagement
                 m_scores = new Dictionary<string, SaveSongData>();
                 return null;
             }
-            if (!m_scores.ContainsKey(songId)) return null;
+            if (!m_scores.ContainsKey(songId))
+                return SetData(songId);
             bool validValue = m_scores.TryGetValue(songId, out SaveSongData data);
-            return validValue ? data : null;
+            return validValue ? data : SetData(songId);
         }
 
         public void UpdateScoresArray()
@@ -114,10 +112,23 @@ namespace RetroRecord.SaveManagement
             if (didFinish)
                 saveData.FinishCount++;
 
+            SetData(songId, saveData);
+        }
+
+        private SaveSongData SetData(string songId, SaveSongData data = null)
+        {
+            data ??= new SaveSongData
+            {
+                SongId = songId,
+                Scores = new[] { new SongScoreData(), new SongScoreData(), new SongScoreData() }
+            };
+            
             if (m_scores.ContainsKey(songId))
-                m_scores[songId] = saveData;
+                m_scores[songId] = data;
             else
-                m_scores.TryAdd(songId, saveData);
+                m_scores.TryAdd(songId, data);
+
+            return data;
         }
     }
 }

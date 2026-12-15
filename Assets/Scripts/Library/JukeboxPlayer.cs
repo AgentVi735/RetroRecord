@@ -9,6 +9,9 @@ namespace RetroRecord.Library
     public class JukeboxPlayer : MonoBehaviour
     {
         [SerializeField]
+        private EngineSettingsObj m_engineSettingsObj;
+        
+        [SerializeField]
         private AlbumLibrary m_albumLibrary;
 
         [SerializeField]
@@ -33,7 +36,7 @@ namespace RetroRecord.Library
                 where song?.SongInfo.Audio != null
                 select song).ToArray();
 
-            m_volume = EngineSettings.Volume;
+            m_volume = m_engineSettingsObj.Volume;
             m_audioSource.volume = m_volume;
             
             ResetQueue();
@@ -92,6 +95,12 @@ namespace RetroRecord.Library
         {
             m_isPlaying = false;
             m_audioSource.Stop();
+        }
+
+        public void UpdateVolume()
+        {
+            m_volume = m_engineSettingsObj.Volume;
+            m_audioSource.volume = m_volume;
         }
 
         public void FadeVolume(bool shouldTurnOff)

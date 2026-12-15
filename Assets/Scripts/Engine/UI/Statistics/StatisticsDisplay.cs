@@ -1,4 +1,5 @@
 ﻿using System.Collections;
+using RetroRecord.Engine.Player;
 using RetroRecord.Engine.Settings;
 using RetroRecord.Engine.Statistics;
 using TMPro;
@@ -35,6 +36,7 @@ namespace RetroRecord.Engine.UI.Statistics
             float endAlpha = toggle ? 1 : 0;
 
             m_canvasGroup.interactable = false;
+            m_canvasGroup.blocksRaycasts = false;
 
             for (float i = 0; i < m_fadeTime; i += Time.unscaledDeltaTime)
             {
@@ -45,6 +47,12 @@ namespace RetroRecord.Engine.UI.Statistics
             m_canvasGroup.alpha = endAlpha;
             if (!toggle) yield break;
             m_canvasGroup.interactable = true;
+            m_canvasGroup.blocksRaycasts = true;
+        }
+
+        public void OnContinueButton()
+        {
+            EngineManager.s_Instance.OnExitStatistics();
         }
     }
 }

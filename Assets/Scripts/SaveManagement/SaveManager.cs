@@ -56,6 +56,9 @@ namespace RetroRecord.SaveManagement
                 CreateNewSaveData();
             }
             
+            if (SaveData == null)
+                CreateNewSaveData();
+            
             ValidateSaveVersion();
             
             SaveData.LoadScores();
@@ -141,6 +144,9 @@ namespace RetroRecord.SaveManagement
 
         private static void ValidateSaveVersion()
         {
+            if (string.IsNullOrEmpty(SaveData.Version))
+                SaveData.Version = Application.version;
+            
             if (SaveData is { Version: not null })
             {
                 bool couldParse = Version.TryParse(SaveData.Version, out Version version);
