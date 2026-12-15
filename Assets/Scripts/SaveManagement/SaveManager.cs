@@ -124,20 +124,19 @@ namespace RetroRecord.SaveManagement
 
         public static void SaveSong(string songId, Statistics statistics)
         {
-            uint prevScore = SaveData.GetScore(songId);
+            uint prevScore = SaveData.GetScore(songId, statistics.Difficulty);
 
             if (prevScore > statistics.Score)
                 return;
             
             SaveData.SongScoreData data = new()
             {
-                SongId = songId,
                 Score = statistics.Score,
                 PercentageNotesHit = (int)statistics.PercentageNotesHit,
                 Difficulty = statistics.Difficulty
             };
 
-            SaveData.SetScore(data);
+            SaveData.SetScore(data, songId);
         }
 
         private static void ValidateSaveVersion()
@@ -148,7 +147,7 @@ namespace RetroRecord.SaveManagement
 
                 if (couldParse)
                 {
-                    if (version < Version.Parse("0.1.4"))
+                    if (version < Version.Parse("0.2"))
                         SaveData.ResetAllSongScores();
                 }
             }

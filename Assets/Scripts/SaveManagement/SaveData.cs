@@ -9,14 +9,20 @@ namespace RetroRecord.SaveManagement
     {
         public string Version;
 
-        private Dictionary<string, SongScoreData> m_scores;
+        private Dictionary<string, SaveSongData> m_scores;
         
-        public SongScoreData[] Scores = Array.Empty<SongScoreData>();
+        public SaveSongData[] Scores = Array.Empty<SaveSongData>();
+
+        [Serializable]
+        public class SaveSongData
+        {
+            public string SongId;
+            public SongScoreData[] Scores = new SongScoreData[3];
+        }
         
         [Serializable]
         public class SongScoreData
         {
-            public string SongId;
             public int PercentageNotesHit;
             public uint Score;
             public Difficulty Difficulty;
@@ -24,46 +30,52 @@ namespace RetroRecord.SaveManagement
 
         public void LoadScores()
         {
-            m_scores = new Dictionary<string, SongScoreData>();
-            foreach (SongScoreData data in Scores)
+            m_scores = new Dictionary<string, SaveSongData>();
+            foreach (SaveSongData data in Scores)
                 m_scores.TryAdd(data.SongId, data);
         }
 
-        public void SetScore(SongScoreData data)
+        public void SetScore(SongScoreData data, string songId)
         {
-            if (m_scores.ContainsKey(data.SongId))
-                m_scores[data.SongId] = data;
+            SaveSongData saveData = GetSongData(songId) ?? new SaveSongData();
+            saveData.SongId = songId;
+
+            int idx = (int)data.Difficulty;
+            saveData.Scores[idx] = data;
+
+            if (m_scores.ContainsKey(songId))
+                m_scores[songId] = saveData;
             else
-                m_scores.TryAdd(data.SongId, data);
+                m_scores.TryAdd(songId, saveData);
         }
         
-        public uint GetScore(string songId)
+        public uint GetScore(string songId, Difficulty difficulty)
         {
             if (!m_scores.ContainsKey(songId)) return 0;
-            bool validValue = m_scores.TryGetValue(songId, out SongScoreData data);
+            bool validValue = m_scores.TryGetValue(songId, out SaveSongData data);
             if (validValue)
-                return data.Score;
+                return data.Scores[(int)difficulty].Score;
 
             return 0;
         }
         
-        public float GetHitPercentage(string songId)
+        public float GetHitPercentage(string songId, Difficulty difficulty)
         {
             if (!m_scores.ContainsKey(songId)) return 0;
-            bool validValue = m_scores.TryGetValue(songId, out SongScoreData data);
-            return validValue ? data.PercentageNotesHit : 0;
+            bool validValue = m_scores.TryGetValue(songId, out SaveSongData data);
+            return validValue ? data.Scores[(int)difficulty].PercentageNotesHit : 0;
         }
-        
-        public SongScoreData GetHighScoreData(string songId)
+
+        public SaveSongData GetSongData(string songId)
         {
             if (m_scores == null)
             {
                 Debug.LogWarning("Scores dictionary is null");
-                m_scores = new Dictionary<string, SongScoreData>();
+                m_scores = new Dictionary<string, SaveSongData>();
                 return null;
             }
             if (!m_scores.ContainsKey(songId)) return null;
-            bool validValue = m_scores.TryGetValue(songId, out SongScoreData data);
+            bool validValue = m_scores.TryGetValue(songId, out SaveSongData data);
             return validValue ? data : null;
         }
 
@@ -71,12 +83,12 @@ namespace RetroRecord.SaveManagement
         {
             if (m_scores == null || m_scores.Count == 0)
             {
-                Scores = Array.Empty<SongScoreData>();
+                Scores = Array.Empty<SaveSongData>();
                 return;
             }
-            Scores = new SongScoreData[m_scores.Count];
+            Scores = new SaveSongData[m_scores.Count];
             int idx = 0;
-            foreach (KeyValuePair<string, SongScoreData> valuePair in m_scores)
+            foreach (KeyValuePair<string, SaveSongData> valuePair in m_scores)
             {
                 Scores[idx] = valuePair.Value;
                 idx++;

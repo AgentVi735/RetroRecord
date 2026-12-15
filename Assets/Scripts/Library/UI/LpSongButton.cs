@@ -4,7 +4,6 @@ using RetroRecord.SaveManagement;
 using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
-using UnityEngine.UI;
 
 namespace RetroRecord.Library.UI
 {
@@ -40,13 +39,27 @@ namespace RetroRecord.Library.UI
                 interactable = true;
                 m_text.text = m_song.SongInfo.SongName;
                 m_text.color = m_textColors.Default;
-                SaveData.SongScoreData data = SaveManager.SaveData.GetHighScoreData(song.SongInfo.SongId);
-                if (data == null || data.Score == 0)
+                SaveData.SaveSongData songData = SaveManager.SaveData.GetSongData(song.SongInfo.SongId);
+                SaveData.SongScoreData scoreData = null;
+                if (songData != null)
+                {
+                    int highestIdx = -1;
+                    for (int i = 0; i < songData.Scores.Length; i++)
+                    {
+                        if (songData.Scores[i].Score != 0)
+                            highestIdx = i;
+                    }
+
+                    if (highestIdx != -1)
+                        scoreData = songData.Scores[highestIdx];
+                }
+                
+                if (scoreData == null || scoreData.Score == 0)
                     m_scoreText.gameObject.SetActive(false);
                 else
                 {
                     m_scoreText.gameObject.SetActive(true);
-                    m_scoreText.text = $"{data.Difficulty} - {data.PercentageNotesHit}% - {data.Score}";
+                    m_scoreText.text = $"{scoreData.Difficulty} - {scoreData.PercentageNotesHit}% - {scoreData.Score}";
                 }
             }
             else
@@ -72,7 +85,7 @@ namespace RetroRecord.Library.UI
             gameObject.SetActive(true);
         }
 
-        public void Load(Difficulty difficulty)
+        public void Load(Difficulty difficulty, string songId)
         {
             m_song = null;
             m_difficulty = difficulty;
@@ -81,7 +94,18 @@ namespace RetroRecord.Library.UI
             m_text.text = difficulty.ToString();
             m_text.color = m_textColors.Default;
             
-            m_scoreText.gameObject.SetActive(false);
+            SaveData.SaveSongData songData = SaveManager.SaveData.GetSongData(songId);
+            SaveData.SongScoreData scoreData = null;
+            if (songData?.Scores[(int)difficulty] != null)
+                scoreData = songData.Scores[(int)difficulty];
+
+            if (scoreData == null || scoreData.Score == 0)
+                m_scoreText.gameObject.SetActive(false);
+            else
+            {
+                m_scoreText.gameObject.SetActive(true);
+                m_scoreText.text = $"{scoreData.PercentageNotesHit}% - {scoreData.Score}";
+            }
 
             gameObject.SetActive(true);
         }
