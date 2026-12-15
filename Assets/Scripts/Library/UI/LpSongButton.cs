@@ -48,11 +48,22 @@ namespace RetroRecord.Library.UI
             else
             {
                 interactable = false;
+                m_scoreText.gameObject.SetActive(false);
                 m_text.text = "???";
             }
             
             gameObject.SetActive(true);
-            LayoutRebuilder.ForceRebuildLayoutImmediate(m_rectTransform);
+        }
+
+        public void Load(string song)
+        {
+            m_song = null;
+
+            interactable = false;
+            m_scoreText.gameObject.SetActive(false);
+            m_text.text = song;
+            
+            gameObject.SetActive(true);
         }
 
         public void Load(Difficulty difficulty)
@@ -66,7 +77,6 @@ namespace RetroRecord.Library.UI
             m_scoreText.gameObject.SetActive(false);
 
             gameObject.SetActive(true);
-            LayoutRebuilder.ForceRebuildLayoutImmediate(m_rectTransform);
         }
 
         public void Disable()

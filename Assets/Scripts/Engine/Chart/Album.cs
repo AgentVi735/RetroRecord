@@ -22,5 +22,8 @@ namespace RetroRecord.Engine.Chart
 
         [SerializeField]
         public Song[] Songs;
+
+        [SerializeField]
+        public string[] SongNames;
     }
 }

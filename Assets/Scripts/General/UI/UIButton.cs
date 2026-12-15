@@ -45,16 +45,20 @@ namespace RetroRecord.General.UI
 
         public override void OnPointerEnter(PointerEventData eventData)
         {
+            base.OnPointerEnter(eventData);
+            if (!CanPress())
+                return;
             if (m_shouldScale)
                 ChangeScale(true);
-            base.OnPointerEnter(eventData);
         }
 
         public override void OnPointerExit(PointerEventData eventData)
         {
+            base.OnPointerExit(eventData);
+            if (!CanPress())
+                return;
             if (m_shouldScale)
                 ChangeScale(false);
-            base.OnPointerExit(eventData);
         }
 
         public override void OnPointerClick(PointerEventData eventData)

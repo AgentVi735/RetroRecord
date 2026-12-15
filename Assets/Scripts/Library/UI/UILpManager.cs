@@ -1,8 +1,9 @@
-﻿using System;
+﻿using System.Collections;
 using System.Linq;
 using RetroRecord.Engine.Chart;
 using RetroRecord.Engine.Settings;
 using UnityEngine;
+using UnityEngine.UI;
 
 namespace RetroRecord.Library.UI
 {
@@ -14,6 +15,9 @@ namespace RetroRecord.Library.UI
         [SerializeField]
         private UISongInfo m_songInfo;
 
+        [SerializeField]
+        private RectTransform m_rect;
+        
         [SerializeField]
         private Transform m_buttonParent;
         
@@ -28,6 +32,11 @@ namespace RetroRecord.Library.UI
         public void Setup(AlbumLibrary library)
         {
             int highestSongCount = library.Albums.Select(album => album.Songs.Length).Prepend(0).Max();
+            
+            int highestSongNameCount = library.Albums.Select(album => album.SongNames.Length).Prepend(0).Max();
+
+            if (highestSongNameCount > highestSongCount)
+                highestSongCount = highestSongNameCount;
 
             if (highestSongCount < 3)
                 highestSongCount = 3;
@@ -46,7 +55,7 @@ namespace RetroRecord.Library.UI
 
         public bool SelectAlbum(Album album)
         {
-            if (album.Songs == null || album.Songs.Length == 0)
+            if (!IsValidAlbum(album))
             {
                 foreach (LpSongButton button in m_songButtons)
                     button.Disable();
@@ -56,17 +65,41 @@ namespace RetroRecord.Library.UI
             
             for (int i = 0; i < m_songButtons.Length; i++)
             {
-                if (album.Songs.Length <= i)
+                if (album.Songs.Length <= i && album.SongNames.Length <= i)
                     break;
                 LpSongButton button = m_songButtons[i];
-                button.Load(album.Songs.Length <= m_songButtons.Length ? album.Songs[i] : null);
+                if (album.Songs.Length > i)
+                {
+                    Song song = album.Songs[i];
+                    if (song != null)
+                    {
+                        button.Load(song);
+                        continue;
+                    }
+                }
+
+                if (album.SongNames.Length <= i) continue;
+                {
+                    string song = album.SongNames[i];
+                    if (song != null)
+                        button.Load(song);
+                }
             }
 
             m_songInfo.OnSelectAlbum(album);
             
             gameObject.SetActive(true);
 
+            StartCoroutine(UpdateLayout());
+
             return true;
+        }
+
+        private IEnumerator UpdateLayout()
+        {
+            yield return null;
+            
+            LayoutRebuilder.ForceRebuildLayoutImmediate(m_rect);
         }
         
         public void DeselectAlbum()
@@ -109,6 +142,12 @@ namespace RetroRecord.Library.UI
             gameObject.SetActive(false);
             m_engineSettings.Difficulty = difficulty;
             m_recordStoreManager.OnSelectSong();
+        }
+
+        private bool IsValidAlbum(Album album)
+        {
+            bool value = album.Songs is { Length: > 0 } || album.SongNames is { Length: > 0 };
+            return value;
         }
     }
 }
