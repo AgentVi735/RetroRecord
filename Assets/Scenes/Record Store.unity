@@ -2527,6 +2527,7 @@ MonoBehaviour:
   - {fileID: 853042316}
   - {fileID: 890204385}
   - {fileID: 197049698}
+  - {fileID: 2005650184}
 --- !u!4 &807205425
 Transform:
   m_ObjectHideFlags: 0
@@ -8471,6 +8472,17 @@ RectTransform:
 --- !u!114 &2003429118 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 3284790966839267574, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
+  m_PrefabInstance: {fileID: 413659942}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 319611eeaf77410dad3f50c350812857, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Library.Crates.AlbumObject
+--- !u!114 &2005650184 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 323617689420244785, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
   m_PrefabInstance: {fileID: 413659942}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
