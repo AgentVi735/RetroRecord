@@ -71,5 +71,33 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6fdfab50f7b715347b29c5eb5520e413, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6784926755290533706}
   m_SourcePrefab: {fileID: 100100000, guid: 6fdfab50f7b715347b29c5eb5520e413, type: 3}
+--- !u!1 &3449752421645901107 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 6fdfab50f7b715347b29c5eb5520e413, type: 3}
+  m_PrefabInstance: {fileID: 2530620969348915298}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &6784926755290533706
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3449752421645901107}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 319611eeaf77410dad3f50c350812857, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Library.Crates.AlbumObject
+  m_settings: {fileID: 11400000, guid: 9357df841e9fc7c4bb0c02c4df8396c2, type: 2}
+  m_meshRenderer: {fileID: 3809772592744692966}
+  m_materialIndexToReplace: 1
+--- !u!23 &3809772592744692966 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: -7511558181221131132, guid: 6fdfab50f7b715347b29c5eb5520e413, type: 3}
+  m_PrefabInstance: {fileID: 2530620969348915298}
+  m_PrefabAsset: {fileID: 0}

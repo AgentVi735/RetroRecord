@@ -135,6 +135,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d22570da47204e24a080114343d8dbdb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Library.UI.Settings.Controls.ControlField
+--- !u!114 &38699487 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2407975518863869087, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
+  m_PrefabInstance: {fileID: 413659942}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 319611eeaf77410dad3f50c350812857, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Library.Crates.AlbumObject
 --- !u!1 &61944252
 GameObject:
   m_ObjectHideFlags: 0
@@ -694,6 +705,17 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: -20, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &197049698 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4460135280215263350, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
+  m_PrefabInstance: {fileID: 413659942}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 319611eeaf77410dad3f50c350812857, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Library.Crates.AlbumObject
 --- !u!1 &202101111
 GameObject:
   m_ObjectHideFlags: 0
@@ -2500,6 +2522,11 @@ MonoBehaviour:
   - {fileID: 1258301530}
   - {fileID: 215746563}
   - {fileID: 1906943536}
+  - {fileID: 2003429118}
+  - {fileID: 38699487}
+  - {fileID: 853042316}
+  - {fileID: 890204385}
+  - {fileID: 197049698}
 --- !u!4 &807205425
 Transform:
   m_ObjectHideFlags: 0
@@ -2663,6 +2690,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9be0b9fac25e41eca708218283a323cc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Library.Crates.CrateController
+--- !u!114 &853042316 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 418623834261337510, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
+  m_PrefabInstance: {fileID: 413659942}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 319611eeaf77410dad3f50c350812857, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Library.Crates.AlbumObject
+--- !u!114 &890204385 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7014000164870797377, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
+  m_PrefabInstance: {fileID: 413659942}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 319611eeaf77410dad3f50c350812857, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Library.Crates.AlbumObject
 --- !u!1 &911099384
 GameObject:
   m_ObjectHideFlags: 0
@@ -8419,6 +8468,17 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &2003429118 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3284790966839267574, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
+  m_PrefabInstance: {fileID: 413659942}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 319611eeaf77410dad3f50c350812857, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Library.Crates.AlbumObject
 --- !u!1 &2089225202
 GameObject:
   m_ObjectHideFlags: 0
