@@ -18,6 +18,8 @@ namespace RetroRecord.SaveManagement
         {
             public string SongId;
             public SongScoreData[] Scores = new SongScoreData[3];
+            public uint PlayCount;
+            public uint FinishCount;
         }
         
         [Serializable]
@@ -101,6 +103,21 @@ namespace RetroRecord.SaveManagement
                 m_scores.Clear();
             
             UpdateScoresArray();
+        }
+
+        public void AddPlayCount(string songId, bool didFinish = true)
+        {
+            SaveSongData saveData = GetSongData(songId) ?? new SaveSongData();
+            saveData.SongId = songId;
+
+            saveData.PlayCount++;
+            if (didFinish)
+                saveData.FinishCount++;
+
+            if (m_scores.ContainsKey(songId))
+                m_scores[songId] = saveData;
+            else
+                m_scores.TryAdd(songId, saveData);
         }
     }
 }

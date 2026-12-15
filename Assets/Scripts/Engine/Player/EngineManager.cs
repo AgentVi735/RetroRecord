@@ -147,6 +147,7 @@ namespace RetroRecord.Engine.Player
 
         public void OnExitStatistics()
         {
+            SaveManager.SaveData.AddPlayCount(EngineSettings.Song.SongInfo.SongId, SongPlayer.HasFinished);
             m_recordStoreManager.OnEndSong();
         }
 
