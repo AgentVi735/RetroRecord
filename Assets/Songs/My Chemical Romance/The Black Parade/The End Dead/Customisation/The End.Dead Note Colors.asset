@@ -12,6 +12,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 219adf63987e429bb1a53a2780a0d2f7, type: 3}
   m_Name: The End.Dead Note Colors
   m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Engine.Chart.NoteColor
+  Notes:
+    MainColor: {r: 0.09019608, g: 0, b: 1, a: 1}
+    MainEmissionColor: {r: 0, g: 0.07116184, b: 16.650362, a: 1}
+    MissedColor: {r: 0.68235296, g: 0.69803923, b: 0.7490196, a: 1}
+    MissedEmissionColor: {r: 0.04313726, g: 0.04313726, b: 0.04705882, a: 1}
+  Sustains:
+    MainColor: {r: 0.09019608, g: 0, b: 1, a: 1}
+    MainEmissionColor: {r: 0, g: 0.07116184, b: 16.650362, a: 1}
+    MissedColor: {r: 0.68235296, g: 0.69803923, b: 0.7490196, a: 1}
+    MissedEmissionColor: {r: 0.04313726, g: 0.04313726, b: 0.04705882, a: 1}
   MainColor: {r: 0.09019608, g: 0, b: 1, a: 1}
   MainEmissionColor: {r: 0, g: 0.07116184, b: 16.650362, a: 1}
   MissedColor: {r: 0.682353, g: 0.6980392, b: 0.7490196, a: 1}

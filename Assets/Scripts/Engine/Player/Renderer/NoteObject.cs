@@ -47,8 +47,8 @@ namespace RetroRecord.Engine.Player.Renderer
             transform.position = pos;
             m_sustainEndTime = Note.Time + Note.TimeSustainLength;
             DespawnTime = m_sustainEndTime + EngineSettings.MinSecUntilNoteDespawn;
-            m_meshRenderer.material.color = m_colors.MainColor;
-            m_meshRenderer.material.SetColor(EmissionColor, m_colors.MainEmissionColor);
+            m_meshRenderer.material.color = m_colors.Notes.MainColor;
+            m_meshRenderer.material.SetColor(EmissionColor, m_colors.Notes.MainEmissionColor);
             transform.rotation = Quaternion.Euler(m_defaultRotation);
             m_meshRenderer.enabled = true;
             m_sustainTime = 0;
@@ -60,7 +60,8 @@ namespace RetroRecord.Engine.Player.Renderer
                 positions[0] = new Vector3(pos.x, pos.y, 0);
                 positions[1] = new Vector3(pos.x, sustainHeight, 0);
                 m_lineRenderer.SetPositions(positions);
-                m_lineRenderer.colorGradient = m_colors.LineGradient;
+                m_lineRenderer.material.color = m_colors.Sustains.MainColor;
+                m_lineRenderer.material.SetColor(EmissionColor, m_colors.Sustains.MainEmissionColor);
 
                 m_lineRenderer.enabled = true;
             }
@@ -133,10 +134,11 @@ namespace RetroRecord.Engine.Player.Renderer
             if (m_isHoldingSustain)
                 EngineManager.s_Instance.HighwayRenderer.OnReleaseSustain(Note.Lane);
             m_isHoldingSustain = false;
-            m_meshRenderer.material.color = m_colors.MissedColor;
-            m_meshRenderer.material.SetColor(EmissionColor, m_colors.MissedEmissionColor);
+            m_meshRenderer.material.color = m_colors.Notes.MissedColor;
+            m_meshRenderer.material.SetColor(EmissionColor, m_colors.Notes.MissedEmissionColor);
             m_meshRenderer.enabled = true;
-            m_lineRenderer.colorGradient = m_colors.MissedLineGradient;
+            m_lineRenderer.material.color = m_colors.Sustains.MissedColor;
+            m_lineRenderer.material.SetColor(EmissionColor, m_colors.Sustains.MissedEmissionColor);
         }
 
         private void OnDestroy()

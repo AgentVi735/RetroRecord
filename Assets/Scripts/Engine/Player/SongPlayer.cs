@@ -23,8 +23,6 @@ namespace RetroRecord.Engine.Player
         /// </summary>
         public static double ConvertedCurrentInputTime { get; private set; }
 
-        public double AudioOffset { get; private set; }
-
         public bool HasStarted { get; private set; }
         public bool HasFinished { get; private set; }
 
@@ -56,7 +54,7 @@ namespace RetroRecord.Engine.Player
             HasFinished = false;
             m_engineManager.BassAudioPlayer.Load(EngineSettings.Song.SongInfo.Audio);
 
-            SongTime = m_engineManager.BassAudioPlayer.Length;
+            SongTime = m_engineManager.BassAudioPlayer.Length - 0.25f; // remove quarter of a second to account for BASS stopping the stream too early
         }
 
         public void StartMusic()
@@ -65,7 +63,6 @@ namespace RetroRecord.Engine.Player
             m_engineManager.BassAudioPlayer.Play();
 
             InputTimeOffset = InputState.currentTime - EngineSettings.StartTime;
-            AudioOffset = EngineSettings.StartTime + EngineSettings.AudioOffset;
             UpdateTimes();
         }
 
@@ -78,7 +75,6 @@ namespace RetroRecord.Engine.Player
 
         public void UpdateOffsets()
         {
-            AudioOffset = EngineSettings.StartTime + EngineSettings.AudioOffset;
             UpdateTimes();
             InputTimeOffset = InputState.currentTime - CurrentAudioTime;
             UpdateTimes();

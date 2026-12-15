@@ -44,7 +44,8 @@ namespace RetroRecord.Library.UI.Settings
 
             m_isInitialized = true;
             m_musicSlider.value = m_engineSettings.Volume;
-            m_audioDelayField.text = m_engineSettings.AudioOffset.ToString(CultureInfo.InvariantCulture);
+            if (m_audioDelayField != null)
+                m_audioDelayField.text = m_engineSettings.AudioOffset.ToString(CultureInfo.InvariantCulture);
         }
         
         public void Load()
