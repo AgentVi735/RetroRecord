@@ -128,6 +128,8 @@ namespace RetroRecord.General.UI
                 StopCoroutine(m_scaleCoroutine);
             if (gameObject.activeInHierarchy)
                 m_scaleCoroutine = StartCoroutine(LerpScaleCoroutine(toggle));
+            else
+                m_rectTransform.localScale = toggle ? m_hoverScale : m_defaultScale;
         }
 
         private IEnumerator LerpScaleCoroutine(bool toggle)
