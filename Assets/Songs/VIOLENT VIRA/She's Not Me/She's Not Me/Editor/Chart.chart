@@ -1,0 +1,91 @@
+﻿[Song]
+{
+  Name = "She's Not Me"
+  Artist = "VIOLENT VIRA"
+  Charter = "Vicky"
+  Album = "She's Not Me"
+  Year = ", 2022"
+  Offset = 0
+  Resolution = 192
+  Player2 = bass
+  Difficulty = 2
+  PreviewStart = 0
+  PreviewEnd = 0
+  Genre = "Alternative Rock"
+  MediaType = "cd"
+  MusicStream = "C:\Users\vicky\Unity\RetroRecord\Assets\Songs\VIOLENT VIRA\She's Not Me\She's Not Me\She's Not Me.mp3"
+}
+[SyncTrack]
+{
+  0 = TS 4
+  0 = B 110000
+}
+[Events]
+{
+  768 = E "section Intro"
+  6144 = E "section Verse 1"
+  17856 = E "section Chorus 1"
+  33792 = E "section Verse 2"
+  45312 = E "section Chorus 2"
+  58368 = E "section Outro"
+}
+[HardGHLGuitar]
+{
+  768 = N 4 0
+  864 = N 5 0
+  960 = N 6 0
+  1056 = N 7 192
+  1248 = N 6 48
+  1296 = N 7 48
+  1344 = N 6 48
+  1392 = N 7 48
+  1536 = N 4 0
+  1632 = N 5 0
+  1728 = N 6 0
+  1824 = N 7 0
+  1920 = N 6 0
+  2016 = N 5 0
+  2112 = N 7 0
+  2208 = N 6 0
+  2304 = N 4 0
+  2400 = N 6 0
+  2496 = N 5 0
+  2592 = N 7 0
+  2688 = N 6 0
+  2784 = N 7 0
+  2880 = N 5 0
+  2976 = N 6 0
+  3072 = N 4 0
+  3168 = N 5 0
+  3264 = N 6 0
+  3360 = N 7 0
+  3456 = N 6 0
+  3552 = N 5 0
+  3648 = N 7 0
+  3744 = N 6 0
+  3840 = N 4 0
+  3936 = N 6 0
+  4032 = N 5 0
+  4128 = N 7 0
+  4224 = N 6 0
+  4320 = N 7 0
+  4416 = N 5 0
+  4512 = N 6 0
+  4608 = N 4 0
+  4704 = N 5 0
+  4800 = N 6 0
+  4896 = N 7 0
+  4992 = N 6 0
+  5088 = N 5 0
+  5184 = N 7 0
+  5280 = N 6 0
+  5376 = N 4 0
+  5472 = N 6 0
+  5568 = N 5 0
+  5664 = N 7 0
+  5760 = N 6 0
+  5856 = N 7 0
+  5952 = N 5 0
+  6048 = N 6 0
+  6144 = N 4 0
+}

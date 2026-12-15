@@ -52,5 +52,6 @@ MonoBehaviour:
   - {fileID: 11400000, guid: b63f1048858942242929a0aba115d611, type: 2}
   - {fileID: 11400000, guid: 0689f0d55149b2246a78211aefb9a048, type: 2}
   - {fileID: 11400000, guid: 52ce1c86d5e4abb4b819d8b113424ef2, type: 2}
+  - {fileID: 11400000, guid: caf8a78c78c09a34a8e5625352c49f2f, type: 2}
   Resolution: 192
   CoverFileName: Cover.png
