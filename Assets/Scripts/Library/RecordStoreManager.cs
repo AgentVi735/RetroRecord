@@ -46,6 +46,9 @@ namespace RetroRecord.Library
         private CrateManager m_crateManager;
 
         [SerializeField]
+        private JukeboxPlayer m_jukeboxPlayer;
+
+        [SerializeField]
         private Image m_backgroundImage;
         
         [SerializeField]
@@ -65,6 +68,7 @@ namespace RetroRecord.Library
             m_libraryInputManager.Toggle(false);
             m_libraryInputManager.Setup();
             SetRandomAlbums();
+            m_jukeboxPlayer.Initialize();
         }
 
         private void OnDestroy()
@@ -123,6 +127,7 @@ namespace RetroRecord.Library
 
         private IEnumerator OnSelectSong_Internal()
         {
+            m_jukeboxPlayer.FadeVolume(true);
             m_libraryInputManager.Toggle(false);
             yield return StartCoroutine(m_cameraManager.MoveToTurntable());
             yield return null;
@@ -221,6 +226,8 @@ namespace RetroRecord.Library
             m_backgroundImage.gameObject.SetActive(false);
             yield return StartCoroutine(m_cameraManager.MoveCamera_Coroutine(m_crateManager.GetCurrentPosition()));
             m_libraryInputManager.Toggle(true);
+            m_jukeboxPlayer.ResetQueue();
+            m_jukeboxPlayer.FadeVolume(false);
         }
 
         public void DisableLibrary()
