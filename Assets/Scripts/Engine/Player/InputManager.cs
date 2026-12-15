@@ -2,11 +2,12 @@
 using System.Linq;
 using RetroRecord.Engine.Chart;
 using RetroRecord.Engine.Settings;
+using RetroRecord.General;
 using UnityEngine.InputSystem;
 
 namespace RetroRecord.Engine.Player
 {
-    public class InputManager
+    public class InputManager : IToggleable
     {
         private readonly EngineManager m_engineManager;
 
@@ -112,7 +113,7 @@ namespace RetroRecord.Engine.Player
 
             int amt = NextGroup.Notes.Count(groupItem => groupItem.WasHit);
             if (amt == NextGroup.Notes.Length)
-                MoveToNextGroup(false);
+                MoveToNextGroup();
         }
 
         public void ManualUpdate()
@@ -127,7 +128,7 @@ namespace RetroRecord.Engine.Player
                 MoveToNextGroup(true);
         }
 
-        private void MoveToNextGroup(bool hasMissed)
+        private void MoveToNextGroup(bool hasMissed = false)
         {
             if (hasMissed)
             {
@@ -153,7 +154,15 @@ namespace RetroRecord.Engine.Player
 
         private static void OnPause(InputAction.CallbackContext ctx)
         {
-            EngineManager.s_Instance.OnExitStatistics();
+            EngineManager.s_Instance.TogglePauseMenu(true);
+        }
+
+        public void Toggle(bool toggle)
+        {
+            if (toggle)
+                m_inputSettings.PauseAction.action.actionMap.Enable();
+            else
+                m_inputSettings.PauseAction.action.actionMap.Disable();
         }
     }
 }

@@ -1,8 +1,9 @@
-﻿using UnityEngine;
+﻿using RetroRecord.General;
+using UnityEngine;
 
 namespace RetroRecord.Library.UI
 {
-    public class Menu : MonoBehaviour
+    public class Menu : MonoBehaviour, IToggleable
     {
         public virtual void Toggle(bool toggle)
         {

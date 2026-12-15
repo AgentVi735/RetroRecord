@@ -1,11 +1,12 @@
-﻿using RetroRecord.Library.Crates;
+﻿using RetroRecord.General;
+using RetroRecord.Library.Crates;
 using RetroRecord.Library.UI;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 namespace RetroRecord.Library
 {
-    public class LibraryInputManager : MonoBehaviour
+    public class LibraryInputManager : MonoBehaviour, IToggleable
     {
         [SerializeField]
         private RecordStoreManager m_recordStoreManager;

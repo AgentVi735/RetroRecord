@@ -2099,7 +2099,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Library.UI.Settings.SettingsMenuManager
   m_engineSettings: {fileID: 11400000, guid: f500ad84e08d5ec4e8df06dd30d4a4ee, type: 2}
-  m_mainMenuManager: {fileID: 625747889}
+  m_menuToReturnTo: {fileID: 625747889}
   m_controlsMenu: {fileID: 977979617}
   m_returnButton: {fileID: 1977599662}
   m_controlsButton: {fileID: 0}

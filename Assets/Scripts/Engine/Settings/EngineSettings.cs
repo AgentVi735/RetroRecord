@@ -103,6 +103,12 @@ namespace RetroRecord.Engine.Settings
             ShowSongNameStayBeatCount = settingsObj.ShowSongNameStayBeatCount;
         }
 
+        public void UpdateSettings(EngineSettingsObj settingsObj)
+        {
+            Volume = settingsObj.Volume;
+            AudioOffset = settingsObj.AudioOffset;
+        }
+
         public void Dispose()
         {
             CurrentDifficultySettings = null;

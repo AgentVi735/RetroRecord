@@ -105,5 +105,18 @@ namespace RetroRecord.Engine.UI
 
             StartCoroutine(Initialize(nextEvent.Info));
         }
+
+        public void Load(SongInfo songInfo)
+        {
+            m_canvasGroup.alpha = 0;
+            foreach (Behaviour component in m_displayComponents)
+                component.enabled = true;
+            gameObject.SetActive(true);
+            m_albumImage.sprite = songInfo.Album.Cover;
+            m_songNameText.text = songInfo.SongName;
+            m_artistNameText.text = songInfo.Album.ArtistName;
+            m_albumNameText.text = songInfo.Album.AlbumName;
+            m_canvasGroup.alpha = 1;
+        }
     }
 }

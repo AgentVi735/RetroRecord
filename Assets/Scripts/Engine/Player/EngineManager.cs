@@ -1,6 +1,5 @@
 ﻿using System.Collections;
 using RetroRecord.Audio;
-using RetroRecord.Engine.Chart;
 using RetroRecord.Engine.Effects;
 using RetroRecord.Engine.Lights;
 using RetroRecord.Engine.Player.Renderer;
@@ -63,10 +62,15 @@ namespace RetroRecord.Engine.Player
         private SongDurationDisplay m_songDurationDisplay;
 
         [SerializeField]
+        private PauseMenu m_pauseMenu;
+
+        [SerializeField]
         private bool m_autoStart;
 
         [SerializeField]
         private float m_delayUntilStart;
+
+        private bool m_isPaused;
 
         private void Awake() => Initialize();
 
@@ -106,6 +110,9 @@ namespace RetroRecord.Engine.Player
         {
             if (!SongPlayer.Instance.HasStarted)
                 return;
+
+            if (m_isPaused)
+                return;
             
             SongPlayer.ManualUpdate();
             NotesManager.ManualUpdate();
@@ -139,6 +146,24 @@ namespace RetroRecord.Engine.Player
         public void OnExitStatistics()
         {
             m_recordStoreManager.OnEndSong();
+        }
+
+        public void TogglePauseMenu(bool toggle)
+        {
+            m_isPaused = toggle;
+            if (toggle)
+                BassAudioPlayer.Pause();
+            else
+            {
+                double songPosition = SongPlayer.CurrentAudioTime - EngineSettings.AudioOffset;
+                EngineSettings.UpdateSettings(m_engineSettingsObj);
+                BassAudioPlayer.SetVolume(EngineSettings.Volume);
+                BassAudioPlayer.SetPosition(songPosition + EngineSettings.AudioOffset);
+                SongPlayer.UpdateOffsets();
+                BassAudioPlayer.Continue();
+            }
+            InputManager.Toggle(!toggle);
+            m_pauseMenu.ToggleCanvas(toggle);
         }
     }
 }

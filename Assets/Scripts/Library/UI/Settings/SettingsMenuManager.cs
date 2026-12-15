@@ -1,7 +1,6 @@
 ﻿using System.Globalization;
 using RetroRecord.Engine.Settings;
 using RetroRecord.General.UI;
-using RetroRecord.Library.UI.MainMenu;
 using RetroRecord.Library.UI.Settings.Controls;
 using RetroRecord.SaveManagement;
 using TMPro;
@@ -15,7 +14,7 @@ namespace RetroRecord.Library.UI.Settings
         private EngineSettingsObj m_engineSettings;
         
         [SerializeField]
-        private MainMenuManager m_mainMenuManager;
+        public Menu m_menuToReturnTo;
 
         [SerializeField]
         private ControlsMenu m_controlsMenu;
@@ -46,7 +45,7 @@ namespace RetroRecord.Library.UI.Settings
         {
             Toggle(false);
             SaveSettingsData();
-            m_mainMenuManager.Toggle(true);
+            m_menuToReturnTo.Toggle(true);
         }
 
         public void SetMusicVolume(float value)
@@ -73,7 +72,8 @@ namespace RetroRecord.Library.UI.Settings
             SaveManager.SettingsData.AudioOffset = m_engineSettings.AudioOffset;
             SaveManager.SettingsData.MusicVolume = m_engineSettings.Volume;
 
-            m_controlsMenu.Save();
+            if (m_controlsMenu != null)
+                m_controlsMenu.Save();
         }
 
         private void Load()
@@ -81,7 +81,8 @@ namespace RetroRecord.Library.UI.Settings
             m_engineSettings.AudioOffset = SaveManager.SettingsData.AudioOffset;
             m_engineSettings.Volume = SaveManager.SettingsData.MusicVolume;
             
-            m_controlsMenu.Load();
+            if (m_controlsMenu != null)
+                m_controlsMenu.Load();
         }
     }
 }

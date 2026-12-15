@@ -1,4 +1,5 @@
 ﻿using RetroRecord.Engine.Settings;
+using UnityEngine;
 using UnityEngine.InputSystem.LowLevel;
 
 namespace RetroRecord.Engine.Player
@@ -22,7 +23,7 @@ namespace RetroRecord.Engine.Player
         /// </summary>
         public static double ConvertedCurrentInputTime { get; private set; }
 
-        private double AudioOffset;
+        public double AudioOffset { get; private set; }
 
         public bool HasStarted { get; private set; }
         public bool HasFinished { get; private set; }
@@ -72,7 +73,15 @@ namespace RetroRecord.Engine.Player
         {
             CurrentInputTime = InputState.currentTime;
             ConvertedCurrentInputTime = CurrentInputTime - InputTimeOffset;
-            CurrentAudioTime = m_engineManager.BassAudioPlayer.PlaybackPosition + AudioOffset;
+            CurrentAudioTime = m_engineManager.BassAudioPlayer.PlaybackPosition;
+        }
+
+        public void UpdateOffsets()
+        {
+            AudioOffset = EngineSettings.StartTime + EngineSettings.AudioOffset;
+            UpdateTimes();
+            InputTimeOffset = InputState.currentTime - CurrentAudioTime;
+            UpdateTimes();
         }
 
         public void ManualUpdate()

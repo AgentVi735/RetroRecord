@@ -127,11 +127,19 @@ namespace RetroRecord.Audio
                 Load(m_audioClip);
             }
 
-            SetPosition(EngineSettings.AudioOffset + EngineSettings.StartTime);
+            double startTime = EngineSettings.AudioOffset + EngineSettings.StartTime;
+            if (startTime != 0)
+                SetPosition(startTime);
             if (m_streamHandle != 0)
                 Bass.ChannelPlay(m_streamHandle);
-            
+
             SetVolume(EngineSettings.Volume);
+        }
+
+        public void Continue()
+        {
+            if (m_streamHandle != 0)
+                Bass.ChannelPlay(m_streamHandle);
         }
 
         public void Pause()
@@ -146,28 +154,17 @@ namespace RetroRecord.Audio
                 Bass.ChannelStop(m_streamHandle);
         }
 
-        private void SetPosition(double seconds)
+        public void SetPosition(double seconds)
         {
             if (m_samples == null || m_sampleRate == 0)
                 return;
-
-            int frame = Mathf.Clamp(
-                (int)(seconds * m_sampleRate),
-                0,
-                m_totalFrames
-            );
-
-            bool wasPlaying =
-                m_streamHandle != 0 &&
-                Bass.ChannelIsActive(m_streamHandle) == PlaybackState.Playing;
             
-            CreateStreamFromSamples(frame);
+            long position = Bass.ChannelSeconds2Bytes(m_streamHandle, seconds);
 
-            if (wasPlaying && m_streamHandle != 0)
-                Bass.ChannelPlay(m_streamHandle);
+            Bass.ChannelSetPosition(m_streamHandle, position);
         }
 
-        private void SetVolume(float volume)
+        public void SetVolume(float volume)
         {
             if (m_streamHandle == 0) return;
 
