@@ -33,12 +33,29 @@ namespace RetroRecord.Library.UI.Settings
 
         [SerializeField]
         private TMP_InputField m_audioDelayField;
+        private bool m_isInitialized;
 
-        private void Awake()
+        private void Awake() => Initialize();
+
+        private void Initialize()
         {
-            Load();
+            if (m_isInitialized)
+                return;
+
+            m_isInitialized = true;
             m_musicSlider.value = m_engineSettings.Volume;
             m_audioDelayField.text = m_engineSettings.AudioOffset.ToString(CultureInfo.InvariantCulture);
+        }
+        
+        public void Load()
+        {
+            m_engineSettings.AudioOffset = SaveManager.SettingsData.AudioOffset;
+            m_engineSettings.Volume = SaveManager.SettingsData.MusicVolume;
+            
+            if (m_controlsMenu != null)
+                m_controlsMenu.Load();
+            
+            Initialize();
         }
         
         public void OnReturnButton()
@@ -74,15 +91,6 @@ namespace RetroRecord.Library.UI.Settings
 
             if (m_controlsMenu != null)
                 m_controlsMenu.Save();
-        }
-
-        private void Load()
-        {
-            m_engineSettings.AudioOffset = SaveManager.SettingsData.AudioOffset;
-            m_engineSettings.Volume = SaveManager.SettingsData.MusicVolume;
-            
-            if (m_controlsMenu != null)
-                m_controlsMenu.Load();
         }
     }
 }

@@ -2499,6 +2499,7 @@ MonoBehaviour:
   m_fadeManager: {fileID: 1251273543}
   m_libraryInputManager: {fileID: 1659095497}
   m_mainMenuManager: {fileID: 625747889}
+  m_settingsMenuManager: {fileID: 754224648}
   m_crateManager: {fileID: 1221569633}
   m_backgroundImage: {fileID: 1658036967}
   m_gameTexture: {fileID: 2089225202}

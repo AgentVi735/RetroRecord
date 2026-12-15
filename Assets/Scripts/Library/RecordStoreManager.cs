@@ -5,6 +5,7 @@ using RetroRecord.Engine.Chart;
 using RetroRecord.General.UI;
 using RetroRecord.Library.Crates;
 using RetroRecord.Library.UI.MainMenu;
+using RetroRecord.Library.UI.Settings;
 using RetroRecord.SaveManagement;
 #if UNITY_EDITOR
 using UnityEditor;
@@ -37,6 +38,9 @@ namespace RetroRecord.Library
 
         [SerializeField]
         private MainMenuManager m_mainMenuManager;
+
+        [SerializeField]
+        private SettingsMenuManager m_settingsMenuManager;
         
         [SerializeField]
         private CrateManager m_crateManager;
@@ -56,6 +60,7 @@ namespace RetroRecord.Library
         private void Awake()
         {
             SaveManager.TryLoadSaves();
+            m_settingsMenuManager.Load();
             m_crateManager.Load();
             m_libraryInputManager.Toggle(false);
             m_libraryInputManager.Setup();

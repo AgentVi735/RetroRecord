@@ -137,6 +137,8 @@ namespace RetroRecord.Engine.Player
         {
             yield return new WaitForSeconds(EngineSettings.TimeAfterSong);
             
+            BassAudioPlayer.Dispose();
+            
             m_statisticsDisplay.Enable();
             SaveManager.SaveSong(EngineSettings.Song.SongInfo.SongId, StatisticsManager.Instance.Statistics);
             StatisticsManager.Dispose();
@@ -155,10 +157,8 @@ namespace RetroRecord.Engine.Player
                 BassAudioPlayer.Pause();
             else
             {
-                double songPosition = SongPlayer.CurrentAudioTime - EngineSettings.AudioOffset;
                 EngineSettings.UpdateSettings(m_engineSettingsObj);
                 BassAudioPlayer.SetVolume(EngineSettings.Volume);
-                BassAudioPlayer.SetPosition(songPosition + EngineSettings.AudioOffset);
                 SongPlayer.UpdateOffsets();
                 BassAudioPlayer.Continue();
             }
