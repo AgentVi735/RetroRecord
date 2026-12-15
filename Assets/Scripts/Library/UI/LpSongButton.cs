@@ -15,6 +15,9 @@ namespace RetroRecord.Library.UI
 
         [SerializeField]
         private TMP_Text m_scoreText;
+
+        [SerializeField]
+        private UITextColors m_textColors;
         
         private Song m_song;
 
@@ -36,6 +39,7 @@ namespace RetroRecord.Library.UI
             {
                 interactable = true;
                 m_text.text = m_song.SongInfo.SongName;
+                m_text.color = m_textColors.Default;
                 SaveData.SongScoreData data = SaveManager.SaveData.GetHighScoreData(song.SongInfo.SongId);
                 if (data == null || data.Score == 0)
                     m_scoreText.gameObject.SetActive(false);
@@ -50,6 +54,7 @@ namespace RetroRecord.Library.UI
                 interactable = false;
                 m_scoreText.gameObject.SetActive(false);
                 m_text.text = "???";
+                m_text.color = m_textColors.Disabled;
             }
             
             gameObject.SetActive(true);
@@ -62,6 +67,7 @@ namespace RetroRecord.Library.UI
             interactable = false;
             m_scoreText.gameObject.SetActive(false);
             m_text.text = song;
+            m_text.color = m_textColors.Disabled;
             
             gameObject.SetActive(true);
         }
@@ -73,6 +79,7 @@ namespace RetroRecord.Library.UI
             
             interactable = true;
             m_text.text = difficulty.ToString();
+            m_text.color = m_textColors.Default;
             
             m_scoreText.gameObject.SetActive(false);
 
