@@ -9,6 +9,9 @@ namespace RetroRecord.Library.Crates
         
         [SerializeField]
         private MeshRenderer m_meshRenderer;
+
+        [SerializeField]
+        private int m_materialIndexToReplace;
         
         public Album Album { get; private set; }
 
@@ -17,7 +20,7 @@ namespace RetroRecord.Library.Crates
             Album = album;
             if (Album.Cover != null)
             {
-                m_meshRenderer.material.mainTexture = Album.Cover.texture;
+                m_meshRenderer.materials[m_materialIndexToReplace].mainTexture = Album.Cover.texture;
                 gameObject.SetActive(true);
             }
             else
@@ -32,7 +35,7 @@ namespace RetroRecord.Library.Crates
             Album = album;
             transform.localRotation = Quaternion.Euler(startFlipped ? m_settings.FlippedRotation : m_settings.DefaultRotation);
             if (Album.Cover != null)
-                m_meshRenderer.material.mainTexture = Album.Cover.texture;
+                m_meshRenderer.materials[m_materialIndexToReplace].mainTexture = Album.Cover.texture;
             else
                 Debug.LogWarning($"{Album.AlbumName} doesn't have a cover texture");
         }
