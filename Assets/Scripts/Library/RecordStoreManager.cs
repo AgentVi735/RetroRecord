@@ -228,10 +228,10 @@ namespace RetroRecord.Library
                 obj.SetActive(true);
             SetRandomAlbums();
             m_backgroundImage.gameObject.SetActive(false);
-            yield return StartCoroutine(m_cameraManager.MoveCamera_Coroutine(m_crateManager.GetCurrentPosition()));
-            m_libraryInputManager.Toggle(true);
             m_jukeboxPlayer.ResetQueue();
             m_jukeboxPlayer.FadeVolume(false);
+            yield return StartCoroutine(m_cameraManager.MoveCamera_Coroutine(m_crateManager.GetCurrentPosition()));
+            m_libraryInputManager.Toggle(true);
         }
 
         public void DisableLibrary()
