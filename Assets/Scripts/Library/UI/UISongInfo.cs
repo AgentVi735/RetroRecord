@@ -1,5 +1,6 @@
 ﻿using System.Collections;
 using RetroRecord.Engine.Chart;
+using RetroRecord.Engine.UI.Statistics;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -34,11 +35,14 @@ namespace RetroRecord.Library.UI
         [SerializeField]
         private TMP_Text m_ratingText;
 
+        [SerializeField]
+        private StatisticsPanel m_statisticsPanel;
+
         private string m_songId;
 
         public void OnSelectAlbum(Album album)
         {
-            m_songNameText.text = "";
+            m_songNameText.gameObject.SetActive(false);
             m_artistName = album.ArtistName;
             m_artistNameText.text = m_artistName;
             m_albumNameText.text = album.AlbumName;
@@ -46,6 +50,9 @@ namespace RetroRecord.Library.UI
             m_charterText.gameObject.SetActive(false);
             m_difficultyText.gameObject.SetActive(false);
             m_ratingText.gameObject.SetActive(false);
+
+            m_statisticsPanel.gameObject.SetActive(false);
+            
             gameObject.SetActive(true);
         }
         
@@ -77,6 +84,8 @@ namespace RetroRecord.Library.UI
             else
                 m_ratingText.gameObject.SetActive(false);
 
+            m_statisticsPanel.LoadHighScore(info.SongId);
+
             yield return null;
             
             m_verticalLayoutGroup.spacing += 0.01f;
@@ -86,11 +95,13 @@ namespace RetroRecord.Library.UI
         {
             if (songId != m_songId) yield break;
             m_songId = "";
-            m_songNameText.text = "";
+            m_songNameText.gameObject.SetActive(false);
             m_artistNameText.text = m_artistName;
             m_charterText.gameObject.SetActive(false);
             m_difficultyText.gameObject.SetActive(false);
             m_ratingText.gameObject.SetActive(false);
+
+            m_statisticsPanel.gameObject.SetActive(false);
 
             yield return null;
             

@@ -32,6 +32,7 @@ namespace RetroRecord.Library.UI
 
         public void Load(Song song)
         {
+            transform.localScale = Vector3.one;
             m_song = song;
 
             if (m_song != null)
@@ -75,6 +76,7 @@ namespace RetroRecord.Library.UI
 
         public void Load(string song)
         {
+            transform.localScale = Vector3.one;
             m_song = null;
 
             interactable = false;
@@ -87,6 +89,7 @@ namespace RetroRecord.Library.UI
 
         public void Load(Difficulty difficulty, string songId)
         {
+            transform.localScale = Vector3.one;
             m_song = null;
             m_difficulty = difficulty;
             

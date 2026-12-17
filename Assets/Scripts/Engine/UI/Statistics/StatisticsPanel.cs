@@ -8,8 +8,6 @@ namespace RetroRecord.Engine.UI.Statistics
 {
     public class StatisticsPanel : MonoBehaviour
     {
-        // TODO: add high score
-
         [SerializeField]
         private TMP_Text m_scoreText;
 
@@ -51,6 +49,12 @@ namespace RetroRecord.Engine.UI.Statistics
 
         [SerializeField]
         private string m_maxComboPrefix;
+
+        [SerializeField]
+        private TMP_Text m_difficultyText;
+
+        [SerializeField]
+        private string m_difficultyPrefix;
 
         public void LoadStatistics(Engine.Statistics.Statistics statistics)
         {
@@ -95,6 +99,44 @@ namespace RetroRecord.Engine.UI.Statistics
             m_maxComboText.text = $"{m_maxComboPrefix}{statistics.MaxCombo}";
             
             StatisticsManager.Instance.OverrideStatistics(statistics);
+        }
+
+        public void LoadHighScore(string songId)
+        {
+            SaveData.SaveSongData songData = SaveManager.SaveData.GetSongData(songId);
+            SaveData.SongScoreData scoreData = null;
+            if (songData != null)
+            {
+                int highestIdx = -1;
+                for (int i = 0; i < songData.Scores.Length; i++)
+                {
+                    if (songData.Scores[i].Score != 0)
+                        highestIdx = i;
+                }
+
+                if (highestIdx != -1)
+                    scoreData = songData.Scores[highestIdx];
+            }
+
+            if (scoreData == null)
+            {
+                gameObject.SetActive(false);
+                return;
+            }
+            
+            if (m_scoreText != null)
+                m_scoreText.text = $"{m_scorePrefix}{scoreData.Score}";
+            
+            if (m_highScoreText != null)
+                m_highScoreText.text = $"{m_highScorePrefix}{scoreData.Score}";
+            
+            if (m_notesHitText != null)
+                m_notesHitText.text = $"{m_notesHitPrefix}{scoreData.PercentageNotesHit}%";
+            
+            if (m_difficultyText != null)
+                m_difficultyText.text = $"{m_difficultyPrefix}{scoreData.Difficulty}";
+            
+            gameObject.SetActive(true);
         }
     }
 }

@@ -146,7 +146,7 @@ namespace RetroRecord.Library.UI
             m_recordStoreManager.OnSelectSong();
         }
 
-        private bool IsValidAlbum(Album album)
+        private static bool IsValidAlbum(Album album)
         {
             bool value = album.Songs is { Length: > 0 } || album.SongNames is { Length: > 0 };
             return value;
