@@ -1,10 +1,11 @@
-﻿using UnityEngine;
+﻿using RetroRecord.SaveManagement;
+using UnityEngine;
 
 namespace RetroRecord.General.Audio
 {
     public class AudioManager : MonoBehaviour
     {
-        public static AudioManager Instance;
+        private static AudioManager Instance;
         
         [SerializeField]
         private AudioSource m_audioSource;
@@ -21,6 +22,8 @@ namespace RetroRecord.General.Audio
             }
 
             Instance = this;
+            
+            m_audioSource.volume = SaveManager.SettingsData.SfxVolume;
         }
 
         private void OnDestroy()
@@ -101,6 +104,22 @@ namespace RetroRecord.General.Audio
                 AudioType.MissNote => m_audioData.MissNote,
                 _ => null
             };
+        }
+
+        public static void UpdateVolume(float value)
+        {
+            if (Instance == null)
+                return;
+            
+            Instance.Stop_Internal();
+        }
+
+        public void UpdateVolume_Internal(float value)
+        {
+            if (m_audioSource == null)
+                return;
+
+            m_audioSource.volume = value;
         }
     }
 }

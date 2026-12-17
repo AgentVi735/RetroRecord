@@ -85,12 +85,12 @@ namespace RetroRecord.Library
             
             SaveManager.TryLoadSaves();
             m_settingsMenuManager.Load();
+            m_audioManager.Initialize();
             m_crateManager.Load();
             m_libraryInputManager.Toggle(false);
             m_libraryInputManager.Setup();
             SetRandomAlbums();
             m_jukeboxPlayer.Initialize();
-            m_audioManager.Initialize();
         }
 
         private void OnDestroy()
@@ -291,7 +291,7 @@ namespace RetroRecord.Library
 #endif
         }
 
-        public void OnVolumeChange()
+        public void OnMusicVolumeChange()
         {
             m_jukeboxPlayer.UpdateVolume();
         }

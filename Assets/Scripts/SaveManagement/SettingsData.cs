@@ -8,6 +8,8 @@ namespace RetroRecord.SaveManagement
         public string Version;
         
         public float MusicVolume = 1;
+        public float SfxVolume = 1;
+        
         public double AudioOffset;
 
         public string ControlsOverride;

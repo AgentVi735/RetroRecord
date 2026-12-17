@@ -1,5 +1,6 @@
 ﻿using System.Globalization;
 using RetroRecord.Engine.Settings;
+using RetroRecord.General.Audio;
 using RetroRecord.General.UI;
 using RetroRecord.Library.UI.Settings.Controls;
 using RetroRecord.SaveManagement;
@@ -43,9 +44,12 @@ namespace RetroRecord.Library.UI.Settings
                 return;
 
             m_isInitialized = true;
-            m_musicSlider.value = m_engineSettings.Volume;
+            if (m_musicSlider != null)
+                m_musicSlider.value = SaveManager.SettingsData.MusicVolume;
+            if (m_sfxSlider != null)
+                m_sfxSlider.value = SaveManager.SettingsData.SfxVolume;
             if (m_audioDelayField != null)
-                m_audioDelayField.text = m_engineSettings.AudioOffset.ToString(CultureInfo.InvariantCulture);
+                m_audioDelayField.text = SaveManager.SettingsData.AudioOffset.ToString(CultureInfo.InvariantCulture);
         }
         
         public void Load()
@@ -69,7 +73,12 @@ namespace RetroRecord.Library.UI.Settings
         public void SetMusicVolume(float value)
         {
             m_engineSettings.Volume = value;
-            RecordStoreManager.s_Instance.OnVolumeChange();
+            RecordStoreManager.s_Instance.OnMusicVolumeChange();
+        }
+
+        public void SetSfxVolume(float value)
+        {
+            AudioManager.UpdateVolume(value);
         }
 
         public void SetAudioDelay(string value)
@@ -88,8 +97,12 @@ namespace RetroRecord.Library.UI.Settings
 
         private void SaveSettingsData()
         {
-            SaveManager.SettingsData.AudioOffset = m_engineSettings.AudioOffset;
-            SaveManager.SettingsData.MusicVolume = m_engineSettings.Volume;
+            if (m_musicSlider != null)
+                SaveManager.SettingsData.MusicVolume = m_musicSlider.value;
+            if (m_sfxSlider != null)
+                SaveManager.SettingsData.SfxVolume = m_sfxSlider.value;
+            if (m_audioDelayField != null)
+                SaveManager.SettingsData.AudioOffset = m_engineSettings.AudioOffset;
 
             if (m_controlsMenu != null)
                 m_controlsMenu.Save();
