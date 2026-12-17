@@ -1,4 +1,5 @@
-﻿using System.Collections;
+﻿using System;
+using System.Collections;
 using System.Linq;
 using RetroRecord.Engine.Chart;
 using RetroRecord.Engine.Settings;
@@ -31,9 +32,9 @@ namespace RetroRecord.Library.UI
 
         public void Setup(AlbumLibrary library)
         {
-            int highestSongCount = library.Albums.Select(album => album.Songs.Length).Prepend(0).Max();
-            
-            int highestSongNameCount = library.Albums.Select(album => album.SongNames.Length).Prepend(0).Max();
+            int highestSongCount = (from album in library.Albums where album.Songs != null select album.Songs.Length).Prepend(0).Max();
+
+            int highestSongNameCount = (from album in library.Albums where album.SongNames != null select album.SongNames.Length).Prepend(0).Max();
 
             if (highestSongNameCount > highestSongCount)
                 highestSongCount = highestSongNameCount;

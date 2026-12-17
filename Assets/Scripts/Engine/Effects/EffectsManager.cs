@@ -1,4 +1,5 @@
 ﻿using RetroRecord.Engine.Chart;
+using RetroRecord.SaveManagement;
 using UnityEngine;
 
 namespace RetroRecord.Engine.Effects
@@ -13,9 +14,14 @@ namespace RetroRecord.Engine.Effects
         
         [SerializeField]
         private SmokeEffectDisplay m_smokeEffectDisplay;
+        
+        private bool m_disableEffects;
 
         public void ShowEffect(EffectItem item)
         {
+            if (m_disableEffects)
+                return;
+            
             switch (item.EffectType)
             {
                 default:
@@ -32,6 +38,13 @@ namespace RetroRecord.Engine.Effects
                     m_smokeEffectDisplay.Enable(item);
                     break;
             }
+        }
+
+        public void UpdateSettings()
+        {
+            m_disableEffects = SaveManager.SettingsData.DisableEffects;
+
+            gameObject.SetActive(!m_disableEffects);
         }
     }
 }

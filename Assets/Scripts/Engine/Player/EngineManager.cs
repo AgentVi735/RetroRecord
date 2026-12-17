@@ -83,6 +83,7 @@ namespace RetroRecord.Engine.Player
             BassAudioPlayer = new BassAudioPlayer();
             SongPlayer = new SongPlayer(this);
             HighwayRenderer.InitializeLanes();
+            EffectsManager.UpdateSettings();
             LightManager.Initialize();
             StatisticsManager = new StatisticsManager();
             InputManager = new InputManager(this, m_inputSettings);
@@ -147,6 +148,7 @@ namespace RetroRecord.Engine.Player
 
         public void OnExitStatistics()
         {
+            Time.timeScale = 1;
             SaveManager.SaveData.AddPlayCount(EngineSettings.Song.SongInfo.SongId, SongPlayer.HasFinished);
             m_recordStoreManager.OnEndSong();
         }
@@ -159,12 +161,15 @@ namespace RetroRecord.Engine.Player
             else
             {
                 EngineSettings.UpdateSettings(m_engineSettingsObj);
+                EffectsManager.UpdateSettings();
+                LightManager.UpdateSettings();
                 BassAudioPlayer.SetVolume(EngineSettings.Volume);
                 SongPlayer.UpdateOffsets();
                 BassAudioPlayer.Continue();
             }
             InputManager.Toggle(!toggle);
             m_pauseMenu.ToggleCanvas(toggle);
+            Time.timeScale = toggle ? 0 : 1;
         }
     }
 }

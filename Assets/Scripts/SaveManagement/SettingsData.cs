@@ -12,6 +12,8 @@ namespace RetroRecord.SaveManagement
         
         public double AudioOffset;
 
+        public bool DisableEffects;
+
         public string ControlsOverride;
     }
 }

@@ -4,6 +4,7 @@ using System.Linq;
 using RetroRecord.Engine.Chart;
 using RetroRecord.Engine.Chart.Events;
 using RetroRecord.Engine.Settings;
+using RetroRecord.SaveManagement;
 using UnityEngine;
 
 namespace RetroRecord.Engine.Lights
@@ -31,12 +32,13 @@ namespace RetroRecord.Engine.Lights
         private BeatHandler m_sideHandler;
         private BeatHandler m_lanesHandler;
 
-        private int m_lastCount;
-        private bool m_hasFlickers;
+        private bool m_disableLights;
 
         public void Initialize()
         {
             m_lightData = EngineSettings.Song.Lights;
+
+            UpdateSettings();
             
             foreach (LightController light in m_sideLights)
             {
@@ -64,19 +66,25 @@ namespace RetroRecord.Engine.Lights
         
         public void ManualUpdate()
         {
+            if (m_disableLights)
+                return;
+            
             m_sideHandler?.Update();
             m_lanesHandler?.Update();
         }
 
         public void OnLightEvent(LightsEvent lightsEvent)
         {
+            if (m_disableLights)
+                return;
+            
             uint index = lightsEvent.Index;
             if (m_lightData.Length <= index)
             {
                 Debug.LogError("Color index is higher than the amount of Light Data");
                 return;
             }
-
+            
             switch (lightsEvent.Type)
             {
                 default:
@@ -99,26 +107,8 @@ namespace RetroRecord.Engine.Lights
                     }
 
                     bool shouldLerp = lightsEvent.ShouldLerp;
-                    if (m_currentLaneColor?.Type == data.Type && data.Side is LightSide.All or LightSide.Lanes)
-                    {
-                        foreach (LightController light in m_laneLights)
-                        {
-                            if (shouldLerp)
-                                light.ForceLerpColor(m_currentLaneColor, lightsEvent.AltLightTime);
-                            else
-                                light.ForceChangeColor(m_currentLaneColor);
-                        }
-                    }
-                    if (m_currentSideColor?.Type == data.Type && data.Side is LightSide.All or LightSide.Side)
-                    {
-                        foreach (LightController light in m_sideLights)
-                        {
-                            if (shouldLerp)
-                                light.ForceLerpColor(m_currentSideColor, lightsEvent.AltLightTime);
-                            else
-                                light.ForceChangeColor(m_currentSideColor);
-                        }
-                    }
+
+                    ForceUpdateLights(data, lightsEvent, shouldLerp);
                     break;
                 case LightType.Flash:
                     OnFlash(lightsEvent);
@@ -126,6 +116,31 @@ namespace RetroRecord.Engine.Lights
                 case LightType.Lerp:
                     OnLerp(lightsEvent);
                     break;
+            }
+        }
+
+        private void ForceUpdateLights(LightColor data, LightsEvent lightsEvent, bool shouldLerp)
+        {
+            if (m_currentLaneColor?.Type == data.Type && data.Side is LightSide.All or LightSide.Lanes)
+            {
+                foreach (LightController light in m_laneLights)
+                {
+                    if (shouldLerp)
+                        light.ForceLerpColor(m_currentLaneColor, lightsEvent.AltLightTime);
+                    else
+                        light.ForceChangeColor(m_currentLaneColor);
+                }
+            }
+
+            if (m_currentSideColor?.Type != data.Type || data.Side is not (LightSide.All or LightSide.Side)) return;
+            {
+                foreach (LightController light in m_sideLights)
+                {
+                    if (shouldLerp)
+                        light.ForceLerpColor(m_currentSideColor, lightsEvent.AltLightTime);
+                    else
+                        light.ForceChangeColor(m_currentSideColor);
+                }
             }
         }
 
@@ -201,5 +216,10 @@ namespace RetroRecord.Engine.Lights
         }
 
         public LightSide GetLightSide(LightsEvent lightsEvent) => m_lightData[lightsEvent.Index].Side;
+
+        public void UpdateSettings()
+        {
+            m_disableLights = SaveManager.SettingsData.DisableEffects;
+        }
     }
 }

@@ -33,6 +33,9 @@ namespace RetroRecord.Library.UI.Settings
         private UISlider m_sfxSlider;
 
         [SerializeField]
+        private UIToggle m_disableEffectsToggle;
+
+        [SerializeField]
         private TMP_InputField m_audioDelayField;
         private bool m_isInitialized;
 
@@ -50,6 +53,8 @@ namespace RetroRecord.Library.UI.Settings
                 m_sfxSlider.value = SaveManager.SettingsData.SfxVolume;
             if (m_audioDelayField != null)
                 m_audioDelayField.text = SaveManager.SettingsData.AudioOffset.ToString(CultureInfo.InvariantCulture);
+            if (m_disableEffectsToggle != null)
+                m_disableEffectsToggle.isOn = SaveManager.SettingsData.DisableEffects;
         }
         
         public void Load()
@@ -103,6 +108,8 @@ namespace RetroRecord.Library.UI.Settings
                 SaveManager.SettingsData.SfxVolume = m_sfxSlider.value;
             if (m_audioDelayField != null)
                 SaveManager.SettingsData.AudioOffset = m_engineSettings.AudioOffset;
+            if (m_disableEffectsToggle != null)
+                SaveManager.SettingsData.DisableEffects = m_disableEffectsToggle.isOn;
 
             if (m_controlsMenu != null)
                 m_controlsMenu.Save();
