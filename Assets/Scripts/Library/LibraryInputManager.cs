@@ -1,8 +1,10 @@
 ﻿using RetroRecord.General;
+using RetroRecord.General.Audio;
 using RetroRecord.Library.Crates;
 using RetroRecord.Library.UI;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using AudioType = RetroRecord.General.Audio.AudioType;
 
 namespace RetroRecord.Library
 {
@@ -67,13 +69,13 @@ namespace RetroRecord.Library
         private void OnForward(InputAction.CallbackContext ctx)
         {
             if (!CanMove()) return;
-            m_cameraManager.MoveCamera(m_crateManager.GetNextPosition());
+            m_cameraManager.MoveCamera(m_crateManager.GetNextPosition(), true);
         }
 
         private void OnBackward(InputAction.CallbackContext ctx)
         {
             if (!CanMove()) return;
-            m_cameraManager.MoveCamera(m_crateManager.GetBackPosition());
+            m_cameraManager.MoveCamera(m_crateManager.GetBackPosition(), true);
         }
 
         private void OnSelect(InputAction.CallbackContext ctx)
@@ -82,8 +84,12 @@ namespace RetroRecord.Library
             HasAlbumSelected = true;
             AlbumObject obj = m_crateManager.GetCurrentAlbum();
             bool isAllowed = m_uiLpManager.SelectAlbum(obj.Album);
-            
-            if (isAllowed) return;
+
+            if (isAllowed)
+            {
+                AudioManager.PlayOneShot(AudioType.VinylGrab);
+                return;
+            }
             
             HasAlbumSelected = false;
         }
@@ -95,6 +101,7 @@ namespace RetroRecord.Library
             else
             {
                 HasAlbumSelected = false;
+                AudioManager.PlayOneShot(AudioType.VinylMove);
                 m_uiLpManager.DeselectAlbum();
             }
         }

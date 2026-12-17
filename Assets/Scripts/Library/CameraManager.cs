@@ -1,6 +1,7 @@
-﻿using System;
-using System.Collections;
+﻿using System.Collections;
+using RetroRecord.General.Audio;
 using UnityEngine;
+using AudioType = RetroRecord.General.Audio.AudioType;
 
 namespace RetroRecord.Library
 {
@@ -37,9 +38,12 @@ namespace RetroRecord.Library
             Camera.transform.rotation = data.rotation;
         }
         
-        public void MoveCamera(CameraPosition data)
+        public void MoveCamera(CameraPosition data, bool shouldPlaySfx = false)
         {
             StartCoroutine(MoveCamToTarget(data, true));
+            
+            if (shouldPlaySfx)
+                AudioManager.PlayOneShot(AudioType.VinylMove);
         }
         
         public IEnumerator MoveCamera_Coroutine(CameraPosition data)

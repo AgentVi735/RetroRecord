@@ -3,6 +3,7 @@ using System.Linq;
 using RetroRecord.Engine.Chart;
 using RetroRecord.Engine.Settings;
 using RetroRecord.General;
+using RetroRecord.General.Audio;
 using UnityEngine.InputSystem;
 
 namespace RetroRecord.Engine.Player
@@ -137,6 +138,7 @@ namespace RetroRecord.Engine.Player
         {
             if (hasMissed)
             {
+                AudioManager.PlayOneShot(AudioType.MissNote);
                 foreach (Note note in NextGroup.Notes)
                 {
                     if (!note.WasHit)

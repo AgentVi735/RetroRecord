@@ -1,7 +1,9 @@
 ﻿using System.Collections;
+using RetroRecord.General.Audio;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
+using AudioType = RetroRecord.General.Audio.AudioType;
 
 namespace RetroRecord.General.UI
 {
@@ -104,6 +106,8 @@ namespace RetroRecord.General.UI
 
             if (m_shouldScale)
                 ChangeScale(false);
+            
+            AudioManager.PlayOneShot(AudioType.ButtonClick);
         }
 
         public override void OnSelect(BaseEventData eventData)

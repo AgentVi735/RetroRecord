@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using RetroRecord.Engine.Chart;
 using RetroRecord.Engine.Settings;
+using RetroRecord.General.Audio;
 using RetroRecord.General.UI;
 using RetroRecord.Library.Crates;
 using RetroRecord.Library.UI.MainMenu;
@@ -14,6 +15,7 @@ using UnityEditor;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using AudioType = RetroRecord.General.Audio.AudioType;
 
 namespace RetroRecord.Library
 {
@@ -26,6 +28,9 @@ namespace RetroRecord.Library
 
         [SerializeField]
         private EngineSettingsObj m_engineSettingsObj;
+
+        [SerializeField]
+        private AudioManager m_audioManager;
         
         [SerializeField]
         private CameraManager m_mainMenuCameraManager;
@@ -85,6 +90,7 @@ namespace RetroRecord.Library
             m_libraryInputManager.Setup();
             SetRandomAlbums();
             m_jukeboxPlayer.Initialize();
+            m_audioManager.Initialize();
         }
 
         private void OnDestroy()
@@ -135,6 +141,7 @@ namespace RetroRecord.Library
 
         private void EnableLibrary()
         {
+            AudioManager.PlayOneShot(AudioType.StoreEnter);
             m_cameraManager.MoveCamera(m_crateManager.GetCurrentPosition());
             m_libraryInputManager.Toggle(true);
         }
@@ -230,6 +237,7 @@ namespace RetroRecord.Library
         private IEnumerator LoadGame()
         {
             m_backgroundImage.gameObject.SetActive(true);
+            AudioManager.PlayOneShot(AudioType.VinylPlay);
             foreach (GameObject obj in m_objectToHide)
                 obj.SetActive(false);
             yield return SceneManager.LoadSceneAsync(1, LoadSceneMode.Additive);
