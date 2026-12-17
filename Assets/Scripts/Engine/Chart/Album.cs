@@ -1,4 +1,5 @@
-﻿using UnityEngine;
+﻿using RetroRecord.Library;
+using UnityEngine;
 
 namespace RetroRecord.Engine.Chart
 {
@@ -19,6 +20,9 @@ namespace RetroRecord.Engine.Chart
 
         [SerializeField]
         public Sprite Cover;
+
+        [SerializeField]
+        public VinylData Vinyl;
 
         [SerializeField]
         public Song[] Songs;

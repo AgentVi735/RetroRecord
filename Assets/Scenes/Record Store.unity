@@ -1459,6 +1459,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
+--- !u!4 &413659943 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 832242351798383318, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
+  m_PrefabInstance: {fileID: 413659942}
+  m_PrefabAsset: {fileID: 0}
 --- !u!114 &413659945 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 6665099115972869822, guid: 04d0e1272189d7a42b1a92f5747e2791, type: 3}
@@ -2493,6 +2498,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.Library.RecordStoreManager
   m_albumLibrary: {fileID: 11400000, guid: de9be64837f063c4b9678e2adf020671, type: 2}
+  m_engineSettingsObj: {fileID: 11400000, guid: f500ad84e08d5ec4e8df06dd30d4a4ee, type: 2}
   m_mainMenuCameraManager: {fileID: 795493866}
   m_cameraManager: {fileID: 1659095498}
   m_storeDoor: {fileID: 413659955}
@@ -2504,6 +2510,8 @@ MonoBehaviour:
   m_jukeboxPlayer: {fileID: 1490901594}
   m_backgroundImage: {fileID: 1658036967}
   m_gameTexture: {fileID: 2089225202}
+  m_defaultVinyl: {fileID: 11400000, guid: b38917e9d6fd01445b8a4b86dc922f40, type: 2}
+  m_vinylParent: {fileID: 413659943}
   m_objectToHide:
   - {fileID: 1822329740}
   - {fileID: 435039401}
@@ -5624,8 +5632,8 @@ MonoBehaviour:
   m_Spacing: 4
   m_ChildForceExpandWidth: 1
   m_ChildForceExpandHeight: 1
-  m_ChildControlWidth: 0
-  m_ChildControlHeight: 0
+  m_ChildControlWidth: 1
+  m_ChildControlHeight: 1
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
   m_ReverseArrangement: 0

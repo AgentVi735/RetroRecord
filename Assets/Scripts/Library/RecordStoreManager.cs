@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.Linq;
 using RetroRecord.Engine.Chart;
+using RetroRecord.Engine.Settings;
 using RetroRecord.General.UI;
 using RetroRecord.Library.Crates;
 using RetroRecord.Library.UI.MainMenu;
@@ -22,6 +23,9 @@ namespace RetroRecord.Library
         
         [SerializeField]
         private AlbumLibrary m_albumLibrary;
+
+        [SerializeField]
+        private EngineSettingsObj m_engineSettingsObj;
         
         [SerializeField]
         private CameraManager m_mainMenuCameraManager;
@@ -55,6 +59,14 @@ namespace RetroRecord.Library
         
         [SerializeField]
         private GameObject m_gameTexture;
+
+        [SerializeField]
+        private VinylData m_defaultVinyl;
+
+        [SerializeField]
+        private Transform m_vinylParent;
+
+        private GameObject m_vinylObject;
 
         [SerializeField]
         private GameObject[] m_objectToHide;
@@ -133,6 +145,13 @@ namespace RetroRecord.Library
         {
             m_jukeboxPlayer.FadeVolume(true);
             m_libraryInputManager.Toggle(false);
+
+            VinylData vinylData = m_defaultVinyl;
+            if (m_engineSettingsObj.Song.SongInfo.Album.Vinyl != null)
+                vinylData = m_engineSettingsObj.Song.SongInfo.Album.Vinyl;
+
+            m_vinylObject = Instantiate(vinylData.VinylPrefab, m_vinylParent);
+            
             yield return StartCoroutine(m_cameraManager.MoveToTurntable());
             yield return null;
             
@@ -232,6 +251,7 @@ namespace RetroRecord.Library
             m_jukeboxPlayer.FadeVolume(false);
             yield return StartCoroutine(m_cameraManager.MoveCamera_Coroutine(m_crateManager.GetCurrentPosition()));
             m_libraryInputManager.Toggle(true);
+            Destroy(m_vinylObject);
         }
 
         public void DisableLibrary()

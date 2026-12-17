@@ -124,6 +124,8 @@ namespace RetroRecord.Library.UI
 
             for (int i = 0; i < song.Charts.Length; i++)
                 m_songButtons[i].Load(song.Charts[i].Difficulty, song.SongInfo.SongId);
+            
+            StartCoroutine(UpdateLayout());
         }
 
         public void OnHoverSong(SongInfo songInfo)
