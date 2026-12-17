@@ -75,9 +75,6 @@ namespace RetroRecord.Engine.Lights
 
         public void OnLightEvent(LightsEvent lightsEvent)
         {
-            if (m_disableLights)
-                return;
-            
             uint index = lightsEvent.Index;
             if (m_lightData.Length <= index)
             {
@@ -105,15 +102,25 @@ namespace RetroRecord.Engine.Lights
                             CreateNewLaneHandler(data);
                             break;
                     }
+                    
+                    if (m_disableLights)
+                        return;
+
 
                     bool shouldLerp = lightsEvent.ShouldLerp;
 
                     ForceUpdateLights(data, lightsEvent, shouldLerp);
                     break;
                 case LightType.Flash:
+                    if (m_disableLights)
+                        return;
+
                     OnFlash(lightsEvent);
                     break;
                 case LightType.Lerp:
+                    if (m_disableLights)
+                        return;
+
                     OnLerp(lightsEvent);
                     break;
             }

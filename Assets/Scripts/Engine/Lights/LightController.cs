@@ -99,10 +99,53 @@ namespace RetroRecord.Engine.Lights
             }
         }
 
+        private void ForceSetColor(LightColor data)
+        {
+            switch (data.Type)
+            {
+                default:
+                case LightType.Static:
+                {
+                    int idx = m_colorOffset;
+                    while (idx >= data.Colors.Length)
+                        idx -= data.Colors.Length;
+                    m_renderer.color = data.Colors[idx];
+                    m_count = 0;
+                    break;
+                }
+                case LightType.Switch:
+                {
+                    int idx = m_count + m_colorOffset;
+                    while (idx >= data.Colors.Length)
+                        idx -= data.Colors.Length;
+
+                    m_renderer.color = data.Colors[idx];
+
+                    m_count++;
+
+                    if (m_count > data.Colors.Length - 1)
+                        m_count = 0;
+                    break;
+                }
+                case LightType.Flash:
+                case LightType.Lerp:
+                {
+                    m_renderer.color = data.Colors[1];
+                    break;
+                }
+            }
+        }
+
         public void EnableLerp(double time, LightColor color, bool shouldBeOn)
         {
             if (m_lerpCoroutine != null)
                 StopCoroutine(m_lerpCoroutine);
+
+            if (!gameObject.activeInHierarchy)
+            {
+                ForceSetColor(color);
+                return;
+            }
 
             m_isLerping = true;
             m_lerpCoroutine = StartCoroutine(Lerp((float)time, color, shouldBeOn));

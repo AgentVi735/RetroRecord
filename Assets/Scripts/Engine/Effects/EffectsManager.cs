@@ -22,6 +22,8 @@ namespace RetroRecord.Engine.Effects
             if (m_disableEffects)
                 return;
             
+            Debug.Log(item.EffectType);
+            
             switch (item.EffectType)
             {
                 default:
