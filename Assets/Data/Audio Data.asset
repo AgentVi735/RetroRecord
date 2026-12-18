@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ed8dcafb44ee410785e901131cee48d7, type: 3}
   m_Name: Audio Data
   m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.General.Audio.AudioData
-  <ButtonClick>k__BackingField: {fileID: 0}
-  <SliderMove>k__BackingField: {fileID: 0}
-  <StoreEnter>k__BackingField: {fileID: 0}
-  <VinylMove>k__BackingField: {fileID: 0}
-  <VinylGrab>k__BackingField: {fileID: 0}
-  <VinylPlay>k__BackingField: {fileID: 0}
-  <MissNote>k__BackingField: {fileID: 0}
+  <ButtonClick>k__BackingField: {fileID: 8300000, guid: dfde247daf945704d92cea066b15a5e5, type: 3}
+  <SliderMove>k__BackingField: {fileID: 8300000, guid: 9c6473684e2afc343a2ab0e5b297aa8f, type: 3}
+  <StoreEnter>k__BackingField: {fileID: 8300000, guid: eb1811642194eba4ca2a3ce160cab065, type: 3}
+  <VinylMove>k__BackingField: {fileID: 8300000, guid: ba64c53bb3637c549bc403e4f5f7dc46, type: 3}
+  <VinylGrab>k__BackingField: {fileID: 8300000, guid: 5e7805277978f9a41ac9bd9ab7e3afc9, type: 3}
+  <VinylPlay>k__BackingField: {fileID: 8300000, guid: 36362ca0817b3b24994953e0ce5252d4, type: 3}
+  <MissNote>k__BackingField: {fileID: 8300000, guid: e398c567f42b81b4b81b63dbbec78177, type: 3}
