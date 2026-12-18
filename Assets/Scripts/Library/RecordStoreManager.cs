@@ -1,4 +1,5 @@
-﻿using System.Collections;
+﻿using System;
+using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using RetroRecord.Engine.Chart;
@@ -16,6 +17,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 using AudioType = RetroRecord.General.Audio.AudioType;
+using Random = UnityEngine.Random;
 
 namespace RetroRecord.Library
 {
@@ -66,6 +68,9 @@ namespace RetroRecord.Library
         private GameObject m_gameTexture;
 
         [SerializeField]
+        private FpsDisplay m_fpsDisplay;
+
+        [SerializeField]
         private VinylData m_defaultVinyl;
 
         [SerializeField]
@@ -86,11 +91,17 @@ namespace RetroRecord.Library
             SaveManager.TryLoadSaves();
             m_settingsMenuManager.Load();
             m_audioManager.Initialize();
+            OnSettingsUpdate();
             m_crateManager.Load();
             m_libraryInputManager.Toggle(false);
             m_libraryInputManager.Setup();
             SetRandomAlbums();
             m_jukeboxPlayer.Initialize();
+        }
+
+        private void Start()
+        {
+            m_fadeManager.StartFade(true);
         }
 
         private void OnDestroy()
@@ -294,6 +305,11 @@ namespace RetroRecord.Library
         public void OnMusicVolumeChange()
         {
             m_jukeboxPlayer.UpdateVolume();
+        }
+
+        public void OnSettingsUpdate()
+        {
+            m_fpsDisplay.Toggle(SaveManager.SettingsData.ShowFps);
         }
     }
 }

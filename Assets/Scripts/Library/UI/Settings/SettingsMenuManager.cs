@@ -116,6 +116,12 @@ namespace RetroRecord.Library.UI.Settings
             m_controlsMenu.Toggle(true);
         }
 
+        public void OnShowFpsToggle(bool value)
+        {
+            SaveManager.SettingsData.ShowFps = value;
+            RecordStoreManager.s_Instance.OnSettingsUpdate();
+        }
+        
         private void SaveSettingsData()
         {
             if (m_musicSlider != null)
