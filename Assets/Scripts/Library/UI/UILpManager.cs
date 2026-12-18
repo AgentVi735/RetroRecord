@@ -66,24 +66,30 @@ namespace RetroRecord.Library.UI
             
             for (int i = 0; i < m_songButtons.Length; i++)
             {
-                if (album.Songs.Length <= i && album.SongNames.Length <= i)
+                if (album.Songs?.Length <= i && album.SongNames?.Length <= i)
                     break;
                 LpSongButton button = m_songButtons[i];
-                if (album.Songs.Length > i)
+                if (album.Songs != null)
                 {
-                    Song song = album.Songs[i];
-                    if (song != null)
+                    if (album.Songs.Length > i)
                     {
-                        button.Load(song);
-                        continue;
+                        Song song = album.Songs[i];
+                        if (song != null)
+                        {
+                            button.Load(song);
+                            continue;
+                        }
                     }
                 }
 
-                if (album.SongNames.Length <= i) continue;
+                if (album.SongNames == null) continue;
                 {
-                    string song = album.SongNames[i];
-                    if (song != null)
-                        button.Load(song);
+                    if (album.SongNames.Length <= i) continue;
+                    {
+                        string song = album.SongNames[i];
+                        if (song != null)
+                            button.Load(song);
+                    }
                 }
             }
 
