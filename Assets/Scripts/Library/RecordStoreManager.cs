@@ -1,5 +1,4 @@
-﻿using System;
-using System.Collections;
+﻿using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using RetroRecord.Engine.Chart;
@@ -62,6 +61,9 @@ namespace RetroRecord.Library
         private JukeboxPlayer m_jukeboxPlayer;
 
         [SerializeField]
+        private Clock m_clock;
+
+        [SerializeField]
         private Image m_backgroundImage;
         
         [SerializeField]
@@ -100,6 +102,7 @@ namespace RetroRecord.Library
             m_libraryInputManager.Setup();
             SetRandomAlbums();
             m_jukeboxPlayer.Initialize();
+            m_clock.Begin();
         }
 
         private void Start()
@@ -164,6 +167,7 @@ namespace RetroRecord.Library
 
         private IEnumerator OnSelectSong_Internal()
         {
+            m_clock.Stop();
             m_jukeboxPlayer.FadeVolume(true);
             m_libraryInputManager.Toggle(false);
 
@@ -233,7 +237,7 @@ namespace RetroRecord.Library
             Texture2D tex = new(1, 1);
             tex.LoadImage(pngData);
             var sprite = Sprite.Create(tex, new Rect(0, 0, tex.width, tex.height),
-                new Vector2(tex.width / 2, tex.height / 2));
+                new Vector2(tex.width / 2f, tex.height / 2f));
             m_backgroundImage.sprite = sprite;
 
             cam.targetTexture = previousTarget;
@@ -273,6 +277,7 @@ namespace RetroRecord.Library
             m_backgroundImage.gameObject.SetActive(false);
             m_jukeboxPlayer.ResetQueue();
             m_jukeboxPlayer.FadeVolume(false);
+            m_clock.Begin();
             yield return StartCoroutine(m_cameraManager.MoveCamera_Coroutine(m_crateManager.GetCurrentPosition()));
             m_libraryInputManager.Toggle(true);
             Destroy(m_vinylObject);
