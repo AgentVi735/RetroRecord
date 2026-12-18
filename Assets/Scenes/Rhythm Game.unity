@@ -897,6 +897,9 @@ MonoBehaviour:
   m_musicSlider: {fileID: 2033112663}
   m_sfxSlider: {fileID: 1330337241}
   m_disableEffectsToggle: {fileID: 1400144697}
+  m_disableBloomToggle: {fileID: 1992994310}
+  m_showFpsToggle: {fileID: 420985321}
+  m_fpsLimitField: {fileID: 0}
   m_audioDelayField: {fileID: 0}
 --- !u!222 &161496281
 CanvasRenderer:
@@ -17354,6 +17357,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EngineManager
   m_recordStoreManager: {fileID: 0}
+  m_volumeProfile: {fileID: 11400000, guid: 9befa9ab218f5314781b6c28e489ecb9, type: 2}
   m_renderTexture: {fileID: 8400000, guid: 8aee48af5584a2f44861b329101a2ecf, type: 2}
   m_gameParent: {fileID: 1487071656}
   m_statisticsDisplay: {fileID: 1031692460}
@@ -17443,7 +17447,7 @@ MonoBehaviour:
     m_PressedTrigger: Pressed
     m_SelectedTrigger: Selected
     m_DisabledTrigger: Disabled
-  m_Interactable: 0
+  m_Interactable: 1
   m_TargetGraphic: {fileID: 154881761}
   toggleTransition: 1
   graphic: {fileID: 768020995}

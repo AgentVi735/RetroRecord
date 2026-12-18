@@ -10,6 +10,8 @@ using RetroRecord.Engine.UI.Statistics;
 using RetroRecord.Library;
 using RetroRecord.SaveManagement;
 using UnityEngine;
+using UnityEngine.Rendering;
+using UnityEngine.Rendering.Universal;
 
 namespace RetroRecord.Engine.Player
 {
@@ -19,6 +21,9 @@ namespace RetroRecord.Engine.Player
 
         [SerializeField]
         private RecordStoreManager m_recordStoreManager;
+
+        [SerializeField]
+        private VolumeProfile m_volumeProfile;
         
         [SerializeField]
         private RenderTexture m_renderTexture;
@@ -77,18 +82,20 @@ namespace RetroRecord.Engine.Player
         private void Initialize()
         {
             s_Instance = this;
+            
             m_recordStoreManager = FindAnyObjectByType<RecordStoreManager>();
             EngineSettings = new EngineSettings(m_engineSettingsObj);
             BassManager = new BassManager();
             BassAudioPlayer = new BassAudioPlayer();
             SongPlayer = new SongPlayer(this);
             HighwayRenderer.InitializeLanes();
-            EffectsManager.UpdateSettings();
             LightManager.Initialize();
             StatisticsManager = new StatisticsManager();
             InputManager = new InputManager(this, m_inputSettings);
             NotesManager = new NotesManager(this);
             HighwayRenderer.InitializeNotes(this);
+            
+            UpdateSettings();
         }
 
         private void OnDestroy()
@@ -160,9 +167,7 @@ namespace RetroRecord.Engine.Player
                 BassAudioPlayer.Pause();
             else
             {
-                EngineSettings.UpdateSettings(m_engineSettingsObj);
-                EffectsManager.UpdateSettings();
-                LightManager.UpdateSettings();
+                UpdateSettings();
                 BassAudioPlayer.SetVolume(EngineSettings.Volume);
                 SongPlayer.UpdateOffsets();
                 BassAudioPlayer.Continue();
@@ -170,6 +175,20 @@ namespace RetroRecord.Engine.Player
             InputManager.Toggle(!toggle);
             m_pauseMenu.ToggleCanvas(toggle);
             Time.timeScale = toggle ? 0 : 1;
+        }
+
+        private void UpdateSettings()
+        {
+            EngineSettings.UpdateSettings(m_engineSettingsObj);
+            EffectsManager.UpdateSettings();
+            LightManager.UpdateSettings();
+            
+            if (m_volumeProfile == null)
+                return;
+            
+            bool hasBloom = m_volumeProfile.TryGet(out Bloom bloom);
+            if (hasBloom)
+                bloom.active = !SaveManager.SettingsData.DisableBloom;
         }
     }
 }

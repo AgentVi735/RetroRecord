@@ -13,6 +13,10 @@ namespace RetroRecord.SaveManagement
         public double AudioOffset;
 
         public bool DisableEffects;
+        public bool DisableBloom;
+        
+        public bool ShowFps;
+        public uint FpsLimit;
 
         public string ControlsOverride;
     }

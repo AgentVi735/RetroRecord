@@ -31,12 +31,22 @@ namespace RetroRecord.Library.UI.Settings
 
         [SerializeField]
         private UISlider m_sfxSlider;
+        
+        [SerializeField]
+        private TMP_InputField m_audioDelayField;
 
         [SerializeField]
         private UIToggle m_disableEffectsToggle;
 
         [SerializeField]
-        private TMP_InputField m_audioDelayField;
+        private UIToggle m_disableBloomToggle;
+
+        [SerializeField]
+        private UIToggle m_showFpsToggle;
+
+        [SerializeField]
+        private TMP_InputField m_fpsLimitField;
+        
         private bool m_isInitialized;
 
         private void Awake() => Initialize();
@@ -55,6 +65,12 @@ namespace RetroRecord.Library.UI.Settings
                 m_audioDelayField.text = SaveManager.SettingsData.AudioOffset.ToString(CultureInfo.InvariantCulture);
             if (m_disableEffectsToggle != null)
                 m_disableEffectsToggle.isOn = SaveManager.SettingsData.DisableEffects;
+            if (m_disableBloomToggle != null)
+                m_disableBloomToggle.isOn = SaveManager.SettingsData.DisableBloom;
+            if (m_showFpsToggle != null)
+                m_showFpsToggle.isOn = SaveManager.SettingsData.ShowFps;
+            if (m_fpsLimitField != null)
+                m_fpsLimitField.text = SaveManager.SettingsData.FpsLimit.ToString(CultureInfo.InvariantCulture);
         }
         
         public void Load()
@@ -110,6 +126,16 @@ namespace RetroRecord.Library.UI.Settings
                 SaveManager.SettingsData.AudioOffset = m_engineSettings.AudioOffset;
             if (m_disableEffectsToggle != null)
                 SaveManager.SettingsData.DisableEffects = m_disableEffectsToggle.isOn;
+            if (m_disableBloomToggle != null)
+                SaveManager.SettingsData.DisableBloom = m_disableBloomToggle.isOn;
+            if (m_showFpsToggle != null)
+                SaveManager.SettingsData.ShowFps = m_showFpsToggle.isOn;
+            if (m_fpsLimitField != null)
+            {
+                bool couldParse = uint.TryParse(m_fpsLimitField.text, out uint newValue);
+                if (couldParse)
+                    SaveManager.SettingsData.FpsLimit = newValue;
+            }
 
             if (m_controlsMenu != null)
                 m_controlsMenu.Save();
