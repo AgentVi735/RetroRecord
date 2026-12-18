@@ -70,7 +70,11 @@ namespace RetroRecord.Library.UI.Settings
             if (m_showFpsToggle != null)
                 m_showFpsToggle.isOn = SaveManager.SettingsData.ShowFps;
             if (m_fpsLimitField != null)
-                m_fpsLimitField.text = SaveManager.SettingsData.FpsLimit.ToString(CultureInfo.InvariantCulture);
+            {
+                m_fpsLimitField.text = SaveManager.SettingsData.FpsLimit <= 0
+                    ? ""
+                    : SaveManager.SettingsData.FpsLimit.ToString(CultureInfo.InvariantCulture);
+            }
         }
         
         public void Load()
@@ -121,6 +125,23 @@ namespace RetroRecord.Library.UI.Settings
             SaveManager.SettingsData.ShowFps = value;
             RecordStoreManager.s_Instance.OnSettingsUpdate();
         }
+
+        public void SetFpsLimit(string value)
+        {
+            bool couldParse = int.TryParse(m_fpsLimitField.text, out int newValue);
+            if (couldParse)
+            {
+                if (newValue <= 0)
+                {
+                    m_fpsLimitField.text = "";
+                    newValue = 0;
+                }
+
+                SaveManager.SettingsData.FpsLimit = newValue;
+            }
+            
+            RecordStoreManager.s_Instance.OnSettingsUpdate();
+        }
         
         private void SaveSettingsData()
         {
@@ -134,14 +155,6 @@ namespace RetroRecord.Library.UI.Settings
                 SaveManager.SettingsData.DisableEffects = m_disableEffectsToggle.isOn;
             if (m_disableBloomToggle != null)
                 SaveManager.SettingsData.DisableBloom = m_disableBloomToggle.isOn;
-            if (m_showFpsToggle != null)
-                SaveManager.SettingsData.ShowFps = m_showFpsToggle.isOn;
-            if (m_fpsLimitField != null)
-            {
-                bool couldParse = uint.TryParse(m_fpsLimitField.text, out uint newValue);
-                if (couldParse)
-                    SaveManager.SettingsData.FpsLimit = newValue;
-            }
 
             if (m_controlsMenu != null)
                 m_controlsMenu.Save();

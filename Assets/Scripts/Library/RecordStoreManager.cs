@@ -292,13 +292,13 @@ namespace RetroRecord.Library
         {
             m_fadeManager.StartFade(false, ExitGame);
         }
-        
+
         private static void ExitGame()
         {
 #if UNITY_EDITOR
             EditorApplication.ExitPlaymode();
 #else
-        Application.Quit();
+            Application.Quit();
 #endif
         }
 
@@ -309,7 +309,16 @@ namespace RetroRecord.Library
 
         public void OnSettingsUpdate()
         {
+            LimitFps(SaveManager.SettingsData.FpsLimit);
             m_fpsDisplay.Toggle(SaveManager.SettingsData.ShowFps);
+        }
+
+        private static void LimitFps(int value)
+        {
+            if (value <= 0)
+                Application.targetFrameRate = -1;
+            else
+                Application.targetFrameRate = value;
         }
     }
 }

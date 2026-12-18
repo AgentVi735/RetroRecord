@@ -16,7 +16,7 @@ namespace RetroRecord.SaveManagement
         public bool DisableBloom;
         
         public bool ShowFps;
-        public uint FpsLimit;
+        public int FpsLimit;
 
         public string ControlsOverride;
     }

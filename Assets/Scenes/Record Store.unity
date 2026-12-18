@@ -2549,7 +2549,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RetroRecord.General.UI.FpsDisplay
   m_fpsText: {fileID: 1871603113}
-  m_smoothSpeed: 1
+  m_smoothSpeed: 5
   m_doSmoothFps: 1
 --- !u!1 &572651591
 GameObject:
@@ -3063,7 +3063,7 @@ MonoBehaviour:
   m_disableEffectsToggle: {fileID: 1219644667}
   m_disableBloomToggle: {fileID: 1012554814}
   m_showFpsToggle: {fileID: 1092016066}
-  m_fpsLimitField: {fileID: 0}
+  m_fpsLimitField: {fileID: 1617548900}
 --- !u!114 &754224649
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10181,7 +10181,7 @@ MonoBehaviour:
     m_PressedTrigger: Pressed
     m_SelectedTrigger: Selected
     m_DisabledTrigger: Disabled
-  m_Interactable: 0
+  m_Interactable: 1
   m_TargetGraphic: {fileID: 342829792}
   m_TextViewport: {fileID: 222112985}
   m_TextComponent: {fileID: 1697973404}
@@ -10206,7 +10206,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 754224648}
         m_TargetAssemblyTypeName: RetroRecord.Library.UI.Settings.SettingsMenuManager, Assembly-CSharp
-        m_MethodName: SetAudioDelay
+        m_MethodName: SetFpsLimit
         m_Mode: 0
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
