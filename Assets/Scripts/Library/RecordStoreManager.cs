@@ -79,6 +79,9 @@ namespace RetroRecord.Library
         private GameObject m_vinylObject;
 
         [SerializeField]
+        private AlbumObject m_currentAlbumObject;
+
+        [SerializeField]
         private GameObject[] m_objectToHide;
 
         [SerializeField]
@@ -169,6 +172,8 @@ namespace RetroRecord.Library
                 vinylData = m_engineSettingsObj.Song.SongInfo.Album.Vinyl;
 
             m_vinylObject = Instantiate(vinylData.VinylPrefab, m_vinylParent);
+            
+            m_currentAlbumObject.Load(m_engineSettingsObj.Song.SongInfo.Album);
             
             yield return StartCoroutine(m_cameraManager.MoveToTurntable());
             yield return null;

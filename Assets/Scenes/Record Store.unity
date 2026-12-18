@@ -3505,6 +3505,7 @@ MonoBehaviour:
   m_fpsDisplay: {fileID: 560034080}
   m_defaultVinyl: {fileID: 11400000, guid: b38917e9d6fd01445b8a4b86dc922f40, type: 2}
   m_vinylParent: {fileID: 413659943}
+  m_currentAlbumObject: {fileID: 2005650184}
   m_objectToHide:
   - {fileID: 1822329740}
   - {fileID: 435039401}
